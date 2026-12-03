@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Interpretar resultados | Datos y azar</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/datos_azar.css') }}">
+  <script src="{{ url_for('static', filename='js/datos_azar.js') }}" defer></script>
+</head>
+<body>
+  <header class="encabezado">
+    <a class="marca" href="#inicio">
+      <span class="sello">Σ</span>
+      <span>MATEMÁTICAS<small>EXPLORA Y DESCUBRE</small></span>
+    </a>
+    <nav>
+      <a href="#ideas">Ideas clave</a>
+      <a href="#ejemplo">Ejemplo</a>
+      <a class="boton-nav" href="#practica">Practicar</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="portada" id="inicio">
+      <p class="etiqueta">DATOS Y AZAR · TERCERO DE SECUNDARIA</p>
+      <h1>Interpretar<br><em>resultados</em></h1>
+      <p class="introduccion">
+        Organiza información y utiliza los datos para sustentar conclusiones.
+        Aprende a resumir un conjunto de resultados y explicar qué nos dice.
+      </p>
+      <a class="boton" href="#ideas">EXPLORAR EL TEMA →</a>
+        <a class="boton" href="{{ url_for('matematicas_3año') }}">
+          Volver a secciones <span>→</span>
+        </a>
+      <div class="datos-portada">
+        <span>UNIDAD 03</span>
+        <span>DATOS · ANÁLISIS</span>
+        <span>3 ACTIVIDADES</span>
+      </div>
+    </section>
+
+    <section class="seccion" id="ideas">
+      <div class="titulo-seccion">
+        <p class="etiqueta">IDEAS CLAVE</p>
+        <h2>¿Cómo resumimos los datos?</h2>
+        <p>Las medidas estadísticas ayudan a describir un grupo de datos desde distintos puntos de vista.</p>
+      </div>
+
+      <div class="tarjetas">
+        <article class="tarjeta">
+          <div class="ilustracion ilustracion-datos">
+            <span>x̄</span><small>01</small>
+          </div>
+          <div class="tarjeta-contenido">
+            <p class="categoria">MEDIA</p>
+            <h3>El promedio</h3>
+            <p>Suma todos los valores y divide el resultado entre la cantidad de datos.</p>
+            <details>
+              <summary>Ver más <span>↗</span></summary>
+              <p>La media puede cambiar mucho si aparece un valor muy alto o muy bajo.</p>
+            </details>
+          </div>
+        </article>
+
+        <article class="tarjeta">
+          <div class="ilustracion ilustracion-mediana">
+            <span>1 · 2 · 3</span><small>02</small>
+          </div>
+          <div class="tarjeta-contenido">
+            <p class="categoria">MEDIANA</p>
+            <h3>El dato central</h3>
+            <p>Ordena los datos y encuentra el valor que queda en medio.</p>
+            <details>
+              <summary>Ver más <span>↗</span></summary>
+              <p>Si hay dos datos centrales, la mediana es el promedio de esos dos valores.</p>
+            </details>
+          </div>
+        </article>
+
+        <article class="tarjeta">
+          <div class="ilustracion ilustracion-rango">
+            <span>máx − mín</span><small>03</small>
+          </div>
+          <div class="tarjeta-contenido">
+            <p class="categoria">RANGO</p>
+            <h3>La diferencia</h3>
+            <p>Indica qué tan separados están los datos entre el menor y el mayor.</p>
+            <details>
+              <summary>Ver más <span>↗</span></summary>
+              <p>Se calcula restando el valor menor al valor mayor.</p>
+            </details>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="seccion seccion-clara" id="ejemplo">
+      <div class="titulo-seccion">
+        <p class="etiqueta">EJEMPLO GUIADO</p>
+        <h2>Interpreta un grupo de datos</h2>
+      </div>
+
+      <div class="ejemplo">
+        <div>
+          <p class="categoria">RESULTADOS DE UNA ACTIVIDAD</p>
+          <h3>Datos: <span>4, 6, 6, 8, 11</span></h3>
+          <p>Primero ordenamos los valores. Después, elegimos la medida que responde a nuestra pregunta.</p>
+        </div>
+        <div class="pasos">
+          <p><b>1</b> Media: (4 + 6 + 6 + 8 + 11) ÷ 5 = 7.</p>
+          <p><b>2</b> Mediana: el valor central es 6.</p>
+          <p><b>3</b> Rango: 11 − 4 = 7.</p>
+          <p class="resultado-ejemplo">Cada medida resume los datos de una forma <strong>diferente</strong>.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion practica" id="practica">
+      <div class="titulo-seccion">
+        <p class="etiqueta">PRACTICA A TU RITMO</p>
+        <h2>Calcula e interpreta</h2>
+        <p>Resuelve el reto usando los datos que aparecen.</p>
+      </div>
+
+      <div class="reto">
+        <div class="reto-cabecera">
+          <span id="contador">RETO</span>
+          <button class="boton-texto" id="nuevo-reto" type="button">Otro ejercicio ↗</button>
+        </div>
+
+        <p class="tipo-reto" id="tipo-reto">DATOS Y AZAR</p>
+        <p class="pregunta" id="pregunta"></p>
+        <p class="lista-datos" id="lista-datos"></p>
+        <p class="instruccion" id="instruccion"></p>
+
+        <form id="formulario">
+          <label for="respuesta">Escribe tu respuesta:</label>
+          <div class="campo-respuesta">
+            <input id="respuesta" type="number" step="any" required autocomplete="off">
+            <button class="boton" type="submit">COMPROBAR</button>
+          </div>
+        </form>
+
+        <p class="resultado" id="resultado" aria-live="polite"></p>
+        <p class="explicacion" id="explicacion"></p>
+      </div>
+
+      <p class="nota-practica">
+        Los ejercicios se guardan en este navegador para evitar repetirlos.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p>MATEMÁTICAS · DATOS Y AZAR</p>
+    <p>Organiza · Calcula · Interpreta</p>
+  </footer>
+</body>
+</html>

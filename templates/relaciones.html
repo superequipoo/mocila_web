@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Una relación por descubrir</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/relaciones.css') }}">
+  <script src="{{ url_for('static', filename='js/relaciones.js') }}" defer></script>
+</head>
+<body>
+  <header class="encabezado">
+    <a class="marca" href="#inicio">
+      <span class="sello">∑</span>
+      <span>MATEMÁTICAS<small>EXPLORA Y DESCUBRE</small></span>
+    </a>
+    <nav>
+      <a href="#ideas">Ideas clave</a>
+      <a href="#ejemplo">Ejemplo</a>
+      <a class="boton-nav" href="#practica">Practicar</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="portada" id="inicio">
+      <p class="etiqueta">¡MANOS A LA OBRA!</p>
+      <h1>Una relación<br><em>por descubrir</em></h1>
+      <p class="introduccion">
+        Observa una tabla de valores y busca cómo se relacionan sus datos.
+        Después, escribe una regla que permita continuar el patrón.
+      </p>
+      <a class="boton" href="#ejemplo">VER LOS PASOS →</a>
+        <a class="boton" href="{{ url_for('matematicas_2año') }}">
+          Volver a secciones <span>→</span>
+        </a>
+      <div class="datos-portada">
+        <span>RETO 01</span>
+        <span>ÁLGEBRA · PATRONES</span>
+        <span>3 PASOS</span>
+      </div>
+    </section>
+
+    <section class="seccion" id="ideas">
+      <div class="titulo-seccion">
+        <p class="etiqueta">IDEAS CLAVE</p>
+        <h2>¿Cómo encontramos una regla?</h2>
+        <p>Una tabla organiza datos para que podamos observar qué cambia y qué se mantiene.</p>
+      </div>
+
+      <div class="tarjetas">
+        <article class="tarjeta">
+          <div class="ilustracion ilustracion-tabla"><span>x → y</span><small>01</small></div>
+          <div class="tarjeta-contenido">
+            <p class="categoria">OBSERVAR</p>
+            <h3>Busca qué cambia</h3>
+            <p>Compara los valores de entrada con los valores de salida.</p>
+            <details>
+              <summary>Ver más <span>↗</span></summary>
+              <p>La entrada suele representarse con x y la salida con y.</p>
+            </details>
+          </div>
+        </article>
+
+        <article class="tarjeta">
+          <div class="ilustracion ilustracion-regla"><span>y = ax + b</span><small>02</small></div>
+          <div class="tarjeta-contenido">
+            <p class="categoria">RELACIONAR</p>
+            <h3>Expresa el patrón</h3>
+            <p>Una expresión algebraica resume la relación entre dos cantidades.</p>
+            <details>
+              <summary>Ver más <span>↗</span></summary>
+              <p>En y = ax + b, a indica cuánto cambia y cuando x aumenta una unidad; b es el valor de y cuando x vale cero.</p>
+            </details>
+          </div>
+        </article>
+
+        <article class="tarjeta">
+          <div class="ilustracion ilustracion-tabla"><span>2x + 3</span><small>03</small></div>
+          <div class="tarjeta-contenido">
+            <p class="categoria">COMPROBAR</p>
+            <h3>Prueba la regla</h3>
+            <p>Sustituye un valor de x y verifica si obtienes el valor correspondiente de y.</p>
+            <details>
+              <summary>Ver más <span>↗</span></summary>
+              <p>Si x = 4 y la regla es y = 2x + 3, entonces y = 2(4) + 3 = 11.</p>
+            </details>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="seccion seccion-clara" id="ejemplo">
+      <div class="titulo-seccion">
+        <p class="etiqueta">EJEMPLO GUIADO</p>
+        <h2>De una tabla a una expresión</h2>
+      </div>
+
+      <div class="ejemplo">
+        <div>
+          <p class="categoria">OBSERVA LOS DATOS</p>
+          <h3>¿Qué relación hay entre <span>x</span> y <span>y</span>?</h3>
+          <p>Cuando x aumenta 1, y aumenta 2. Además, si x = 0, y = 3. Estos datos sugieren la regla y = 2x + 3.</p>
+
+          <table class="tabla-datos">
+            <thead><tr><th>x</th><th>0</th><th>1</th><th>2</th><th>3</th></tr></thead>
+            <tbody><tr><th>y</th><td>3</td><td>5</td><td>7</td><td>9</td></tr></tbody>
+          </table>
+        </div>
+
+        <div class="pasos">
+          <p><b>1</b> Observa cuánto aumenta y: de 2 en 2.</p>
+          <p><b>2</b> Identifica el valor inicial: cuando x = 0, y = 3.</p>
+          <p><b>3</b> Escribe la regla: <strong>y = 2x + 3</strong>.</p>
+          <p class="resultado-ejemplo">Si x = 4: <strong>y = 2(4) + 3 = 11</strong>.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion practica" id="practica">
+      <div class="titulo-seccion">
+        <p class="etiqueta">PRACTICA A TU RITMO</p>
+        <h2>Completa la relación</h2>
+        <p>Observa la regla y calcula el valor que falta.</p>
+      </div>
+
+      <div class="reto">
+        <div class="reto-cabecera">
+          <span id="contador">RETO NUEVO</span>
+          <button class="boton-texto" id="nuevo-reto" type="button">Otro ejercicio ↗</button>
+        </div>
+
+        <p class="tipo-reto">PATRÓN ALGEBRAICO</p>
+        <p class="pregunta" id="pregunta"></p>
+        <p class="instruccion" id="tabla-reto"></p>
+
+        <form id="formulario">
+          <label for="respuesta">¿Cuál es el valor que falta?</label>
+          <div class="campo-respuesta">
+            <input id="respuesta" type="number" step="1" required autocomplete="off">
+            <button class="boton" type="submit">COMPROBAR</button>
+          </div>
+        </form>
+
+        <p class="resultado" id="resultado" aria-live="polite"></p>
+        <p class="explicacion" id="explicacion"></p>
+      </div>
+
+      <p class="nota-practica">
+        Los ejercicios vistos se guardan en este navegador para evitar repetirlos.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p>MATEMÁTICAS · PATRONES Y RELACIONES</p>
+    <p>Observa · Representa · Comprueba</p>
+  </footer>
+</body>
+</html>

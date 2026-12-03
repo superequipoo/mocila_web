@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Encontrar la regla | Álgebra</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/algebra_secundaria.css') }}">
+  <script src="{{ url_for('static', filename='js/algebra_secundaria.js') }}" defer></script>
+</head>
+<body>
+  <header class="encabezado" id="inicio">
+    <a class="marca" href="#inicio">
+      <span class="sello">A</span>
+      <span>MATEMÁTICAS
+        <small>SEGUNDO DE SECUNDARIA · ÁLGEBRA</small>
+      </span>
+    </a>
+
+    <nav aria-label="Navegación principal">
+      <a href="#temas">Aprender</a>
+      <a href="#ejemplo">Ejemplo</a>
+      <a href="#practica">Practicar</a>
+    </nav>
+
+    <a class="boton-nav" href="#practica">Practicar ↗</a>
+  </header>
+
+  <main>
+    <section class="portada">
+      <p class="etiqueta">SEGUNDO DE SECUNDARIA · ÁLGEBRA</p>
+      <h1>Encontrar<br><em>la regla</em></h1>
+      <p class="introduccion">
+        Describe patrones y relaciones con expresiones y ecuaciones.
+        Las letras pueden representar números que aún no conocemos.
+      </p>
+      <a class="boton" href="#temas">Explorar el tema <span>→</span></a>
+        <a class="boton" href="{{ url_for('matematicas_2año') }}">
+          Volver a secciones <span>→</span>
+        </a>
+      <div class="datos-portada">
+        <span>PATRONES</span>
+        <span>EXPRESIONES</span>
+        <span>ECUACIONES</span>
+      </div>
+    </section>
+
+    <section class="seccion" id="temas">
+      <div class="titulo-seccion">
+        <p class="etiqueta">01 · CONCEPTOS CLAVE</p>
+        <h2>¿Cómo se encuentra una regla?</h2>
+        <p>Observa lo que cambia y usa símbolos para expresar la relación.</p>
+      </div>
+
+      <div class="tarjetas">
+        <article class="tarjeta">
+          <div class="ilustracion ilustracion-algebra">
+            <span>2x + 3</span>
+            <small>01</small>
+          </div>
+          <div class="tarjeta-contenido">
+            <p class="categoria">PATRONES</p>
+            <h3>Observa qué cambia</h3>
+            <p>Busca cuánto aumenta o disminuye cada término.</p>
+            <details>
+              <summary>Ver más <span>↗</span></summary>
+              <p>
+                En 2, 5, 8, 11… se suma 3 cada vez. Esa repetición
+                es la regla del patrón.
+              </p>
+            </details>
+          </div>
+        </article>
+
+        <article class="tarjeta">
+          <div class="ilustracion ilustracion-variable">
+            <span>x + 5</span>
+            <small>02</small>
+          </div>
+          <div class="tarjeta-contenido">
+            <p class="categoria">VARIABLES</p>
+            <h3>Una letra representa un número</h3>
+            <p>Usamos letras cuando el valor puede cambiar o es desconocido.</p>
+            <details>
+              <summary>Ver más <span>↗</span></summary>
+              <p>
+                Si x representa 4, entonces x + 5 significa
+                4 + 5, que es 9.
+              </p>
+            </details>
+          </div>
+        </article>
+
+        <article class="tarjeta">
+          <div class="ilustracion ilustracion-expresion">
+            <span>3x</span>
+            <small>03</small>
+          </div>
+          <div class="tarjeta-contenido">
+            <p class="categoria">EXPRESIONES</p>
+            <h3>Traduce una idea</h3>
+            <p>Una expresión combina números, letras y operaciones.</p>
+            <details>
+              <summary>Ver más <span>↗</span></summary>
+              <p>
+                “El triple de un número” se escribe 3x.
+                “El triple más 2” se escribe 3x + 2.
+              </p>
+            </details>
+          </div>
+        </article>
+
+        <article class="tarjeta">
+          <div class="ilustracion ilustracion-ecuacion">
+            <span>x + 4 = 10</span>
+            <small>04</small>
+          </div>
+          <div class="tarjeta-contenido">
+            <p class="categoria">ECUACIONES</p>
+            <h3>Encuentra el valor desconocido</h3>
+            <p>Resolver una ecuación es descubrir qué número hace verdadera la igualdad.</p>
+            <details>
+              <summary>Ver más <span>↗</span></summary>
+              <p>
+                En x + 4 = 10, el valor de x es 6,
+                porque 6 + 4 = 10.
+              </p>
+            </details>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="seccion seccion-clara" id="ejemplo">
+      <div class="titulo-seccion">
+        <p class="etiqueta">02 · EJEMPLO RESUELTO</p>
+        <h2>Del patrón a la expresión</h2>
+      </div>
+
+      <div class="ejemplo">
+        <div>
+          <p class="categoria">SECUENCIA</p>
+          <h3>2, 5, 8, 11, …</h3>
+          <p>
+            Cada término aumenta en 3. Podemos usar la regla
+            “sumar 3” para encontrar el siguiente.
+          </p>
+        </div>
+        <div class="pasos">
+          <p><b>01</b> Comparamos: 5 − 2 = 3.</p>
+          <p><b>02</b> Revisamos: 8 − 5 = 3 y 11 − 8 = 3.</p>
+          <p><b>03</b> Sumamos 3 a 11: el siguiente es 14.</p>
+          <p class="resultado-ejemplo">La regla es <strong>sumar 3</strong>.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion practica" id="practica">
+      <div class="titulo-seccion">
+        <p class="etiqueta">03 · PRACTICA</p>
+        <h2>Encuentra la regla</h2>
+        <p>Resuelve el reto. Puedes practicar patrones, expresiones y ecuaciones.</p>
+      </div>
+
+      <div class="reto" aria-live="polite">
+        <div class="reto-cabecera">
+          <span id="numero-reto">EJERCICIO 01</span>
+          <button class="boton-texto" id="nuevo-reto" type="button">
+            Otro ejercicio ↻
+          </button>
+        </div>
+
+        <p id="tipo-reto" class="tipo-reto"></p>
+        <h3 id="pregunta" class="pregunta">Cargando ejercicio…</h3>
+        <p id="instruccion" class="instruccion"></p>
+
+        <form id="formulario">
+          <label for="respuesta">Tu respuesta</label>
+          <div class="campo-respuesta">
+            <input
+              id="respuesta"
+              name="respuesta"
+              type="number"
+              step="any"
+              inputmode="decimal"
+              required
+            >
+            <button class="boton" type="submit">Revisar</button>
+          </div>
+        </form>
+
+        <p id="resultado" class="resultado" aria-live="polite"></p>
+        <div id="explicacion" class="explicacion" hidden></div>
+      </div>
+
+      <p class="nota-practica">
+        El navegador recuerda los ejercicios que ya mostró para intentar
+        no repetirlos. Si borras los datos del sitio, el registro se reinicia.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <a class="marca" href="#inicio">AULA <span>MATEMÁTICA</span></a>
+    <p>Segundo de secundaria · Patrones, expresiones y ecuaciones.</p>
+  </footer>
+</body>
+</html>

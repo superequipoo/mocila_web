@@ -1,0 +1,805 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Redacción | Mundo del Saber</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/redaccion.css') }}">
+</head>
+
+<body>
+
+<!-- ENCABEZADO -->
+<header class="encabezado">
+
+    <a href="{{ url_for('lengua') }}" class="logo">
+        Mundo del Saber
+    </a>
+
+    <nav>
+        <a href="{{ url_for('lengua') }}">Lengua y Comunicación</a>
+        <a href="#contenido">Aprender</a>
+        <a href="#ejercicios">Ejercicios</a>
+    </nav>
+
+</header>
+
+
+<main>
+
+    <!-- PORTADA -->
+    <section class="portada">
+
+        <span class="etiqueta">ÁREA DE APRENDIZAJE · LENGUA Y COMUNICACIÓN</span>
+
+        <h1>Redacción y Estructura</h1>
+
+        <p>
+            Aprende a organizar tus ideas, construir párrafos
+            y expresar tus pensamientos mediante textos claros,
+            ordenados y bien estructurados.
+        </p>
+
+        <a href="{{ url_for('lengua')}}" class="boton-principal">
+            volver a lengua:clic aqui
+        </a>
+
+    </section>
+
+
+    <!-- INTRODUCCIÓN -->
+    <section class="introduccion" id="contenido">
+
+        <div class="introduccion-texto">
+
+            <span class="sobrelinea">CONOCE EL TEMA</span>
+
+            <h2>¿Qué es la redacción?</h2>
+
+            <p>
+                La redacción es el proceso mediante el cual expresamos
+                ideas, pensamientos, conocimientos y sentimientos
+                a través de palabras escritas. Para redactar correctamente
+                es necesario organizar la información y utilizar
+                un lenguaje adecuado.
+            </p>
+
+            <p>
+                Un buen texto debe tener claridad, coherencia y cohesión.
+                Esto significa que las ideas deben comprenderse fácilmente,
+                mantener una relación entre sí y seguir un orden lógico.
+            </p>
+
+            <p>
+                La redacción se utiliza constantemente en la escuela,
+                el trabajo y la vida cotidiana, por ejemplo, al escribir
+                ensayos, cartas, investigaciones, informes y opiniones.
+            </p>
+
+        </div>
+
+        <div class="introduccion-dato">
+
+            <div class="dato-icono">✍️</div>
+
+            <h3>¿Por qué es importante?</h3>
+
+            <p>
+                Nos permite comunicar nuestras ideas de manera organizada,
+                explicar información, defender opiniones y transmitir
+                mensajes que otras personas puedan comprender.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- TEMAS -->
+    <section class="temas">
+
+        <div class="titulo-seccion">
+
+            <span>APRENDE A ESCRIBIR MEJOR</span>
+
+            <h2>Temas de redacción</h2>
+
+            <p>
+                Descubre cómo se construyen los textos y aprende
+                a organizar correctamente tus ideas.
+            </p>
+
+        </div>
+
+
+        <!-- TIPOS DE TEXTO -->
+        <article class="tema-card">
+
+            <div class="tema-numero">01</div>
+
+            <div class="tema-encabezado">
+
+                <span class="tema-icono">📄</span>
+
+                <div>
+                    <span class="nivel">NIVEL BÁSICO</span>
+                    <h3>Tipos de texto</h3>
+                </div>
+
+            </div>
+
+            <p>
+                Los tipos de texto son diferentes formas de organizar
+                la información dependiendo de la intención del autor.
+                Cada uno tiene características propias y se utiliza
+                para comunicar algo específico.
+            </p>
+
+            <h4>Principales tipos de texto</h4>
+
+            <div class="tipos-grid">
+
+                <div class="tipo-item">
+                    <span>📖</span>
+                    <h4>Narrativo</h4>
+                    <p>
+                        Cuenta acontecimientos reales o imaginarios
+                        mediante personajes, lugares y acciones.
+                    </p>
+                    <small>Ejemplo: cuentos y novelas.</small>
+                </div>
+
+                <div class="tipo-item">
+                    <span>🎨</span>
+                    <h4>Descriptivo</h4>
+                    <p>
+                        Explica cómo es una persona, objeto,
+                        lugar o situación mediante características.
+                    </p>
+                    <small>Ejemplo: descripción de un paisaje.</small>
+                </div>
+
+                <div class="tipo-item">
+                    <span>📚</span>
+                    <h4>Expositivo</h4>
+                    <p>
+                        Presenta información y explica un tema
+                        de manera clara y objetiva.
+                    </p>
+                    <small>Ejemplo: libros de texto.</small>
+                </div>
+
+                <div class="tipo-item">
+                    <span>💬</span>
+                    <h4>Argumentativo</h4>
+                    <p>
+                        Defiende una opinión utilizando razones,
+                        explicaciones y evidencias.
+                    </p>
+                    <small>Ejemplo: ensayos de opinión.</small>
+                </div>
+
+                <div class="tipo-item">
+                    <span>📋</span>
+                    <h4>Instructivo</h4>
+                    <p>
+                        Indica los pasos que deben seguirse
+                        para realizar una actividad.
+                    </p>
+                    <small>Ejemplo: recetas y manuales.</small>
+                </div>
+
+            </div>
+
+            <div class="nota">
+                <strong>Recuerda:</strong>
+                Antes de escribir, identifica qué quieres comunicar.
+                Así podrás elegir el tipo de texto más adecuado.
+            </div>
+
+        </article>
+
+
+        <!-- CONECTORES -->
+        <article class="tema-card">
+
+            <div class="tema-numero">02</div>
+
+            <div class="tema-encabezado">
+
+                <span class="tema-icono">🔗</span>
+
+                <div>
+                    <span class="nivel">NIVEL INTERMEDIO</span>
+                    <h3>Conectores lógicos</h3>
+                </div>
+
+            </div>
+
+            <p>
+                Los conectores lógicos son palabras o expresiones
+                que relacionan las ideas de un texto. Ayudan a que
+                las oraciones tengan continuidad y que el lector
+                comprenda cómo se relaciona cada información.
+            </p>
+
+            <h4>Principales tipos de conectores</h4>
+
+            <div class="conectores-lista">
+
+                <div class="conector-item">
+                    <strong>Adición</strong>
+                    <span>Además, también, incluso.</span>
+                    <p>Agregan información a una idea.</p>
+                    <small>Ejemplo: Me gusta leer y, además, escribir.</small>
+                </div>
+
+                <div class="conector-item">
+                    <strong>Contraste</strong>
+                    <span>Sin embargo, aunque, en cambio.</span>
+                    <p>Expresan oposición entre dos ideas.</p>
+                    <small>Ejemplo: Estudié mucho; sin embargo, estaba nervioso.</small>
+                </div>
+
+                <div class="conector-item">
+                    <strong>Causa</strong>
+                    <span>Porque, debido a que, ya que.</span>
+                    <p>Explican el motivo de una situación.</p>
+                    <small>Ejemplo: Llegué temprano porque salí antes.</small>
+                </div>
+
+                <div class="conector-item">
+                    <strong>Consecuencia</strong>
+                    <span>Por lo tanto, por eso, en consecuencia.</span>
+                    <p>Presentan el resultado de una acción.</p>
+                    <small>Ejemplo: No estudió; por lo tanto, tuvo dificultades.</small>
+                </div>
+
+                <div class="conector-item">
+                    <strong>Orden</strong>
+                    <span>Primero, después, finalmente.</span>
+                    <p>Organizan las ideas o acciones.</p>
+                    <small>Ejemplo: Primero investiga y después redacta.</small>
+                </div>
+
+                <div class="conector-item">
+                    <strong>Explicación</strong>
+                    <span>Es decir, en otras palabras, o sea.</span>
+                    <p>Aclaran o explican una idea.</p>
+                    <small>Ejemplo: Es autodidacta, es decir, aprende por sí mismo.</small>
+                </div>
+
+            </div>
+
+            <div class="ejemplo-destacado">
+
+                <h4>Observa la diferencia</h4>
+
+                <p>
+                    <strong>Sin conector:</strong>
+                    Estudié mucho. No aprobé el examen.
+                </p>
+
+                <p>
+                    <strong>Con conector:</strong>
+                    Estudié mucho; sin embargo, no aprobé el examen.
+                </p>
+
+                <small>
+                    El conector permite expresar claramente la relación
+                    de contraste entre ambas ideas.
+                </small>
+
+            </div>
+
+        </article>
+
+
+        <!-- COHERENCIA Y COHESIÓN -->
+        <article class="tema-card">
+
+            <div class="tema-numero">03</div>
+
+            <div class="tema-encabezado">
+
+                <span class="tema-icono">🧩</span>
+
+                <div>
+                    <span class="nivel">NIVEL AVANZADO</span>
+                    <h3>Coherencia y cohesión</h3>
+                </div>
+
+            </div>
+
+            <p>
+                La coherencia y la cohesión son dos características
+                fundamentales de cualquier texto. Aunque están
+                relacionadas, cada una cumple una función diferente.
+            </p>
+
+
+            <div class="comparacion">
+
+                <div class="comparacion-card">
+
+                    <span class="comparacion-icono">💡</span>
+
+                    <h4>Coherencia</h4>
+
+                    <p>
+                        Es la relación lógica entre las ideas de un texto.
+                        Permite que toda la información tenga sentido
+                        y se mantenga relacionada con el tema principal.
+                    </p>
+
+                    <strong>Ejemplo:</strong>
+
+                    <small>
+                        El agua es indispensable para los seres vivos.
+                        Por eso, debemos evitar desperdiciarla.
+                    </small>
+
+                </div>
+
+
+                <div class="comparacion-card">
+
+                    <span class="comparacion-icono">🔗</span>
+
+                    <h4>Cohesión</h4>
+
+                    <p>
+                        Es la unión entre palabras, oraciones y párrafos
+                        mediante conectores, pronombres y otros recursos
+                        del lenguaje.
+                    </p>
+
+                    <strong>Ejemplo:</strong>
+
+                    <small>
+                        María compró un libro. Ella lo leerá durante
+                        las vacaciones.
+                    </small>
+
+                </div>
+
+            </div>
+
+
+            <h4>Características de un texto bien estructurado</h4>
+
+            <ul>
+
+                <li>
+                    <strong>Unidad temática:</strong>
+                    todas las ideas deben relacionarse con el tema principal.
+                </li>
+
+                <li>
+                    <strong>Orden lógico:</strong>
+                    la información debe presentarse de manera organizada.
+                </li>
+
+                <li>
+                    <strong>Uso de conectores:</strong>
+                    ayudan a relacionar las oraciones y los párrafos.
+                </li>
+
+                <li>
+                    <strong>Evitar repeticiones:</strong>
+                    se deben utilizar sinónimos y pronombres cuando sea adecuado.
+                </li>
+
+                <li>
+                    <strong>Claridad:</strong>
+                    las ideas deben expresarse de forma sencilla y comprensible.
+                </li>
+
+            </ul>
+
+
+            <div class="ejemplo-destacado">
+
+                <h4>Ejemplo de un párrafo coherente y cohesionado</h4>
+
+                <p>
+                    La lectura es una actividad importante para el aprendizaje.
+                    Además, permite conocer nuevas palabras y mejorar
+                    la comprensión. Por esta razón, es recomendable
+                    dedicar algunos minutos al día a leer.
+                </p>
+
+                <small>
+                    Las ideas mantienen un mismo tema y los conectores
+                    ayudan a relacionarlas.
+                </small>
+
+            </div>
+
+        </article>
+
+
+        <!-- ESTRUCTURA DE UN TEXTO -->
+        <article class="tema-card">
+
+            <div class="tema-numero">04</div>
+
+            <div class="tema-encabezado">
+
+                <span class="tema-icono">📝</span>
+
+                <div>
+                    <span class="nivel">APLICACIÓN PRÁCTICA</span>
+                    <h3>Estructura de un texto</h3>
+                </div>
+
+            </div>
+
+            <p>
+                Para redactar correctamente es importante dividir
+                la información en partes. La mayoría de los textos
+                escolares utilizan una estructura formada por
+                introducción, desarrollo y conclusión.
+            </p>
+
+
+            <div class="estructura-lista">
+
+                <div class="estructura-item">
+                    <span>01</span>
+                    <div>
+                        <h4>Introducción</h4>
+                        <p>
+                            Presenta el tema del que se hablará y ofrece
+                            una idea general para orientar al lector.
+                        </p>
+                        <small>
+                            Ejemplo: La contaminación es uno de los
+                            problemas ambientales más importantes.
+                        </small>
+                    </div>
+                </div>
+
+                <div class="estructura-item">
+                    <span>02</span>
+                    <div>
+                        <h4>Desarrollo</h4>
+                        <p>
+                            Explica las ideas principales mediante
+                            argumentos, ejemplos y datos.
+                        </p>
+                        <small>
+                            Ejemplo: Los residuos y las emisiones
+                            contaminantes afectan el medio ambiente.
+                        </small>
+                    </div>
+                </div>
+
+                <div class="estructura-item">
+                    <span>03</span>
+                    <div>
+                        <h4>Conclusión</h4>
+                        <p>
+                            Resume las ideas más importantes y presenta
+                            una reflexión o cierre del tema.
+                        </p>
+                        <small>
+                            Ejemplo: Por ello, es necesario adoptar
+                            hábitos que reduzcan la contaminación.
+                        </small>
+                    </div>
+                </div>
+
+            </div>
+
+
+            <div class="nota">
+                <strong>Consejo:</strong>
+                Antes de comenzar un texto, realiza un pequeño esquema
+                con tus ideas principales. Esto te ayudará a mantener
+                el orden y evitar que tu redacción pierda el sentido.
+            </div>
+
+        </article>
+
+    </section>
+
+
+    <!-- EJERCICIOS -->
+    <section class="ejercicios" id="ejercicios">
+
+        <div class="titulo-seccion">
+
+            <span>PON A PRUEBA TUS CONOCIMIENTOS</span>
+
+            <h2>Ejercicios de redacción</h2>
+
+            <p>
+                Resuelve las siguientes preguntas de nivel secundaria
+                y preparatoria. Demuestra lo que has aprendido.
+            </p>
+
+        </div>
+
+
+        <div class="nivel-ejercicios">
+
+            <span>✦ NIVEL SECUNDARIA Y PREPARATORIA</span>
+
+            <h3>Selecciona la respuesta correcta</h3>
+
+        </div>
+
+
+        <form id="formulario-redaccion">
+
+
+            <!-- PREGUNTA 1 -->
+            <div class="pregunta" data-answer="a">
+
+                <span class="pregunta-numero">PREGUNTA 01</span>
+
+                <h3>
+                    ¿Cuál es la principal finalidad de un texto narrativo?
+                </h3>
+
+                <label>
+                    <input type="radio" name="p1" value="a">
+                    A) Contar acontecimientos o historias.
+                </label>
+
+                <label>
+                    <input type="radio" name="p1" value="b">
+                    B) Dar instrucciones.
+                </label>
+
+                <label>
+                    <input type="radio" name="p1" value="c">
+                    C) Defender una opinión.
+                </label>
+
+            </div>
+
+
+            <!-- PREGUNTA 2 -->
+            <div class="pregunta" data-answer="c">
+
+                <span class="pregunta-numero">PREGUNTA 02</span>
+
+                <h3>
+                    ¿Qué tipo de texto explica información de manera objetiva?
+                </h3>
+
+                <label>
+                    <input type="radio" name="p2" value="a">
+                    A) Narrativo.
+                </label>
+
+                <label>
+                    <input type="radio" name="p2" value="b">
+                    B) Argumentativo.
+                </label>
+
+                <label>
+                    <input type="radio" name="p2" value="c">
+                    C) Expositivo.
+                </label>
+
+            </div>
+
+
+            <!-- PREGUNTA 3 -->
+            <div class="pregunta" data-answer="b">
+
+                <span class="pregunta-numero">PREGUNTA 03</span>
+
+                <h3>
+                    ¿Cuál de los siguientes es un conector de contraste?
+                </h3>
+
+                <label>
+                    <input type="radio" name="p3" value="a">
+                    A) Además.
+                </label>
+
+                <label>
+                    <input type="radio" name="p3" value="b">
+                    B) Sin embargo.
+                </label>
+
+                <label>
+                    <input type="radio" name="p3" value="c">
+                    C) Finalmente.
+                </label>
+
+            </div>
+
+
+            <!-- PREGUNTA 4 -->
+            <div class="pregunta" data-answer="a">
+
+                <span class="pregunta-numero">PREGUNTA 04</span>
+
+                <h3>
+                    ¿Qué conector expresa una consecuencia?
+                </h3>
+
+                <label>
+                    <input type="radio" name="p4" value="a">
+                    A) Por lo tanto.
+                </label>
+
+                <label>
+                    <input type="radio" name="p4" value="b">
+                    B) Aunque.
+                </label>
+
+                <label>
+                    <input type="radio" name="p4" value="c">
+                    C) Es decir.
+                </label>
+
+            </div>
+
+
+            <!-- PREGUNTA 5 -->
+            <div class="pregunta" data-answer="c">
+
+                <span class="pregunta-numero">PREGUNTA 05</span>
+
+                <h3>
+                    ¿Qué significa que un texto tenga coherencia?
+                </h3>
+
+                <label>
+                    <input type="radio" name="p5" value="a">
+                    A) Que tenga muchas palabras.
+                </label>
+
+                <label>
+                    <input type="radio" name="p5" value="b">
+                    B) Que todas sus oraciones sean largas.
+                </label>
+
+                <label>
+                    <input type="radio" name="p5" value="c">
+B) Que todas sus oraciones sean largas.
+                </label>
+
+                <label>
+                    <input type="radio" name="p5" value="c">
+                    C) Que sus ideas tengan sentido y relación entre sí.
+                </label>
+
+            </div>
+
+
+            <!-- PREGUNTA 6 -->
+            <div class="pregunta" data-answer="b">
+
+                <span class="pregunta-numero">PREGUNTA 06</span>
+
+                <h3>
+                    ¿Qué recurso permite unir las ideas de un texto?
+                </h3>
+
+                <label>
+                    <input type="radio" name="p6" value="a">
+                    A) Los títulos.
+                </label>
+
+                <label>
+                    <input type="radio" name="p6" value="b">
+                    B) Los conectores lógicos.
+                </label>
+
+                <label>
+                    <input type="radio" name="p6" value="c">
+                    C) Las imágenes.
+                </label>
+
+            </div>
+
+
+            <!-- PREGUNTA 7 -->
+            <div class="pregunta" data-answer="a">
+
+                <span class="pregunta-numero">PREGUNTA 07</span>
+
+                <h3>
+                    ¿Cuál es la función de la introducción?
+                </h3>
+
+                <label>
+                    <input type="radio" name="p7" value="a">
+                    A) Presentar el tema.
+                </label>
+
+                <label>
+                    <input type="radio" name="p7" value="b">
+                    B) Despedirse del lector.
+                </label>
+
+                <label>
+                    <input type="radio" name="p7" value="c">
+                    C) Presentar únicamente ejemplos.
+                </label>
+
+            </div>
+
+
+            <!-- PREGUNTA 8 -->
+            <div class="pregunta" data-answer="c">
+
+                <span class="pregunta-numero">PREGUNTA 08</span>
+
+                <h3>
+                    ¿Qué caracteriza a un texto argumentativo?
+                </h3>
+
+                <label>
+                    <input type="radio" name="p8" value="a">
+                    A) Cuenta una historia imaginaria.
+                </label>
+
+                <label>
+                    <input type="radio" name="p8" value="b">
+                    B) Explica los pasos de una actividad.
+                </label>
+
+                <label>
+                    <input type="radio" name="p8" value="c">
+                    C) Defiende una opinión mediante argumentos.
+                </label>
+
+            </div>
+
+
+            <!-- RESULTADOS -->
+            <div class="resultado" id="resultado" aria-live="polite"></div>
+
+            <div class="botones-ejercicios">
+
+                <button type="submit" class="boton-calificar">
+                    Comprobar mis respuestas
+                </button>
+
+                <button type="button" id="reiniciar" class="boton-reiniciar">
+                    Volver a intentar
+                </button>
+
+                <a href="{{ url_for('ejercicios_redaccion') }}" class="gold-button">
+                     VOLVER ARRIBA:clic aqui
+                </a>
+
+
+
+            </div>
+
+        </form>
+
+    </section>
+
+
+</main>
+
+
+<!-- PIE DE PÁGINA -->
+<footer class="pie-pagina">
+
+
+    <p>
+        Mundo del Saber · Aprende, practica y descubre.
+    </p>
+
+</footer>
+
+
+<script src="{{ url_for('static', filename='js/redaccion.js') }}" defer></script>
+
+</body>
+</html>

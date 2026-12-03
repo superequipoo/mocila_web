@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Matemáticas | 3.º de Secundaria</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/matematicas_3año.css') }}">
+</head>
+<body>
+  <header class="encabezado" id="inicio">
+    <a class="marca" href="#inicio">
+      <span class="sello">M</span>
+      <span>MI CUADERNO <strong>DE NÚMEROS</strong>
+        <small>CONTAR · PENSAR · DESCUBRIR</small>
+      </span>
+    </a>
+
+    <nav aria-label="Navegación principal">
+      <a href="#temas">Temas</a>
+      <a href="#reto">Reto</a>
+      <a href="#ruta">Mi recorrido</a>
+    </nav>
+
+    <a class="boton-nav" href="#temas">¡Vamos! ↗</a>
+  </header>
+
+  <main>
+    <section class="portada">
+      <div class="texto-portada">
+        <p class="etiqueta">3.º DE SECUNDARIA · MATEMÁTICAS</p>
+        <h1>Analiza,<br>representa y<br><em>argumenta.</em></h1>
+        <p class="descripcion">
+          Usa expresiones, gráficas y datos para explorar situaciones
+          y explicar tus conclusiones.
+        </p>
+        <a class="boton rojo" href="#temas">Conocer los temas <span>→</span></a>
+         <a class="boton rojo" href="{{ url_for('matematicas')}}">Volver a secciones <span>→</span></a>
+
+        <p class="nota-portada">✦ Cada representación ayuda a ver una nueva conexión.</p>
+      </div>
+
+      <div class="ilustracion" aria-label="Ilustración decorativa de una gráfica y expresiones matemáticas">
+        <div class="aro aro-grande"></div>
+        <div class="aro aro-pequeno"></div>
+        <div class="grafica">
+          <span class="eje eje-x"></span>
+          <span class="eje eje-y"></span>
+          <span class="parabola"></span>
+          <span class="punto punto-uno"></span>
+          <span class="punto punto-dos"></span>
+          <span class="punto punto-tres"></span>
+        </div>
+        <span class="simbolo simbolo-x">x²</span>
+        <span class="simbolo simbolo-pi">π</span>
+        <span class="simbolo simbolo-f">f(x)</span>
+        <p>EXPRESIONES · GRÁFICAS · DATOS</p>
+      </div>
+
+      <div class="pie-portada">
+        <span>03 / 03</span><span class="linea-pie"></span>
+        <span>EXPLORA, JUSTIFICA Y DESCUBRE</span>
+      </div>
+    </section>
+
+    <section class="temas" id="temas">
+      <div class="introduccion">
+        <p class="subtitulo">¿QUÉ VAMOS A DESCUBRIR?</p>
+        <h2>Modelos para<br><em>entender relaciones.</em></h2>
+        <p>
+          Representa situaciones con expresiones, tablas y gráficas.
+          Después, analiza qué significan tus resultados.
+        </p>
+        <a class="enlace" href="#ruta">VER MI RECORRIDO →</a>
+      </div>
+
+      <div class="tarjetas">
+        <article class="tarjeta">
+          <div class="imagen-tarjeta algebra"><span>01</span><b>x² + 3x</b></div>
+          <div class="contenido-tarjeta">
+            <p class="categoria">ÁLGEBRA</p>
+            <h3>Expresar relaciones</h3>
+            <p>Representa situaciones con expresiones y ecuaciones.</p>
+            <a href="{{ url_for('algebra_2sec')}}">Ver más <span>↗</span></a>
+          </div>
+        </article>
+
+        <article class="tarjeta">
+          <div class="imagen-tarjeta funciones"><span>02</span><b>f(x)</b></div>
+          <div class="contenido-tarjeta">
+            <p class="categoria">FUNCIONES Y GRÁFICAS</p>
+            <h3>Leer los cambios</h3>
+            <p>Relaciona tablas, gráficas y expresiones para identificar patrones.</p>
+            <a href="{{ url_for('funciones_2sec')}}">Ver más <span>↗</span></a>
+          </div>
+        </article>
+
+        <article class="tarjeta">
+          <div class="imagen-tarjeta datos"><span>03</span><b>∑</b></div>
+          <div class="contenido-tarjeta">
+            <p class="categoria">DATOS Y AZAR</p>
+            <h3>Interpretar resultados</h3>
+            <p>Organiza información y utiliza los datos para sustentar conclusiones.</p>
+            <a href="{{ url_for('datos_azar')}}">Ver más <span>↗</span></a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="reto" id="reto">
+      <div class="ilustracion-reto">
+        <span class="cuadricula"></span>
+        <span class="eje-reto eje-horizontal"></span>
+        <span class="eje-reto eje-vertical"></span>
+        <span class="curva-reto"></span>
+        <span class="punto-reto punto-a"></span>
+        <span class="punto-reto punto-b"></span>
+        <p class="texto-imagen">De una tabla<br>a una gráfica.<br>¿Qué descubres?</p>
+        <small>RETO DE LA UNIDAD</small>
+      </div>
+
+      <div class="contenido-reto">
+        <p class="subtitulo">¡MANOS A LA OBRA!</p>
+        <h2>Explora una<br><em>relación cuadrática</em></h2>
+        <p>
+          Organiza algunos valores en una tabla, representa los pares
+          en una gráfica y observa qué forma aparece.
+        </p>
+        <a class="boton oscuro" href="{{ url_for('relacion_cuadratica')}}">Ver los pasos →</a>
+
+        <div class="datos">
+          <span>RETO 01</span>
+          <span>ÁLGEBRA · GRÁFICAS</span>
+          <span>3 PASOS</span>
+        </div>
+      </div>
+
+      <div class="mini-pasos">
+        <div><span>🔢</span><b>Calcula</b><small>Completa una tabla</small></div>
+        <div><span>📈</span><b>Representa</b><small>Ubica los puntos</small></div>
+        <div><span>💡</span><b>Concluye</b><small>Describe el patrón</small></div>
+      </div>
+    </section>
+
+    <section class="ruta" id="ruta">
+      <div class="ruta-titulo">
+        <p class="subtitulo">MI RECORRIDO</p>
+        <h2>De los datos<br>a <em>una conclusión.</em></h2>
+      </div>
+
+      <div class="pasos-ruta">
+        <article>
+          <span>01</span>
+          <h3>Comprendo</h3>
+          <p>Identifico la situación y lo que quiero averiguar.</p>
+        </article>
+        <article>
+          <span>02</span>
+          <h3>Modelo</h3>
+          <p>Elijo una expresión, tabla o gráfica.</p>
+        </article>
+        <article>
+          <span>03</span>
+          <h3>Analizo</h3>
+          <p>Busco relaciones y compruebo los resultados.</p>
+        </article>
+        <article>
+          <span>04</span>
+          <h3>Argumento</h3>
+          <p>Explico mi conclusión con pasos claros.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="consejo">
+      <div class="dibujo-consejo">
+        <div class="hojita">
+          <span>MI CONCLUSIÓN</span>
+          <i></i><i></i><i></i>
+          <b>∴</b>
+        </div>
+        <span class="lapiz">✎</span>
+      </div>
+
+      <div class="texto-consejo">
+        <p class="subtitulo">UN CONSEJO PARA TI</p>
+        <h2>No solo importa<br>la respuesta: explica <em>por qué.</em></h2>
+        <blockquote>
+          “Usa una tabla, una gráfica o un ejemplo para mostrar cómo apoyas tu conclusión.”
+        </blockquote>
+        <p class="firma">✦ MI CUADERNO DE NÚMEROS</p>
+      </div>
+    </section>
+
+    <section class="invitacion">
+      <div>
+        <p class="subtitulo">¿LISTO PARA EMPEZAR?</p>
+        <h2>Explora las relaciones.<br><em>Explica lo que descubras.</em></h2>
+      </div>
+      <a class="boton rojo" href="#temas">¡Empezar! →</a>
+      <span class="adorno">∑</span>
+    </section>
+  </main>
+
+  <footer>
+    <div>
+      <a class="marca" href="#inicio">
+        <span class="sello">M</span>
+        <span>MI CUADERNO <strong>DE NÚMEROS</strong>
+          <small>CONTAR · PENSAR · DESCUBRIR</small>
+        </span>
+      </a>
+      <p>Matemáticas<br>3.º de secundaria</p>
+    </div>
+
+    <div class="enlaces-pie">
+      <strong>EXPLORA</strong>
+      <a href="#temas">Temas</a>
+      <a href="#reto">Reto de la unidad</a>
+      <a href="#ruta">Mi recorrido</a>
+    </div>
+
+    <div class="recuerda">
+      <strong>RECUERDA</strong>
+      <p>Representar con claridad.<br>Argumentar tus ideas.</p>
+    </div>
+
+    <small class="copyright">© 2026 · MI CUADERNO DE NÚMEROS</small>
+  </footer>
+</body>
+</html>

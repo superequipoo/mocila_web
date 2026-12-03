@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aritmética: secundaria y preparatoria</title>
+          
+  
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/aritmetica.css') }}">
+
+</head>
+<body>
+  <header class="encabezado">
+    <a class="logo" href="#inicio">∑ Aritmética</a>
+    <nav aria-label="Navegación principal">
+      <a href="#basicos">Básicos</a>
+      <a href="#fracciones">Fracciones</a>
+      <a href="#preparatoria">Preparatoria</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="portada" id="inicio">
+      <span class="etiqueta">GUÍA DE ESTUDIO</span>
+      <h1>Aritmética paso a paso</h1>
+      <p>Conceptos importantes para repasar temas de secundaria y preparatoria, desde las operaciones básicas hasta las razones y proporciones.</p>
+      <a class="boton" href="#basicos">Comenzar lectura</a>
+        <a href="{{ url_for('matematicas')}}" class="boton-principal">
+            volver a matematicas:clic aqui
+        </a>
+    </section>
+
+    <section class="introduccion" id="basicos">
+      <div>
+        <span class="sobrelinea">CONCEPTOS FUNDAMENTALES</span>
+        <h2>¿Qué es la aritmética?</h2>
+        <p>La aritmética estudia los números y las operaciones que se realizan con ellos. Permite resolver situaciones cotidianas, como calcular precios, repartir cantidades, medir distancias y comparar datos.</p>
+        <p>Para resolver una operación, es importante identificar los números, los signos y el orden en que deben hacerse los cálculos.</p>
+      </div>
+      <aside class="dato">
+        <span aria-hidden="true">✦</span>
+        <h3>Conjuntos numéricos</h3>
+        <p>Los números naturales sirven para contar; los enteros incluyen negativos y cero; los racionales pueden escribirse como fracción; y los reales incluyen también números como √2 y π.</p>
+      </aside>
+    </section>
+
+    <section class="temas">
+      <div class="titulo-seccion">
+        <span>SECUNDARIA</span>
+        <h2>Operaciones y números</h2>
+        <p>Estos temas forman la base para trabajar con expresiones más complejas.</p>
+      </div>
+
+      <div class="tarjetas">
+        <article class="tarjeta">
+          <span>＋</span>
+          <h3>Operaciones básicas</h3>
+          <p>La suma reúne cantidades; la resta calcula diferencias; la multiplicación representa sumas repetidas; y la división reparte en partes iguales.</p>
+          <strong>18 ÷ 3 = 6</strong>
+        </article>
+
+        <article class="tarjeta">
+          <span>±</span>
+          <h3>Números enteros</h3>
+          <p>Incluyen números positivos, negativos y el cero. En la recta numérica, los positivos están a la derecha del cero y los negativos a la izquierda.</p>
+          <strong>−4 + 7 = 3</strong>
+        </article>
+
+        <article class="tarjeta">
+          <span>½</span>
+          <h3>Fracciones</h3>
+          <p>El numerador indica cuántas partes se consideran y el denominador en cuántas partes iguales se divide el entero.</p>
+          <strong>½ + ¼ = ¾</strong>
+        </article>
+
+        <article class="tarjeta">
+          <span>%</span>
+          <h3>Decimales y porcentajes</h3>
+          <p>Un porcentaje representa una cantidad de cada cien. Puede convertirse a decimal dividiéndolo entre 100.</p>
+          <strong>35 % = 0.35</strong>
+        </article>
+      </div>
+
+      <div class="ejemplo" id="fracciones">
+        <h3>Jerarquía de operaciones</h3>
+        <p>Para calcular expresiones combinadas, sigue este orden: primero los paréntesis; luego potencias y raíces; después multiplicaciones y divisiones; y finalmente sumas y restas. Si hay operaciones del mismo nivel, resuelve de izquierda a derecha.<br><strong>6 + 2 × 3 = 6 + 6 = 12</strong></p>
+      </div>
+
+      <div class="nota">
+        <strong>Reglas de signos:</strong> al multiplicar o dividir dos números con el mismo signo, el resultado es positivo. Si tienen signos distintos, el resultado es negativo. Por ejemplo, (−4)(−2) = 8 y (−12) ÷ 3 = −4.
+      </div>
+
+      <div class="ejemplo">
+        <h3>Razones y proporciones</h3>
+        <p>Una razón compara dos cantidades mediante una división. Una proporción indica que dos razones son equivalentes. Se puede usar para encontrar un valor desconocido.<br><strong>2/3 = 4/6</strong> porque ambas fracciones representan la misma proporción.</p>
+      </div>
+    </section>
+
+    <section class="introduccion" id="preparatoria">
+      <div>
+        <span class="sobrelinea">PREPARATORIA</span>
+        <h2>Potencias, raíces y notación científica</h2>
+        <p>Una potencia expresa una multiplicación repetida: en 2⁴, el 2 es la base y el 4 es el exponente; por eso, 2⁴ = 2 × 2 × 2 × 2 = 16.</p>
+        <p>La raíz cuadrada busca el número que, multiplicado por sí mismo, produce otro número. Por ejemplo, √49 = 7 porque 7 × 7 = 49.</p>
+        <p>La notación científica permite escribir números muy grandes o muy pequeños de forma compacta: 450 000 = 4.5 × 10⁵.</p>
+      </div>
+      <aside class="dato">
+        <span aria-hidden="true">π</span>
+        <h3>Valor absoluto</h3>
+        <p>El valor absoluto representa la distancia de un número al cero, sin considerar el signo. Se escribe entre barras: |−9| = 9 y |5| = 5.</p>
+      </aside>
+    </section>
+
+    <section class="temas">
+      <div class="titulo-seccion">
+        <span>APLICACIONES</span>
+        <h2>Proporcionalidad e interés</h2>
+        <p>La aritmética también ayuda a comparar cantidades y resolver situaciones financieras sencillas.</p>
+      </div>
+
+      <div class="tarjetas">
+        <article class="tarjeta">
+          <span>∝</span>
+          <h3>Proporción directa</h3>
+          <p>Dos cantidades son directamente proporcionales cuando al aumentar una, la otra aumenta en la misma razón.</p>
+          <strong>Más artículos, mayor costo</strong>
+        </article>
+
+        <article class="tarjeta">
+          <span>↕</span>
+          <h3>Proporción inversa</h3>
+          <p>Dos cantidades son inversamente proporcionales cuando al aumentar una, la otra disminuye proporcionalmente.</p>
+          <strong>Más trabajadores, menos tiempo</strong>
+        </article>
+
+        <article class="tarjeta">
+          <span>$</span>
+          <h3>Porcentaje de una cantidad</h3>
+          <p>Para calcular un porcentaje, convierte el porcentaje a decimal y multiplícalo por la cantidad.</p>
+          <strong>20 % de 150 = 0.20 × 150 = 30</strong>
+        </article>
+
+        <article class="tarjeta">
+          <span>+</span>
+          <h3>Interés simple</h3>
+          <p>Se calcula sobre el capital inicial. La fórmula es interés = capital × tasa × tiempo.</p>
+          <strong>I = C × r × t</strong>
+        </article>
+      </div>
+
+      <div class="nota">
+        <strong>Consejo de estudio:</strong> antes de operar, revisa si los datos usan las mismas unidades. Al final, estima si el resultado es razonable y comprueba las operaciones inversas cuando sea posible.
+      </div>
+
+    </section>
+  </main>
+
+  <footer>Guía informativa de aritmética · Secundaria y preparatoria</footer>
+</body>
+</html>

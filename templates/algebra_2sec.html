@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Expresar relaciones | Álgebra</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/algebra_2sec.css') }}">
+  <script src="{{ url_for('static', filename='js/algebra_2sec.js') }}" defer></script>
+</head>
+<body>
+  <header class="encabezado">
+    <a class="marca" href="#inicio">
+      <span class="sello">x²</span>
+      <span>MATEMÁTICAS<small>EXPLORA Y DESCUBRE</small></span>
+    </a>
+    <nav>
+      <a href="#ideas">Ideas clave</a>
+      <a href="#ejemplo">Ejemplo</a>
+      <a class="boton-nav" href="#practica">Practicar</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="portada" id="inicio">
+      <p class="etiqueta">ÁLGEBRA · TERCERO DE SECUNDARIA</p>
+      <h1>Expresar<br><em>relaciones</em></h1>
+      <p class="introduccion">
+        Representa situaciones con expresiones y ecuaciones. Aprende a reconocer
+        qué cantidades cambian y cómo escribir la relación entre ellas.
+      </p>
+      <a class="boton" href="#ideas">EXPLORAR EL TEMA →</a>
+        <a class="boton" href="{{ url_for('matematicas_3año') }}">
+          Volver a secciones <span>→</span>
+        </a>
+      <div class="datos-portada">
+        <span>UNIDAD 01</span>
+        <span>ÁLGEBRA · EXPRESIONES</span>
+        <span>3 ACTIVIDADES</span>
+      </div>
+    </section>
+
+    <section class="seccion" id="ideas">
+      <div class="titulo-seccion">
+        <p class="etiqueta">IDEAS CLAVE</p>
+        <h2>¿Qué significa expresar una relación?</h2>
+        <p>Usamos letras para representar cantidades que pueden cambiar o que todavía no conocemos.</p>
+      </div>
+
+      <div class="tarjetas">
+        <article class="tarjeta">
+          <div class="ilustracion">
+            <span>x + 4</span><small>01</small>
+          </div>
+          <div class="tarjeta-contenido">
+            <p class="categoria">VARIABLES</p>
+            <h3>Una letra representa un valor</h3>
+            <p>En álgebra, x puede representar distintos números según la situación.</p>
+            <details>
+              <summary>Ver más <span>↗</span></summary>
+              <p>Si x representa la edad de una persona, x + 4 puede representar su edad dentro de cuatro años.</p>
+            </details>
+          </div>
+        </article>
+
+        <article class="tarjeta">
+          <div class="ilustracion ilustracion-fracciones">
+            <span>3x + 2</span><small>02</small>
+          </div>
+          <div class="tarjeta-contenido">
+            <p class="categoria">EXPRESIONES</p>
+            <h3>Representa una operación</h3>
+            <p>Una expresión combina números, letras y operaciones.</p>
+            <details>
+              <summary>Ver más <span>↗</span></summary>
+              <p>3x + 2 significa multiplicar x por 3 y después sumar 2.</p>
+            </details>
+          </div>
+        </article>
+
+        <article class="tarjeta">
+          <div class="ilustracion ilustracion-signos">
+            <span>x² + 3x</span><small>03</small>
+          </div>
+          <div class="tarjeta-contenido">
+            <p class="categoria">POTENCIAS</p>
+            <h3>Usa exponentes</h3>
+            <p>El exponente indica cuántas veces se multiplica una variable por sí misma.</p>
+            <details>
+              <summary>Ver más <span>↗</span></summary>
+              <p>x² significa x · x. Por ejemplo, si x = 2, entonces x² = 4.</p>
+            </details>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="seccion seccion-clara" id="ejemplo">
+      <div class="titulo-seccion">
+        <p class="etiqueta">EJEMPLO GUIADO</p>
+        <h2>De una situación a una expresión</h2>
+      </div>
+
+      <div class="ejemplo">
+        <div>
+          <p class="categoria">OBSERVA</p>
+          <h3>Un número y su doble</h3>
+          <p>Si un número es x, su cuadrado es x². Si además sumamos el triple del número, obtenemos x² + 3x.</p>
+          <p>Para x = 2: 2² + 3(2) = 4 + 6 = <strong>10</strong>.</p>
+        </div>
+        <div class="pasos">
+          <p><b>1</b> Elige una letra para el número desconocido: x.</p>
+          <p><b>2</b> Escribe el cuadrado del número: x².</p>
+          <p><b>3</b> Añade su triple: x² + 3x.</p>
+          <p class="resultado-ejemplo">La expresión cambia de valor cuando cambia <strong>x</strong>.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion practica" id="practica">
+      <div class="titulo-seccion">
+        <p class="etiqueta">PRACTICA A TU RITMO</p>
+        <h2>Calcula el valor de la expresión</h2>
+        <p>Sustituye la variable por el número indicado y resuelve.</p>
+      </div>
+
+      <div class="reto">
+        <div class="reto-cabecera">
+          <span id="contador">RETO</span>
+          <button class="boton-texto" id="nuevo-reto" type="button">Otro ejercicio ↗</button>
+        </div>
+
+        <p class="tipo-reto" id="tipo-reto">EXPRESIONES ALGEBRAICAS</p>
+        <p class="pregunta" id="pregunta"></p>
+        <p class="instruccion" id="instruccion"></p>
+
+        <form id="formulario">
+          <label for="respuesta">Escribe el resultado:</label>
+          <div class="campo-respuesta">
+            <input id="respuesta" type="number" step="1" required autocomplete="off">
+            <button class="boton" type="submit">COMPROBAR</button>
+          </div>
+        </form>
+
+        <p class="resultado" id="resultado" aria-live="polite"></p>
+        <p class="explicacion" id="explicacion"></p>
+      </div>
+
+      <p class="nota-practica">
+        Los ejercicios que aparecen se guardan en este navegador para evitar repetirlos.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p>MATEMÁTICAS · ÁLGEBRA</p>
+    <p>Representa · Sustituye · Resuelve</p>
+  </footer>
+</body>
+</html>

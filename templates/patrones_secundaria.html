@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Patrones y secuencias | Matemáticas</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/patrones_secundaria.css') }}">
+  <script src="{{ url_for('static', filename='js/patrones_secundaria.js') }}" defer></script>
+</head>
+<body>
+  <header class="encabezado" id="inicio">
+    <a class="marca" href="#inicio">
+      <span class="sello">P</span>
+      <span>MATEMÁTICAS
+        <small>SECUNDARIA · PATRONES</small>
+      </span>
+    </a>
+
+    <nav aria-label="Navegación principal">
+      <a href="#temas">Aprender</a>
+      <a href="#ejemplo">Ejemplo</a>
+      <a href="#practica">Practicar</a>
+    </nav>
+
+    <a class="boton-nav" href="#practica">Practicar ↗</a>
+  </header>
+
+  <main>
+    <section class="portada">
+      <p class="etiqueta">EMPECEMOS POR EXPLORAR</p>
+      <h1>Patrones y<br><em>secuencias</em></h1>
+      <p class="introduccion">
+        Cuando observas varios números o figuras, puedes encontrar
+        una regla que te ayude a descubrir qué sigue.
+      </p>
+      <a class="boton" href="#temas">Explorar el tema <span>→</span></a>
+        <a class="boton" href="{{ url_for('matematicas_1año') }}">
+          Volver a secciones <span>→</span>
+        </a>
+      <div class="datos-portada">
+        <span>OBSERVA</span>
+        <span>ENCUENTRA LA REGLA</span>
+        <span>CONTINÚA EL PATRÓN</span>
+      </div>
+    </section>
+
+    <section class="seccion" id="temas">
+      <div class="titulo-seccion">
+        <p class="etiqueta">01 · CONCEPTOS CLAVE</p>
+        <h2>¿Qué sigue?</h2>
+        <p>Busca qué cambia y qué se repite en cada secuencia.</p>
+      </div>
+
+      <div class="tarjetas">
+        <article class="tarjeta">
+          <div class="ilustracion ilustracion-patrones">
+            <span>○ △ □</span>
+            <small>01</small>
+          </div>
+          <div class="tarjeta-contenido">
+            <p class="categoria">PATRONES</p>
+            <h3>¿Qué sigue?</h3>
+            <p>
+              Encuentra regularidades en secuencias de números
+              y figuras.
+            </p>
+            <details>
+              <summary>Ver más <span>↗</span></summary>
+              <p>
+                Un patrón es algo que sigue una regla. Por ejemplo:
+                círculo, triángulo, cuadrado, círculo… La forma que sigue
+                después del cuadrado es el círculo.
+              </p>
+            </details>
+          </div>
+        </article>
+
+        <article class="tarjeta">
+          <div class="ilustracion ilustracion-numeros">
+            <span>2, 4, 6…</span>
+            <small>02</small>
+          </div>
+          <div class="tarjeta-contenido">
+            <p class="categoria">SECUENCIAS NUMÉRICAS</p>
+            <h3>Observa los cambios</h3>
+            <p>
+              Compara cada número con el que aparece antes.
+            </p>
+            <details>
+              <summary>Ver más <span>↗</span></summary>
+              <p>
+                En 2, 4, 6, 8… se suma 2 cada vez. La regla es
+                “aumenta de dos en dos”, así que sigue el 10.
+              </p>
+            </details>
+          </div>
+        </article>
+
+        <article class="tarjeta">
+          <div class="ilustracion ilustracion-regla">
+            <span>+ 3</span>
+            <small>03</small>
+          </div>
+          <div class="tarjeta-contenido">
+            <p class="categoria">REGLA</p>
+            <h3>Explica el patrón</h3>
+            <p>
+              Una regla cuenta qué operación se repite para pasar
+              de un término al siguiente.
+            </p>
+            <details>
+              <summary>Ver más <span>↗</span></summary>
+              <p>
+                En 5, 8, 11, 14… la regla es sumar 3.
+                Decir la regla ayuda a continuar la secuencia.
+              </p>
+            </details>
+          </div>
+        </article>
+
+        <article class="tarjeta">
+          <div class="ilustracion ilustracion-figuras">
+            <span>△ △△ △△△</span>
+            <small>04</small>
+          </div>
+          <div class="tarjeta-contenido">
+            <p class="categoria">FIGURAS</p>
+            <h3>Cuenta lo que crece</h3>
+            <p>
+              Las figuras también pueden seguir un patrón al agregar
+              o quitar partes.
+            </p>
+            <details>
+              <summary>Ver más <span>↗</span></summary>
+              <p>
+                Si una figura tiene 1 punto, la siguiente 2 y la siguiente 3,
+                cada paso agrega un punto. La próxima tendrá 4.
+              </p>
+            </details>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="seccion seccion-clara" id="ejemplo">
+      <div class="titulo-seccion">
+        <p class="etiqueta">02 · EJEMPLO RESUELTO</p>
+        <h2>Descubramos la regla</h2>
+      </div>
+
+      <div class="ejemplo">
+        <div>
+          <p class="categoria">SECUENCIA NUMÉRICA</p>
+          <h3>¿Qué número sigue? <span>4, 7, 10, 13, …</span></h3>
+          <p>
+            Compara cada término con el que aparece antes.
+            La diferencia entre ellos es siempre la misma.
+          </p>
+        </div>
+
+        <div class="pasos">
+          <p><b>01</b> De 4 a 7 se suma 3.</p>
+          <p><b>02</b> De 7 a 10 también se suma 3.</p>
+          <p><b>03</b> Sumamos 3 a 13: el siguiente es 16.</p>
+          <p class="resultado-ejemplo">La regla es <strong>sumar 3</strong>.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion practica" id="practica">
+      <div class="titulo-seccion">
+        <p class="etiqueta">03 · PRACTICA</p>
+        <h2>Ahora te toca</h2>
+        <p>Encuentra la regla y escribe el número que sigue.</p>
+      </div>
+
+      <div class="reto" aria-live="polite">
+        <div class="reto-cabecera">
+          <span id="numero-reto">EJERCICIO 01</span>
+          <button class="boton-texto" id="nuevo-reto" type="button">
+            Otro ejercicio ↻
+          </button>
+        </div>
+
+        <p id="tipo-reto" class="tipo-reto"></p>
+        <h3 id="pregunta" class="pregunta">Cargando ejercicio…</h3>
+        <p id="instruccion" class="instruccion"></p>
+
+        <form id="formulario">
+          <label for="respuesta">¿Qué número sigue?</label>
+          <div class="campo-respuesta">
+            <input
+              id="respuesta"
+              name="respuesta"
+              type="number"
+              step="any"
+              inputmode="numeric"
+              required
+            >
+            <button class="boton" type="submit">Revisar</button>
+          </div>
+        </form>
+
+        <p id="resultado" class="resultado" aria-live="polite"></p>
+        <div id="explicacion" class="explicacion" hidden></div>
+      </div>
+
+      <p class="nota-practica">
+        El navegador guarda los ejercicios que ya mostró para intentar
+        no repetirlos. Si borras los datos del sitio, el registro se reinicia.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <a class="marca" href="#inicio">AULA <span>MATEMÁTICA</span></a>
+    <p>Matemáticas de secundaria · Observa, encuentra la regla y continúa.</p>
+  </footer>
+</body>
+</html>

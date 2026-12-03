@@ -1,0 +1,338 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Lección de álgebra para segundo año de preparatoria.">
+  <title>Álgebra II | Matemáticas de Preparatoria</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/Algebra_2.css') }}">
+  <script src="{{ url_for('static', filename='js/Algebra_2.js') }}" defer></script>
+</head>
+<body>
+  <header class="encabezado" id="inicio">
+    <a class="marca" href="#inicio">
+      <span class="sello">A2</span>
+      <span>MATEMÁTICAS <strong>II</strong>
+        <small>ÁLGEBRA · SEGUNDO AÑO</small>
+      </span>
+    </a>
+
+    <nav aria-label="Navegación principal">
+      <a href="#conceptos">Conceptos</a>
+      <a href="#ejemplo">Ejemplo</a>
+      <a href="#practica">Práctica</a>
+    </nav>
+
+    <a class="boton-nav" href="#practica">Practicar ↗</a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-texto">
+        <p class="etiqueta">MATEMÁTICAS II <span>·</span> SEGUNDO AÑO DE PREPARATORIA</p>
+        <h1>Expresiones que<br>se transforman<br><em>en soluciones.</em></h1>
+        <p class="bajada">
+          Aprende a simplificar polinomios, factorizar expresiones
+          y resolver ecuaciones cuadráticas paso a paso.
+        </p>
+        <a class="boton boton-rojo" href="#conceptos">
+          Empezar la lección <span>→</span>
+        </a>
+        <a class="boton boton-rojo" href="{{ url_for('matematicas_2parcial') }}">
+          Volver a secciones <span>→</span>
+        </a>
+        <p class="hero-nota">ÁLGEBRA II <i></i> POLINOMIOS, FACTORIZACIÓN Y ECUACIONES</p>
+      </div>
+
+      <div class="hero-visual" aria-label="Expresiones algebraicas decorativas">
+        <div class="orbita"></div>
+        <span class="decoracion decoracion-uno">x² − 5x + 6</span>
+        <div class="expresion-hero">
+          <span>x²</span><i>+</i><span>bx</span><i>+</i><span>c</span>
+        </div>
+        <span class="decoracion decoracion-dos">(x − 2)(x − 3)</span>
+        <p>VARIABLES · FACTORES · ECUACIONES</p>
+      </div>
+    </section>
+
+    <section class="resumen">
+      <div>
+        <p class="eyebrow">PROPÓSITO DEL TEMA</p>
+        <h2>Encuentra el orden<br>en <em>el álgebra.</em></h2>
+      </div>
+
+      <p class="resumen-texto">
+        Practicarás operaciones con polinomios, productos notables,
+        factorización y ecuaciones de segundo grado. Estas herramientas
+        ayudan a representar situaciones y encontrar valores desconocidos.
+      </p>
+
+      <div class="meta">
+        <span>✦</span>
+        <p><b>Meta</b><small>Transformar y resolver</small></p>
+      </div>
+    </section>
+
+    <section class="contenido" id="conceptos">
+      <div class="bloque-intro">
+        <p class="eyebrow">CONCEPTOS CLAVE</p>
+        <h2>Las piezas<br>del <em>álgebra.</em></h2>
+        <p>
+          Identifica los términos, observa los exponentes y aplica
+          una propiedad a la vez.
+        </p>
+      </div>
+
+      <div class="conceptos">
+        <article class="concepto">
+          <span class="concepto-numero">01</span>
+          <div class="icono">x²</div>
+          <h3>Polinomios</h3>
+          <p>
+            Son expresiones formadas por términos con variables,
+            exponentes enteros no negativos y constantes.
+          </p>
+          <div class="ejemplo">Ejemplo: <b>3x² − 2x + 5</b></div>
+        </article>
+
+        <article class="concepto">
+          <span class="concepto-numero">02</span>
+          <div class="icono">ab</div>
+          <h3>Términos semejantes</h3>
+          <p>
+            Tienen las mismas variables elevadas a los mismos exponentes.
+            Se suman o restan sus coeficientes.
+          </p>
+          <div class="ejemplo">Ejemplo: <b>4x + 3x = 7x</b></div>
+        </article>
+
+        <article class="concepto">
+          <span class="concepto-numero">03</span>
+          <div class="icono">( )</div>
+          <h3>Productos notables</h3>
+          <p>
+            Son multiplicaciones con patrones que permiten desarrollar
+            expresiones de forma directa.
+          </p>
+          <div class="ejemplo"><b>(a + b)² = a² + 2ab + b²</b></div>
+        </article>
+
+        <article class="concepto">
+          <span class="concepto-numero">04</span>
+          <div class="icono">x²</div>
+          <h3>Factorización</h3>
+          <p>
+            Consiste en escribir un polinomio como producto de expresiones
+            más sencillas llamadas factores.
+          </p>
+          <div class="ejemplo"><b>x² − 5x + 6 = (x − 2)(x − 3)</b></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="reglas">
+      <div>
+        <p class="eyebrow">HERRAMIENTAS PARA RESOLVER</p>
+        <h2>Avanza paso a <em>paso.</em></h2>
+      </div>
+
+      <div class="reglas-grid">
+        <article>
+          <span>01</span>
+          <h3>Reduce términos</h3>
+          <p>Ordena y combina solo los términos que sean semejantes.</p>
+        </article>
+        <article>
+          <span>02</span>
+          <h3>Aplica propiedades</h3>
+          <p>Usa la distributiva: a(b + c) = ab + ac.</p>
+        </article>
+        <article>
+          <span>03</span>
+          <h3>Busca factores</h3>
+          <p>Revisa si hay factor común o un patrón notable.</p>
+        </article>
+        <article>
+          <span>04</span>
+          <h3>Comprueba raíces</h3>
+          <p>Sustituye cada solución en la ecuación original.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="ejemplo-resuelto" id="ejemplo">
+      <div class="ejemplo-intro">
+        <p class="eyebrow">EJEMPLO PASO A PASO</p>
+        <h2>Resolvamos<br><em>x² − 5x + 6 = 0.</em></h2>
+        <p>
+          Buscamos dos números cuyo producto sea 6
+          y cuya suma sea −5.
+        </p>
+      </div>
+
+      <div class="solucion">
+        <div class="paso">
+          <span>01</span>
+          <p>Factorizamos el trinomio:<br><b>x² − 5x + 6 = (x − 2)(x − 3)</b></p>
+        </div>
+        <div class="paso">
+          <span>02</span>
+          <p>Igualamos cada factor a cero:<br><b>x − 2 = 0</b> o <b>x − 3 = 0</b></p>
+        </div>
+        <div class="paso">
+          <span>03</span>
+          <p>Despejamos:<br><b>x = 2</b> o <b>x = 3</b></p>
+        </div>
+        <div class="respuesta-ejemplo">
+          <small>COMPROBACIÓN</small>
+          <strong>Las dos soluciones hacen verdadera la ecuación.</strong>
+        </div>
+      </div>
+    </section>
+
+    <section class="contenido">
+      <div class="bloque-intro">
+        <p class="eyebrow">UNA FÓRMULA GENERAL</p>
+        <h2>Cuando no se<br>puede <em>factorizar fácil.</em></h2>
+        <p>
+          La fórmula cuadrática permite resolver cualquier ecuación
+          de la forma ax² + bx + c = 0, con a distinto de cero.
+        </p>
+      </div>
+
+      <div class="conceptos">
+        <article class="concepto">
+          <span class="concepto-numero">05</span>
+          <div class="icono">±</div>
+          <h3>Fórmula cuadrática</h3>
+          <p>
+            Identifica los coeficientes a, b y c y sustitúyelos
+            con cuidado en la fórmula.
+          </p>
+          <div class="ejemplo">
+            <b>x = (−b ± √(b² − 4ac)) ÷ 2a</b>
+          </div>
+        </article>
+
+        <article class="concepto">
+          <span class="concepto-numero">06</span>
+          <div class="icono">Δ</div>
+          <h3>Discriminante</h3>
+          <p>
+            La expresión b² − 4ac ayuda a anticipar cuántas soluciones
+            reales tiene una ecuación cuadrática.
+          </p>
+          <div class="ejemplo"><b>Δ = b² − 4ac</b></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="practica" id="practica">
+      <div class="practica-cabecera">
+        <p class="eyebrow">PRÁCTICA INTERACTIVA</p>
+        <h2>Resuelve aquí mismo.</h2>
+        <p>
+          Escribe la respuesta numérica y presiona “Revisar”.
+          Usa “Nuevo ejercicio” para recibir otro problema.
+        </p>
+      </div>
+
+      <div class="panel-reto" aria-live="polite">
+        <div class="reto-topline">
+          <span class="reto-etiqueta">RETO DE ÁLGEBRA II</span>
+          <span id="reto-numero">Reto 1</span>
+        </div>
+
+        <p class="tipo-reto" id="tipo-reto"></p>
+        <h3 id="pregunta">Cargando ejercicio…</h3>
+        <p class="instruccion" id="instruccion"></p>
+
+        <form id="formulario-reto">
+          <label for="respuesta">Tu respuesta</label>
+          <div class="campo-respuesta">
+            <input
+              id="respuesta"
+              name="respuesta"
+              type="text"
+              inputmode="decimal"
+              autocomplete="off"
+              placeholder="Escribe un número"
+              required
+            >
+            <span id="unidad-respuesta"></span>
+            <button class="boton boton-rojo" type="submit">Revisar</button>
+          </div>
+        </form>
+
+        <p id="resultado" class="resultado" aria-live="polite"></p>
+
+        <div class="acciones-reto">
+          <button id="ver-pasos" class="boton-texto" type="button">
+            Ver explicación paso a paso
+          </button>
+          <button id="nuevo-reto" class="boton-secundario" type="button">
+            Nuevo ejercicio ↻
+          </button>
+        </div>
+
+        <div id="explicacion-reto" class="explicacion-reto" hidden></div>
+
+        <p class="contador">
+          Ejercicios diferentes mostrados en este navegador: <b id="contador">0</b>
+        </p>
+      </div>
+
+      <p class="nota-practica">
+        El navegador guarda las preguntas mostradas para evitar repetirlas.
+        Si borras los datos del sitio, el registro comienza de nuevo.
+      </p>
+    </section>
+
+    <section class="consejo">
+      <div class="nota-visual">
+        <div class="papel">
+          <span>RECUERDA</span>
+          <i></i><i></i><i></i>
+          <b>Comprueba las soluciones</b>
+        </div>
+        <span class="lapiz">✎</span>
+      </div>
+
+      <div class="consejo-texto">
+        <p class="eyebrow">UNA ESTRATEGIA ÚTIL</p>
+        <h2>Ordena los términos<br>y revisa <em>cada paso.</em></h2>
+        <blockquote>
+          Una solución algebraica se entiende mejor cuando muestras
+          cómo transformaste la expresión y cómo comprobaste el resultado.
+        </blockquote>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div>
+      <a class="marca" href="#inicio">
+        <span class="sello">A2</span>
+        <span>MATEMÁTICAS <strong>II</strong>
+          <small>POLINOMIOS · FACTORIZACIÓN · ECUACIONES</small>
+        </span>
+      </a>
+      <p>Segundo año de preparatoria<br>Álgebra</p>
+    </div>
+
+    <div class="footer-enlaces">
+      <b>EN ESTA PÁGINA</b>
+      <a href="#conceptos">Conceptos</a>
+      <a href="#ejemplo">Ejemplo explicado</a>
+      <a href="#practica">Práctica interactiva</a>
+    </div>
+
+    <div class="footer-nota">
+      <b>PARA RECORDAR</b>
+      <p>Factoriza con orden.<br>Comprueba tus respuestas.</p>
+    </div>
+
+    <small class="copyright">MATEMÁTICAS II · ÁLGEBRA</small>
+  </footer>
+</body>
+</html>

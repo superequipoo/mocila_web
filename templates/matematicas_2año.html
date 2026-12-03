@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Matemáticas | 2.º de Secundaria</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/matematicas_2año.css') }}">
+</head>
+<body>
+  <header class="encabezado" id="inicio">
+    <a class="marca" href="#inicio">
+      <span class="sello">M</span>
+      <span>MI CUADERNO <strong>DE NÚMEROS</strong>
+        <small>CONTAR · PENSAR · DESCUBRIR</small>
+      </span>
+    </a>
+
+    <nav aria-label="Navegación principal">
+      <a href="#temas">Temas</a>
+      <a href="#reto">Reto</a>
+      <a href="#ruta">Mi recorrido</a>
+    </nav>
+
+    <a class="boton-nav" href="#temas">¡Vamos! ↗</a>
+  </header>
+
+  <main>
+    <section class="portada">
+      <div class="texto-portada">
+        <p class="etiqueta">2.º DE SECUNDARIA · MATEMÁTICAS</p>
+        <h1>Busca patrones.<br>Conecta ideas.<br><em>Resuelve.</em></h1>
+        <p class="descripcion">
+          Usa números, tablas y figuras para entender relaciones
+          y encontrar soluciones paso a paso.
+        </p>
+        <a class="boton rojo" href="#temas">Conocer los temas <span>→</span></a>
+         <a class="boton rojo" href="{{ url_for('matematicas')}}">Volver a secciones <span>→</span></a>
+
+        <p class="nota-portada">✦ Cada problema tiene más de una pista.</p>
+      </div>
+
+      <div class="ilustracion" aria-label="Ilustración de gráficas, figuras y números">
+        <div class="aro aro-grande"></div>
+        <div class="aro aro-pequeno"></div>
+        <div class="grafica">
+          <span class="eje eje-x"></span>
+          <span class="eje eje-y"></span>
+          <span class="linea-grafica"></span>
+          <span class="punto punto-uno"></span>
+          <span class="punto punto-dos"></span>
+          <span class="punto punto-tres"></span>
+        </div>
+        <span class="simbolo simbolo-x">x + 2</span>
+        <span class="simbolo simbolo-pi">π</span>
+        <span class="simbolo simbolo-por">×</span>
+        <p>NÚMEROS · RELACIONES · FIGURAS</p>
+      </div>
+
+      <div class="pie-portada">
+        <span>02 / 03</span><span class="linea-pie"></span>
+        <span>DESCUBRE CÓMO SE CONECTAN LAS IDEAS</span>
+      </div>
+    </section>
+
+    <section class="temas" id="temas">
+      <div class="introduccion">
+        <p class="subtitulo">¿QUÉ VAMOS A DESCUBRIR?</p>
+        <h2>Relaciones que<br><em>puedes explicar.</em></h2>
+        <p>
+          Aprende a reconocer patrones, representar información
+          y comprobar tus respuestas.
+        </p>
+        <a class="enlace" href="#ruta">VER MI RECORRIDO →</a>
+      </div>
+
+      <div class="tarjetas">
+        <article class="tarjeta">
+          <div class="imagen-tarjeta numeros"><span>01</span><b>⅔ + ½</b></div>
+          <div class="contenido-tarjeta">
+            <p class="categoria">NÚMEROS Y OPERACIONES</p>
+            <h3>Calcular con estrategia</h3>
+            <p>Resuelve operaciones y compara distintas formas de llegar al resultado.</p>
+            <a href="{{ url_for('calcular_estrategia')}}">Ver más <span>↗</span></a>
+          </div>
+        </article>
+
+        <article class="tarjeta">
+          <div class="imagen-tarjeta algebra"><span>02</span><b>2x + 3</b></div>
+          <div class="contenido-tarjeta">
+            <p class="categoria">ÁLGEBRA</p>
+            <h3>Encontrar la regla</h3>
+            <p>Describe patrones y relaciones con expresiones y ecuaciones.</p>
+            <a href="{{ url_for('algebra_secundaria')}}">Ver más <span>↗</span></a>
+          </div>
+        </article>
+
+        <article class="tarjeta">
+          <div class="imagen-tarjeta geometria"><span>03</span><b>△ ∠</b></div>
+          <div class="contenido-tarjeta">
+            <p class="categoria">GEOMETRÍA</p>
+            <h3>Medir y comparar</h3>
+            <p>Explora ángulos, figuras y medidas en objetos de tu entorno.</p>
+            <a href="{{ url_for('geometria_secundaria')}}">Ver más <span>↗</span></a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="reto" id="reto">
+      <div class="ilustracion-reto">
+        <span class="aro-reto"></span>
+        <span class="figura-reto triangulo"></span>
+        <span class="figura-reto circulo"></span>
+        <span class="figura-reto cuadrado"></span>
+        <p class="texto-imagen">Mira los datos.<br>Encuentra la regla.<br>¡Comprueba!</p>
+        <small>RETO DE LA UNIDAD</small>
+      </div>
+
+      <div class="contenido-reto">
+        <p class="subtitulo">¡MANOS A LA OBRA!</p>
+        <h2>Una relación<br><em>por descubrir</em></h2>
+        <p>
+          Observa una tabla de valores y busca cómo se relacionan sus datos.
+          Después, escribe una regla que permita continuar el patrón.
+        </p>
+        <a class="boton oscuro" href="{{ url_for('relaciones')}}">Ver los pasos →</a>
+        <div class="datos">
+          <span>RETO 01</span>
+          <span>ÁLGEBRA · PATRONES</span>
+          <span>3 PASOS</span>
+        </div>
+      </div>
+
+      <div class="mini-pasos">
+        <div><span>👀</span><b>Observa</b><small>¿Qué datos cambian?</small></div>
+        <div><span>🔎</span><b>Relaciona</b><small>¿Qué regla aparece?</small></div>
+        <div><span>✏️</span><b>Comprueba</b><small>¿Funciona siempre?</small></div>
+      </div>
+    </section>
+
+    <section class="ruta" id="ruta">
+      <div class="ruta-titulo">
+        <p class="subtitulo">MI RECORRIDO</p>
+        <h2>Pienso, pruebo<br><em>y encuentro.</em></h2>
+      </div>
+
+      <div class="pasos-ruta">
+        <article>
+          <span>01</span>
+          <h3>Comprendo</h3>
+          <p>Identifico los datos y la pregunta.</p>
+        </article>
+        <article>
+          <span>02</span>
+          <h3>Represento</h3>
+          <p>Uso una tabla, un dibujo o una expresión.</p>
+        </article>
+        <article>
+          <span>03</span>
+          <h3>Resuelvo</h3>
+          <p>Pruebo una estrategia y sigo los pasos.</p>
+        </article>
+        <article>
+          <span>04</span>
+          <h3>Verifico</h3>
+          <p>Compruebo la respuesta y explico por qué funciona.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="consejo">
+      <div class="dibujo-consejo">
+        <div class="hojita">
+          <span>MI ESTRATEGIA</span>
+          <i></i><i></i><i></i>
+          <b>✓</b>
+        </div>
+        <span class="lapiz">✎</span>
+      </div>
+
+      <div class="texto-consejo">
+        <p class="subtitulo">UN CONSEJO PARA TI</p>
+        <h2>Una tabla o un dibujo<br>puede darte <em>una pista.</em></h2>
+        <blockquote>
+          “Representa el problema de otra forma y revisa si encuentras una relación.”
+        </blockquote>
+        <p class="firma">✦ MI CUADERNO DE NÚMEROS</p>
+      </div>
+    </section>
+
+    <section class="invitacion">
+      <div>
+        <p class="subtitulo">¿LISTO PARA EMPEZAR?</p>
+        <h2>Haz una pregunta.<br><em>Busca la relación.</em></h2>
+      </div>
+      <a class="boton rojo" href="#temas">¡Empezar! →</a>
+      <span class="adorno">×</span>
+    </section>
+  </main>
+
+  <footer>
+    <div>
+      <a class="marca" href="#inicio">
+        <span class="sello">M</span>
+        <span>MI CUADERNO <strong>DE NÚMEROS</strong>
+          <small>CONTAR · PENSAR · DESCUBRIR</small>
+        </span>
+      </a>
+      <p>Matemáticas<br>2.º de secundaria</p>
+    </div>
+
+    <div class="enlaces-pie">
+      <strong>EXPLORA</strong>
+      <a href="#temas">Temas</a>
+      <a href="#reto">Reto de la unidad</a>
+      <a href="#ruta">Mi recorrido</a>
+    </div>
+
+    <div class="recuerda">
+      <strong>RECUERDA</strong>
+      <p>Buscar patrones.<br>Explicar tus ideas.</p>
+    </div>
+
+    <small class="copyright">© 2026 · MI CUADERNO DE NÚMEROS</small>
+  </footer>
+</body>
+</html>

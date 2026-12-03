@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lengua y Comunicación | 3.º de Secundaria</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/español_3año.css') }}">
+</head>
+<body>
+  <header class="encabezado" id="inicio">
+    <a class="marca" href="#inicio">
+      <span class="sello">LC</span>
+      <span>MI CUADERNO <strong>DE PALABRAS</strong>
+        <small>LEER · ESCRIBIR · COMPARTIR</small>
+      </span>
+    </a>
+
+    <nav aria-label="Navegación principal">
+      <a href="#temas">Temas</a>
+      <a href="#lectura">Proyecto</a>
+      <a href="#ruta">Mi recorrido</a>
+    </nav>
+
+    <a class="boton-nav" href="#temas">¡Vamos! ↗</a>
+  </header>
+
+  <main>
+    <section class="portada">
+      <div class="texto-portada">
+        <p class="etiqueta">3.º DE SECUNDARIA · LENGUA Y COMUNICACIÓN</p>
+        <h1>Investiga,<br>crea y comparte<br><em>tu perspectiva.</em></h1>
+        <p class="descripcion">
+          Convierte tus preguntas en proyectos y comunica tus ideas
+          para conectar con otras personas.
+        </p>
+        <a class="boton rojo" href="#temas">Conocer los temas <span>→</span></a>
+         <a class="boton rojo" href="{{ url_for('lengua')}}">Volver a secciones <span>→</span></a>
+        <p class="nota-portada">✦ Una buena pregunta puede iniciar un gran proyecto.</p>
+      </div>
+
+      <div class="ilustracion" aria-label="Ilustración decorativa de cuadernos y libros">
+        <div class="circulo circulo-grande"></div>
+        <div class="circulo circulo-pequeno"></div>
+        <div class="libros">
+          <div class="libro libro-uno"></div>
+          <div class="libro libro-dos"></div>
+          <div class="libro libro-tres"></div>
+        </div>
+        <div class="cuaderno">
+          <span class="espiral">••••••</span>
+          <span class="renglon"></span>
+          <span class="renglon"></span>
+          <span class="renglon corto"></span>
+          <span class="garabato">✎</span>
+        </div>
+        <span class="estrella estrella-uno">✦</span>
+        <span class="estrella estrella-dos">✧</span>
+        <p>INVESTIGACIÓN · CREACIÓN · COMUNICACIÓN</p>
+      </div>
+
+      <div class="pie-portada">
+        <span>03 / 03</span><span class="linea"></span>
+        <span>IDEAS QUE LLEGAN MÁS LEJOS</span>
+      </div>
+    </section>
+
+    <section class="temas" id="temas">
+      <div class="introduccion">
+        <p class="subtitulo">¿QUÉ VAMOS A DESCUBRIR?</p>
+        <h2>De la curiosidad<br>a <em>un proyecto.</em></h2>
+        <p>
+          Explora temas que te interesan, evalúa la información
+          y transforma lo que aprendes en algo que puedas compartir.
+        </p>
+        <a class="enlace" href="#ruta">VER MI RECORRIDO →</a>
+      </div>
+
+      <div class="tarjetas">
+        <article class="tarjeta">
+          <div class="imagen-tarjeta lectura"><span>01</span><b>🔎</b></div>
+          <div class="contenido-tarjeta">
+            <p class="categoria">INVESTIGACIÓN</p>
+            <h3>Buscar información</h3>
+            <p>Formula preguntas y encuentra fuentes útiles y confiables.</p>
+            <a href="#lectura">Ver más <span>↗</span></a>
+          </div>
+        </article>
+
+        <article class="tarjeta">
+          <div class="imagen-tarjeta escritura"><span>02</span><b>✍</b></div>
+          <div class="contenido-tarjeta">
+            <p class="categoria">ESCRITURA</p>
+            <h3>Construir un proyecto</h3>
+            <p>Organiza tus hallazgos en textos claros, propios y bien planeados.</p>
+            <a href="#ruta">Ver más <span>↗</span></a>
+          </div>
+        </article>
+
+        <article class="tarjeta">
+          <div class="imagen-tarjeta hablar"><span>03</span><b>🎙</b></div>
+          <div class="contenido-tarjeta">
+            <p class="categoria">PRESENTACIÓN</p>
+            <h3>Compartir lo aprendido</h3>
+            <p>Presenta tus ideas y adapta tu mensaje a quienes te escuchan.</p>
+            <a href="#ruta">Ver más <span>↗</span></a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="lectura-destacada" id="lectura">
+      <div class="ilustracion-lectura">
+        <span class="luna">☾</span>
+        <span class="arbol">♣</span>
+        <p class="texto-imagen">Investiga una idea.<br>Descubre nuevas<br>perspectivas.</p>
+        <small>PROYECTO DE LA UNIDAD</small>
+      </div>
+
+      <div class="contenido-lectura">
+        <p class="subtitulo">PROYECTO DESTACADO</p>
+        <h2>Una pregunta<br>para <em>investigar</em></h2>
+        <p>
+          Elige un tema, prepara preguntas y consulta diversas fuentes.
+          Después, organiza lo que descubriste y compártelo en un proyecto.
+        </p>
+        <a class="boton oscuro" href="#ruta">Explorar el proyecto →</a>
+
+        <div class="datos">
+          <span>UNIDAD 01</span>
+          <span>INVESTIGACIÓN · PROYECTO</span>
+          <span>3 ACTIVIDADES</span>
+        </div>
+      </div>
+
+      <div class="mini-pasos">
+        <div><span>❓</span><b>Pregunta</b><small>Define qué quieres saber</small></div>
+        <div><span>📚</span><b>Investiga</b><small>Consulta distintas fuentes</small></div>
+        <div><span>📣</span><b>Presenta</b><small>Comparte tus hallazgos</small></div>
+      </div>
+    </section>
+
+    <section class="ruta" id="ruta">
+      <div class="ruta-titulo">
+        <p class="subtitulo">MI RECORRIDO</p>
+        <h2>Una idea toma forma<br><em>paso a paso.</em></h2>
+      </div>
+
+      <div class="pasos-ruta">
+        <article>
+          <span>01</span>
+          <h3>Exploro</h3>
+          <p>Elijo un tema y preparo preguntas.</p>
+        </article>
+        <article>
+          <span>02</span>
+          <h3>Investigo</h3>
+          <p>Consulto, comparo y registro información.</p>
+        </article>
+        <article>
+          <span>03</span>
+          <h3>Organizo</h3>
+          <p>Ordeno mis ideas y preparo el proyecto.</p>
+        </article>
+        <article>
+          <span>04</span>
+          <h3>Comparto</h3>
+          <p>Presento mis resultados y reflexiono.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="consejo">
+      <div class="dibujo-consejo">
+        <div class="hojita">
+          <span>MI PROYECTO</span>
+          <i></i><i></i><i></i>
+          <b>✦</b>
+        </div>
+        <span class="lapiz">✎</span>
+      </div>
+
+      <div class="texto-consejo">
+        <p class="subtitulo">UN CONSEJO PARA TI</p>
+        <h2>Investigar también<br>es aprender a <em>preguntar.</em></h2>
+        <blockquote>
+          “Escuchar distintas voces puede ayudarte a comprender mejor un tema.”
+        </blockquote>
+        <p class="firma">✦ TU CUADERNO DE PALABRAS</p>
+      </div>
+    </section>
+
+    <section class="invitacion">
+      <div>
+        <p class="subtitulo">¿LISTO PARA EMPEZAR?</p>
+        <h2>Sigue tu curiosidad.<br><em>Comparte lo que descubras.</em></h2>
+      </div>
+      <a class="boton rojo" href="#temas">¡Empezar! →</a>
+      <span class="adorno">✳</span>
+    </section>
+  </main>
+
+  <footer>
+    <div>
+      <a class="marca" href="#inicio">
+        <span class="sello">LC</span>
+        <span>MI CUADERNO <strong>DE PALABRAS</strong>
+          <small>LEER · ESCRIBIR · COMPARTIR</small>
+        </span>
+      </a>
+      <p>Lengua y Comunicación<br>3.º de secundaria</p>
+    </div>
+
+    <div class="enlaces-pie">
+      <strong>EXPLORA</strong>
+      <a href="#temas">Temas</a>
+      <a href="#lectura">Proyecto destacado</a>
+      <a href="#ruta">Mi recorrido</a>
+    </div>
+
+    <div class="recuerda">
+      <strong>RECUERDA</strong>
+      <p>Investiga con curiosidad.<br>Comparte con intención.</p>
+    </div>
+
+    <small class="copyright">© 2026 · MI CUADERNO DE PALABRAS</small>
+  </footer>
+</body>
+</html>

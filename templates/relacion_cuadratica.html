@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Explora una relación cuadrática</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/relacion_cuadratica.css') }}">
+  <script src="{{ url_for('static', filename='js/relacion_cuadratica.js') }}" defer></script>
+</head>
+<body>
+  <header class="encabezado">
+    <a class="marca" href="#inicio">
+      <span class="sello">x²</span>
+      <span>MATEMÁTICAS<small>EXPLORA Y DESCUBRE</small></span>
+    </a>
+    <nav>
+      <a href="#ideas">Ideas clave</a>
+      <a href="#ejemplo">Ejemplo</a>
+      <a class="boton-nav" href="#practica">Practicar</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="portada" id="inicio">
+      <p class="etiqueta">¡MANOS A LA OBRA!</p>
+      <h1>Explora una<br><em>relación cuadrática</em></h1>
+      <p class="introduccion">
+        Organiza algunos valores en una tabla, representa los pares en una
+        gráfica y observa qué forma aparece.
+      </p>
+      <a class="boton" href="#ejemplo">VER LOS PASOS →</a>
+        <a class="boton" href="{{ url_for('matematicas_3año') }}">
+          Volver a secciones <span>→</span>
+        </a>
+      <div class="datos-portada">
+        <span>RETO 01</span>
+        <span>ÁLGEBRA · GRÁFICAS</span>
+        <span>3 PASOS</span>
+      </div>
+    </section>
+
+    <section class="seccion" id="ideas">
+      <div class="titulo-seccion">
+        <p class="etiqueta">IDEAS CLAVE</p>
+        <h2>¿Qué es una relación cuadrática?</h2>
+        <p>Es una relación donde la variable aparece elevada al cuadrado.</p>
+      </div>
+
+      <div class="tarjetas">
+        <article class="tarjeta">
+          <div class="ilustracion ilustracion-cuadratica">
+            <span>y = x²</span><small>01</small>
+          </div>
+          <div class="tarjeta-contenido">
+            <p class="categoria">EXPRESIÓN</p>
+            <h3>Una variable al cuadrado</h3>
+            <p>En y = x², cada valor de x produce un valor para y.</p>
+            <details>
+              <summary>Ver más <span>↗</span></summary>
+              <p>Si x = 3, entonces y = 3² = 9. Si x = −3, también y = 9.</p>
+            </details>
+          </div>
+        </article>
+
+        <article class="tarjeta">
+          <div class="ilustracion ilustracion-tabla">
+            <span>(x, y)</span><small>02</small>
+          </div>
+          <div class="tarjeta-contenido">
+            <p class="categoria">TABLA DE VALORES</p>
+            <h3>Organiza los pares</h3>
+            <p>Cada columna muestra un par ordenado que puedes ubicar en el plano.</p>
+            <details>
+              <summary>Ver más <span>↗</span></summary>
+              <p>Por ejemplo, si x = 2 y y = 4, el punto correspondiente es (2, 4).</p>
+            </details>
+          </div>
+        </article>
+
+        <article class="tarjeta">
+          <div class="ilustracion ilustracion-grafica">
+            <span>∪</span><small>03</small>
+          </div>
+          <div class="tarjeta-contenido">
+            <p class="categoria">GRÁFICA</p>
+            <h3>Observa su forma</h3>
+            <p>Los puntos de una relación cuadrática suelen formar una curva llamada parábola.</p>
+            <details>
+              <summary>Ver más <span>↗</span></summary>
+              <p>En y = x², la parábola tiene su punto más bajo en (0, 0) y sus dos lados son simétricos.</p>
+            </details>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="seccion seccion-clara" id="ejemplo">
+      <div class="titulo-seccion">
+        <p class="etiqueta">EJEMPLO GUIADO</p>
+        <h2>De la expresión a la gráfica</h2>
+      </div>
+
+      <div class="ejemplo">
+        <div>
+          <p class="categoria">FUNCIÓN: y = x²</p>
+          <h3>Calcula y organiza los valores</h3>
+          <p>Sustituye cada valor de x en la expresión. Por ejemplo, si x = −2, entonces y = (−2)² = 4.</p>
+
+          <table class="tabla-datos">
+            <thead>
+              <tr><th>x</th><td>−2</td><td>−1</td><td>0</td><td>1</td><td>2</td></tr>
+            </thead>
+            <tbody>
+              <tr><th>y</th><td>4</td><td>1</td><td>0</td><td>1</td><td>4</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="pasos">
+          <p><b>1</b> Elige valores para x.</p>
+          <p><b>2</b> Calcula y elevando cada valor al cuadrado.</p>
+          <p><b>3</b> Forma los pares: (−2, 4), (−1, 1), (0, 0), (1, 1), (2, 4).</p>
+          <p class="resultado-ejemplo">Al representar los pares aparece una <strong>parábola</strong>.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion practica" id="practica">
+      <div class="titulo-seccion">
+        <p class="etiqueta">PRACTICA A TU RITMO</p>
+        <h2>Completa la tabla</h2>
+        <p>Observa la expresión, identifica el valor de x y calcula y.</p>
+      </div>
+
+      <div class="reto">
+        <div class="reto-cabecera">
+          <span id="contador">RETO</span>
+          <button class="boton-texto" id="nuevo-reto" type="button">Otro ejercicio ↗</button>
+        </div>
+
+        <p class="tipo-reto" id="tipo-reto">RELACIÓN CUADRÁTICA</p>
+        <p class="pregunta" id="pregunta"></p>
+
+        <div class="visualizacion">
+          <div id="tabla-reto"></div>
+          <div class="grafica-contenedor">
+            <p class="etiqueta-grafica">GRÁFICA DE LA RELACIÓN</p>
+            <svg id="grafica" viewBox="0 0 300 190" role="img"
+                 aria-label="Gráfica de una relación cuadrática"></svg>
+          </div>
+        </div>
+
+        <p class="instruccion" id="instruccion"></p>
+
+        <form id="formulario">
+          <label for="respuesta">¿Cuál es el valor de y que falta?</label>
+          <div class="campo-respuesta">
+            <input id="respuesta" type="number" step="1" required autocomplete="off">
+            <button class="boton" type="submit">COMPROBAR</button>
+          </div>
+        </form>
+
+        <p class="resultado" id="resultado" aria-live="polite"></p>
+        <p class="explicacion" id="explicacion"></p>
+      </div>
+
+      <p class="nota-practica">
+        Los ejercicios vistos se guardan en este navegador para evitar repetirlos.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p>MATEMÁTICAS · RELACIONES CUADRÁTICAS</p>
+    <p>Calcula · Representa · Observa</p>
+  </footer>
+</body>
+</html>

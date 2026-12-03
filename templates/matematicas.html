@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Matemáticas | Mundo del Saber</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/matematicas.css') }}">
+</head>
+<body>
+
+<header class="encabezado">
+    <a href="{{ url_for('panel') }}" class="logo">Mundo del Saber</a>
+
+    <nav>
+        <a href="{{ url_for('panel') }}">Inicio</a>
+        <a href="#preparatoria">Preparatoria</a>
+        <a href="#secundaria">Secundaria</a>
+    </nav>
+</header>
+
+<main>
+    <section class="portada">
+        <div class="portada-contenido">
+            <span class="etiqueta">ÁREA DE APRENDIZAJE</span>
+            <h1>Matemáticas</h1>
+            <p>Elige tu nivel y el parcial que quieres estudiar.</p>
+
+            <a href="{{ url_for('panel') }}"
+               class="boton-principal boton-secundario">
+                Volver al panel
+            </a>
+        </div>
+
+    </section>
+
+    <section class="seccion-cursos" id="preparatoria">
+        <div class="titulo-seccion">
+            <span>PREPARATORIA</span>
+            <h2>Parciales</h2>
+            <p>Selecciona el parcial que quieres repasar.</p>
+        </div>
+
+        <div class="contenedor-tarjetas">
+            <article class="categoria">
+                <div class="numero">01</div>
+                <div class="simbolo">➗</div>
+                <span class="nivel">PREPARATORIA</span>
+                <h3>Pensamiento Matemático · 1.º parcial</h3>
+                <p>Estudia y practica los temas correspondientes al primer parcial.</p>
+                <a href="{{ url_for('matematicas_1parcial') }}" class="enlace-card">Entrar al parcial →</a>
+            </article>
+
+            <article class="categoria">
+                <div class="numero">02</div>
+                <div class="simbolo">📐</div>
+                <span class="nivel">PREPARATORIA</span>
+                <h3>Pensamiento Matemático · 2.º parcial</h3>
+                <p>Estudia y practica los temas correspondientes al segundo parcial.</p>
+                <a href="{{ url_for('matematicas_2parcial') }}" class="enlace-card">Entrar al parcial →</a>
+            </article>
+
+            <article class="categoria">
+                <div class="numero">03</div>
+                <div class="simbolo">📈</div>
+                <span class="nivel">PREPARATORIA</span>
+                <h3>Pensamiento Matemático · 3.º parcial</h3>
+                <p>Estudia y practica los temas correspondientes al tercer parcial.</p>
+                <a href="{{ url_for('matematicas_3parcial') }}" class="enlace-card">Entrar al parcial →</a>
+            </article>
+        </div>
+    </section>
+
+    <section class="seccion-cursos seccion-secundaria" id="secundaria">
+        <div class="titulo-seccion">
+            <span>SECUNDARIA</span>
+            <h2>Grados</h2>
+            <p>Selecciona el grado que quieres estudiar.</p>
+        </div>
+
+        <div class="contenedor-tarjetas">
+            <article class="categoria">
+                <div class="numero">01</div>
+                <div class="simbolo">✏️</div>
+                <span class="nivel">SECUNDARIA</span>
+                <h3>1.º de secundaria</h3>
+                <p>Repasa y practica matemáticas de primer grado.</p>
+                <a href="{{ url_for('matematicas_1año') }}" class="enlace-card">Entrar al curso →</a>
+            </article>
+
+            <article class="categoria">
+                <div class="numero">02</div>
+                <div class="simbolo">📘</div>
+                <span class="nivel">SECUNDARIA</span>
+                <h3>2.º de secundaria</h3>
+                <p>Repasa y practica matemáticas de segundo grado.</p>
+                <a href="{{ url_for('matematicas_2año') }}" class="enlace-card">Entrar al curso →</a>
+            </article>
+
+            <article class="categoria">
+                <div class="numero">03</div>
+                <div class="simbolo">🎓</div>
+                <span class="nivel">SECUNDARIA</span>
+                <h3>3.º de secundaria</h3>
+                <p>Repasa y practica matemáticas de tercer grado.</p>
+                <a href="{{ url_for('matematicas_3año') }}" class="enlace-card">Entrar al curso →</a>
+            </article>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <p>© 2026 Mundo del Saber | Cada problema es una oportunidad para aprender.</p>
+</footer>
+
+<script src="{{ url_for('static', filename='js/matematicas.js') }}"></script>
+</body>
+</html>

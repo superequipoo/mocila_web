@@ -1,0 +1,333 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Funciones | Matemáticas III</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/funciones.css') }}">
+  <script src="{{ url_for('static', filename='js/funciones.js') }}" defer></script>
+</head>
+<body>
+  <header class="encabezado" id="inicio">
+    <a class="marca" href="#inicio">
+      <span class="sello">F3</span>
+      <span>MATEMÁTICAS <strong>III</strong>
+        <small>TERCER AÑO DE PREPARATORIA · FUNCIONES</small>
+      </span>
+    </a>
+
+    <nav aria-label="Navegación principal">
+      <a href="#conceptos">Conceptos</a>
+      <a href="#ejemplo">Ejemplo</a>
+      <a href="#practica">Práctica</a>
+    </nav>
+
+    <a class="boton-nav" href="#practica">Practicar ↗</a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-texto">
+        <p class="etiqueta">MATEMÁTICAS III <span>·</span> FUNCIONES</p>
+        <h1>Una entrada.<br>Una regla.<br><em>Un resultado.</em></h1>
+        <p class="bajada">
+          Explora cómo una función relaciona valores, representa cambios
+          y ayuda a modelar situaciones.
+        </p>
+        <a class="boton boton-rojo" href="#conceptos">
+          Empezar la lección <span>→</span>
+        </a>
+        <a class="boton boton-rojo" href="{{ url_for('matematicas_3parcial') }}">
+          Volver a secciones <span>→</span>
+        </a>
+        <p class="hero-nota">FUNCIONES <i></i> DOMINIO, REGLAS Y GRÁFICAS</p>
+      </div>
+
+      <div class="hero-visual" aria-label="Diagrama decorativo de una función">
+        <div class="orbita"></div>
+        <div class="diagrama">
+          <span class="valor-entrada">x</span>
+          <span class="flecha">→</span>
+          <span class="caja-funcion">f(x)</span>
+          <span class="flecha">→</span>
+          <span class="valor-salida">y</span>
+        </div>
+        <span class="decoracion decoracion-uno">f(x) = 2x + 3</span>
+        <span class="decoracion decoracion-dos">x ↦ y</span>
+        <p>ENTRADA · REGLA · SALIDA</p>
+      </div>
+    </section>
+
+    <section class="resumen">
+      <div>
+        <p class="eyebrow">PROPÓSITO DEL TEMA</p>
+        <h2>Comprende cómo<br>cambia una <em>cantidad.</em></h2>
+      </div>
+      <p class="resumen-texto">
+        Aprenderás a evaluar funciones, reconocer dominio y rango,
+        encontrar ceros y analizar la composición de funciones.
+        También interpretarás cómo una regla transforma una entrada en una salida.
+      </p>
+      <div class="meta">
+        <span>✦</span>
+        <p><b>Meta</b><small>Representar e interpretar</small></p>
+      </div>
+    </section>
+
+    <section class="contenido" id="conceptos">
+      <div class="bloque-intro">
+        <p class="eyebrow">INFORMACIÓN NECESARIA</p>
+        <h2>Las partes<br>de una <em>función.</em></h2>
+        <p>
+          Una función asigna una salida a cada valor permitido de entrada.
+          Puedes expresarla con una regla, una tabla o una gráfica.
+        </p>
+      </div>
+
+      <div class="conceptos">
+        <article class="concepto">
+          <span class="concepto-numero">01</span>
+          <div class="icono">x</div>
+          <h3>Dominio</h3>
+          <p>
+            Es el conjunto de valores de entrada para los que la función
+            está definida. En una fracción, el denominador no puede ser cero.
+          </p>
+          <div class="ejemplo">En <b>f(x) = 2x + 3</b>, se permite cualquier número real.</div>
+        </article>
+
+        <article class="concepto">
+          <span class="concepto-numero">02</span>
+          <div class="icono">f(x)</div>
+          <h3>Evaluar una función</h3>
+          <p>
+            Consiste en sustituir x por un valor y calcular la salida
+            correspondiente, respetando el orden de las operaciones.
+          </p>
+          <div class="ejemplo">Si <b>f(x) = 2x + 3</b>, entonces <b>f(4) = 11</b>.</div>
+        </article>
+
+        <article class="concepto">
+          <span class="concepto-numero">03</span>
+          <div class="icono">y = 0</div>
+          <h3>Cero o raíz</h3>
+          <p>
+            Es un valor de x que hace que la función sea igual a cero.
+            En la gráfica, corresponde a un cruce con el eje x.
+          </p>
+          <div class="ejemplo">Para encontrarlo, resuelve <b>f(x) = 0</b>.</div>
+        </article>
+
+        <article class="concepto">
+          <span class="concepto-numero">04</span>
+          <div class="icono">g∘f</div>
+          <h3>Composición</h3>
+          <p>
+            La composición aplica una función al resultado de otra.
+            En <b>f(g(x))</b>, primero se calcula g(x).
+          </p>
+          <div class="ejemplo">Después, ese resultado se sustituye en <b>f</b>.</div>
+        </article>
+      </div>
+    </section>
+
+    <section class="reglas">
+      <div>
+        <p class="eyebrow">CÓMO TRABAJAR CON FUNCIONES</p>
+        <h2>Sigue el recorrido de <em>la entrada.</em></h2>
+      </div>
+
+      <div class="reglas-grid">
+        <article>
+          <span>01</span>
+          <h3>Identifica la regla</h3>
+          <p>Observa la expresión que define la función.</p>
+        </article>
+        <article>
+          <span>02</span>
+          <h3>Revisa el dominio</h3>
+          <p>Comprueba que la entrada esté permitida por la expresión.</p>
+        </article>
+        <article>
+          <span>03</span>
+          <h3>Sustituye y calcula</h3>
+          <p>Reemplaza la variable y respeta el orden de operaciones.</p>
+        </article>
+        <article>
+          <span>04</span>
+          <h3>Interpreta</h3>
+          <p>Explica qué representa la salida en la regla o situación.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="ejemplo-resuelto" id="ejemplo">
+      <div class="ejemplo-intro">
+        <p class="eyebrow">EJEMPLO PASO A PASO</p>
+        <h2>Calcula <em>f(4)</em><br>si f(x) = 2x + 3.</h2>
+        <p>Buscamos la salida de la función cuando la entrada es 4.</p>
+      </div>
+
+      <div class="solucion">
+        <div class="paso">
+          <span>01</span>
+          <p>Escribe la función:<br><b>f(x) = 2x + 3</b></p>
+        </div>
+        <div class="paso">
+          <span>02</span>
+          <p>Sustituye x por 4:<br><b>f(4) = 2(4) + 3</b></p>
+        </div>
+        <div class="paso">
+          <span>03</span>
+          <p>Multiplica y suma:<br><b>f(4) = 8 + 3 = 11</b></p>
+        </div>
+        <div class="respuesta-ejemplo">
+          <small>SALIDA</small>
+          <strong>f(4) = 11</strong>
+        </div>
+      </div>
+    </section>
+
+    <section class="contenido">
+      <div class="bloque-intro">
+        <p class="eyebrow">FUNCIONES CUADRÁTICAS</p>
+        <h2>Una gráfica<br>con <em>curva.</em></h2>
+        <p>
+          Las funciones cuadráticas incluyen una variable elevada al cuadrado.
+          Su gráfica tiene forma de parábola.
+        </p>
+      </div>
+
+      <div class="conceptos">
+        <article class="concepto">
+          <span class="concepto-numero">05</span>
+          <div class="icono">x²</div>
+          <h3>Forma general</h3>
+          <p>
+            Una función cuadrática puede escribirse como ax² + bx + c,
+            donde a no es cero.
+          </p>
+          <div class="ejemplo">Ejemplo: <b>f(x) = x² − 4</b></div>
+        </article>
+
+        <article class="concepto">
+          <span class="concepto-numero">06</span>
+          <div class="icono">↕</div>
+          <h3>Rango</h3>
+          <p>
+            Es el conjunto de salidas que puede producir una función.
+            Se puede estudiar usando su regla o su gráfica.
+          </p>
+          <div class="ejemplo">Si <b>f(x) = x²</b>, sus salidas son <b>y ≥ 0</b>.</div>
+        </article>
+      </div>
+    </section>
+
+    <section class="practica" id="practica">
+      <div class="practica-cabecera">
+        <p class="eyebrow">PRÁCTICA INTERACTIVA</p>
+        <h2>Resuelve aquí mismo.</h2>
+        <p>
+          Escribe el resultado numérico y presiona “Revisar”.
+          Usa “Nuevo ejercicio” para obtener otro reto.
+        </p>
+      </div>
+
+      <div class="panel-reto" aria-live="polite">
+        <div class="reto-topline">
+          <span class="reto-etiqueta">RETO DE FUNCIONES</span>
+          <span id="reto-numero">Reto 1</span>
+        </div>
+
+        <p class="tipo-reto" id="tipo-reto"></p>
+        <h3 id="pregunta">Cargando ejercicio…</h3>
+        <p class="instruccion" id="instruccion"></p>
+
+        <form id="formulario-reto">
+          <label for="respuesta">Tu respuesta</label>
+          <div class="campo-respuesta">
+            <input
+              id="respuesta"
+              name="respuesta"
+              type="text"
+              inputmode="decimal"
+              autocomplete="off"
+              placeholder="Escribe un número"
+              required
+            >
+            <button class="boton boton-rojo" type="submit">Revisar</button>
+          </div>
+        </form>
+
+        <p id="resultado" class="resultado" aria-live="polite"></p>
+
+        <div class="acciones-reto">
+          <button id="ver-pasos" class="boton-texto" type="button">
+            Ver explicación paso a paso
+          </button>
+          <button id="nuevo-reto" class="boton-secundario" type="button">
+            Nuevo ejercicio ↻
+          </button>
+        </div>
+
+        <div id="explicacion-reto" class="explicacion-reto" hidden></div>
+
+        <p class="contador">
+          Ejercicios diferentes mostrados en este navegador: <b id="contador">0</b>
+        </p>
+      </div>
+
+      <p class="nota-practica">
+        El navegador guarda las preguntas mostradas para evitar repetirlas.
+        Si borras los datos guardados del sitio, el registro comienza de nuevo.
+      </p>
+    </section>
+
+    <section class="consejo">
+      <div class="nota-visual">
+        <div class="papel">
+          <span>RECUERDA</span>
+          <i></i><i></i><i></i>
+          <b>Entrada → salida</b>
+        </div>
+        <span class="lapiz">✎</span>
+      </div>
+
+      <div class="consejo-texto">
+        <p class="eyebrow">UNA ESTRATEGIA ÚTIL</p>
+        <h2>Sustituye con cuidado<br>y revisa <em>el dominio.</em></h2>
+        <blockquote>
+          Antes de calcular, verifica que el valor de entrada esté permitido.
+          Después interpreta la salida según la regla de la función.
+        </blockquote>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div>
+      <a class="marca" href="#inicio">
+        <span class="sello">F3</span>
+        <span>MATEMÁTICAS <strong>III</strong>
+          <small>FUNCIONES · REGLAS · GRÁFICAS</small>
+        </span>
+      </a>
+      <p>Tercer año de preparatoria<br>Funciones</p>
+    </div>
+
+    <div class="footer-enlaces">
+      <b>EN ESTA PÁGINA</b>
+      <a href="#conceptos">Conceptos</a>
+      <a href="#ejemplo">Ejemplo explicado</a>
+      <a href="#practica">Práctica interactiva</a>
+    </div>
+
+    <div class="footer-nota">
+      <b>PARA RECORDAR</b>
+      <p>Identifica la regla.<br>Interpreta la salida.</p>
+    </div>
+
+    <small class="copyright">MATEMÁTICAS III · FUNCIONES</small>
+  </footer>
+</body>
+</html>

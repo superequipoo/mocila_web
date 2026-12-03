@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Géneros de lectura | Mundo del Saber</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet"
+    href="{{ url_for('static', filename='css/tiposlectura.css') }}">
+
+    <!-- JAVASCRIPT -->
+    <script src="{{ url_for('static', filename='js/carrusel.js') }}" defer></script>
+</head>
+
+<body>
+
+    <!-- FONDO DECORATIVO -->
+    <div class="fondo-decorativo"></div>
+
+    <!-- NAVEGACIÓN -->
+    <nav class="barra">
+
+        <a href="{{ url_for('lengua') }}" class="marca">
+            <span class="logo">✦</span>
+
+            <div>
+                <strong>MUNDO DEL SABER</strong>
+                <small>APRENDE · DESCUBRE · CRECE</small>
+            </div>
+        </a>
+
+                            <a href="{{ url_for('lengua_1parcial') }}"
+                               class="btn-aventura">
+                                secciones <span>↗</span>
+                            </a>
+
+    </nav>
+
+
+    <!-- CONTENIDO -->
+    <main class="contenido">
+
+        <!-- ENCABEZADO -->
+        <header class="encabezado">
+
+            <span class="subtitulo">
+                ✦ BIBLIOTECA DE HISTORIAS ✦
+            </span>
+
+            <h1>Un mundo por descubrir</h1>
+
+            <div class="separador">
+                <span>❖</span>
+            </div>
+
+            <p>
+                Cada libro es una puerta a un nuevo universo.
+                Elige tu género favorito y comienza una aventura.
+            </p>
+
+        </header>
+
+
+        <!-- CARRUSEL -->
+        <section class="carrusel-contenedor">
+
+            <button
+                type="button"
+                class="flecha flecha-izq"
+                id="btn-izq"
+                aria-label="Lectura anterior">
+                ❮
+            </button>
+
+
+            <div class="carrusel" id="carrusel">
+
+                <div class="carrusel-pista" id="pista">
+
+
+                    <!-- FANTASÍA -->
+                    <article class="diapositiva">
+
+                        <img
+                            src="{{ url_for('static', filename='img/fantasia.jpeg') }}"
+                            alt="Paisaje fantástico">
+
+                        <div class="capa"></div>
+
+                        <div class="marco"></div>
+
+                        <div class="informacion">
+
+                            <span class="numero">01 · PRIMER GÉNERO</span>
+
+                            <h2>Fantasía</h2>
+
+                            <div class="linea"></div>
+
+                            <p>
+                                Mundos mágicos, criaturas asombrosas
+                                y aventuras imposibles. Descubre historias
+                                donde la imaginación no tiene límites.
+                            </p>
+
+                            <a href="{{ url_for('fantasia') }}"
+                               class="btn-aventura">
+                                Explorar género <span>↗</span>
+                            </a>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- MISTERIO -->
+                    <article class="diapositiva">
+
+                        <img
+                            src="{{ url_for('static', filename='img/misterio.jpeg') }}"
+                            alt="Escenario de misterio">
+
+                        <div class="capa"></div>
+
+                        <div class="marco"></div>
+
+                        <div class="informacion">
+
+                            <span class="numero">02 · SEGUNDO GÉNERO</span>
+
+                            <h2>Misterio</h2>
+
+                            <div class="linea"></div>
+
+                            <p>
+                                Enigmas, pistas y secretos esperan
+                                ser descubiertos. Utiliza tu imaginación
+                                para resolver cada historia.
+                            </p>
+
+                            <a href="{{ url_for('misterio') }}"
+                               class="btn-aventura">
+                                Explorar género <span>↗</span>
+                            </a>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- TERROR -->
+                    <article class="diapositiva">
+
+                        <img
+                            src="{{ url_for('static', filename='img/terror.jpeg') }}"
+                            alt="Escenario de terror">
+
+                        <div class="capa"></div>
+
+                        <div class="marco"></div>
+
+                        <div class="informacion">
+
+                            <span class="numero">03 · TERCER GÉNERO</span>
+
+                            <h2>Terror</h2>
+
+                            <div class="linea"></div>
+
+                            <p>
+                                Historias inquietantes, lugares misteriosos
+                                y relatos que pondrán a prueba
+                                tu imaginación.
+                            </p>
+
+                            <a href="{{ url_for('terror') }}"
+                               class="btn-aventura">
+                                Explorar género <span>↗</span>
+                            </a>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- AVENTURA -->
+                    <article class="diapositiva">
+
+                        <img
+                            src="{{ url_for('static', filename='img/aventura.jpeg') }}"
+                            alt="Paisaje de aventura">
+
+                        <div class="capa"></div>
+
+                        <div class="marco"></div>
+
+                        <div class="informacion">
+
+                            <span class="numero">04 · CUARTO GÉNERO</span>
+
+                            <h2>Aventura</h2>
+
+                            <div class="linea"></div>
+
+                            <p>
+                                Viajes emocionantes, descubrimientos
+                                y desafíos donde todo puede suceder.
+                            </p>
+
+                            <a href="{{ url_for('aventura') }}"
+                               class="btn-aventura">
+                                Explorar género <span>↗</span>
+                            </a>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+
+            <button
+                type="button"
+                class="flecha flecha-der"
+                id="btn-der"
+                aria-label="Siguiente lectura">
+                ❯
+            </button>
+
+        </section>
+
+
+        <!-- CONTROLES -->
+        <div class="controles">
+
+            <div class="puntos" id="puntos"></div>
+
+            <span class="indicacion">
+                UTILIZA LAS FLECHAS PARA EXPLORAR
+            </span>
+
+        </div>
+
+
+        <!-- FRASE FINAL -->
+        <section class="frase-final">
+
+            <span>❦</span>
+
+            <p>
+                "Leer es viajar sin abandonar tu lugar."
+            </p>
+
+            <span>❦</span>
+
+        </section>
+
+    </main>
+
+
+    <!-- PIE DE PÁGINA -->
+    <footer class="pie">
+
+        <p>
+            © 2026 Mundo del Saber · Todos los derechos reservados.
+        </p>
+
+    </footer>
+
+</body>
+</html>

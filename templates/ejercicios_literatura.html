@@ -1,0 +1,781 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Literatura | Mundo del Saber</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/literatura.css') }}">
+</head>
+
+<body>
+
+<!-- ENCABEZADO -->
+<header class="encabezado">
+
+    <a href="{{ url_for('lengua') }}" class="logo">
+        Mundo del Saber
+    </a>
+
+    <nav>
+        <a href="{{ url_for('lengua') }}">Lengua y Comunicación</a>
+        <a href="#contenido">Aprender</a>
+        <a href="#ejercicios">Ejercicios</a>
+    </nav>
+
+</header>
+
+
+<main>
+
+    <!-- PORTADA -->
+    <section class="portada">
+
+        <span class="etiqueta">ÁREA DE APRENDIZAJE · LENGUA Y COMUNICACIÓN</span>
+
+        <h1>Literatura Universal</h1>
+
+        <p>
+            Descubre los géneros literarios, las figuras retóricas
+            y las principales corrientes que han marcado la historia
+            de la literatura.
+        </p>
+
+        <a href="{{ url_for('lengua')}}" class="boton-principal">
+            volver a lengua:clic aqui
+        </a>
+
+    </section>
+
+
+    <!-- INTRODUCCIÓN -->
+    <section class="introduccion" id="contenido">
+
+        <div class="introduccion-texto">
+
+            <span class="sobrelinea">CONOCE EL TEMA</span>
+
+            <h2>¿Qué es la literatura?</h2>
+
+            <p>
+                La literatura es una forma de expresión artística
+                que utiliza el lenguaje escrito u oral para transmitir
+                ideas, emociones, experiencias e historias.
+            </p>
+
+            <p>
+                A través de los libros, poemas, cuentos y obras teatrales,
+                podemos conocer diferentes culturas, épocas y maneras
+                de comprender el mundo.
+            </p>
+
+            <p>
+                Estudiar literatura permite desarrollar la imaginación,
+                mejorar la comprensión lectora y reconocer los recursos
+                que utilizan los escritores para comunicar sus ideas.
+            </p>
+
+        </div>
+
+        <div class="introduccion-dato">
+
+            <div class="dato-icono">📚</div>
+
+            <h3>¿Por qué es importante?</h3>
+
+            <p>
+                Nos ayuda a comprender otras épocas, conocer distintas
+                perspectivas y desarrollar nuestra capacidad para
+                interpretar y analizar textos.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- TEMAS -->
+    <section class="temas">
+
+        <div class="titulo-seccion">
+
+            <span>EXPLORA EL MUNDO DE LAS LETRAS</span>
+
+            <h2>Temas de literatura</h2>
+
+            <p>
+                Aprende los conceptos fundamentales y reconoce
+                sus características mediante ejemplos.
+            </p>
+
+        </div>
+
+
+        <!-- GÉNEROS LITERARIOS -->
+        <article class="tema-card">
+
+            <div class="tema-numero">01</div>
+
+            <div class="tema-encabezado">
+
+                <span class="tema-icono">📖</span>
+
+                <div>
+                    <span class="nivel">NIVEL BÁSICO</span>
+                    <h3>Géneros literarios</h3>
+                </div>
+
+            </div>
+
+            <p>
+                Los géneros literarios son categorías que permiten
+                clasificar las obras según su forma, contenido
+                y manera de presentar las ideas.
+            </p>
+
+            <h4>Principales géneros literarios</h4>
+
+            <div class="tipos-grid">
+
+                <div class="tipo-item">
+                    <span>📚</span>
+                    <h4>Narrativo</h4>
+                    <p>
+                        Relata acontecimientos reales o imaginarios
+                        mediante un narrador, personajes y acciones.
+                    </p>
+                    <small>Ejemplo: cuentos, novelas y leyendas.</small>
+                </div>
+
+                <div class="tipo-item">
+                    <span>🎵</span>
+                    <h4>Lírico</h4>
+                    <p>
+                        Expresa sentimientos, emociones y pensamientos
+                        mediante un lenguaje artístico.
+                    </p>
+                    <small>Ejemplo: poemas y canciones.</small>
+                </div>
+
+                <div class="tipo-item">
+                    <span>🎭</span>
+                    <h4>Dramático</h4>
+                    <p>
+                        Presenta conflictos mediante diálogos
+                        y acciones representadas por personajes.
+                    </p>
+                    <small>Ejemplo: tragedias y comedias.</small>
+                </div>
+
+                <div class="tipo-item">
+                    <span>💡</span>
+                    <h4>Didáctico</h4>
+                    <p>
+                        Busca transmitir conocimientos, enseñanzas
+                        o reflexiones sobre determinados temas.
+                    </p>
+                    <small>Ejemplo: fábulas y ensayos didácticos.</small>
+                </div>
+
+            </div>
+
+            <div class="nota">
+                <strong>Recuerda:</strong>
+                El género narrativo cuenta historias, el lírico expresa
+                sentimientos, el dramático representa conflictos
+                y el didáctico transmite enseñanzas.
+            </div>
+
+        </article>
+
+
+        <!-- FIGURAS RETÓRICAS -->
+        <article class="tema-card">
+
+            <div class="tema-numero">02</div>
+
+            <div class="tema-encabezado">
+
+                <span class="tema-icono">✨</span>
+
+                <div>
+                    <span class="nivel">NIVEL INTERMEDIO</span>
+                    <h3>Figuras retóricas</h3>
+                </div>
+
+            </div>
+
+            <p>
+                Las figuras retóricas son recursos del lenguaje
+                que permiten expresar ideas de una manera creativa,
+                llamativa y diferente a la habitual.
+            </p>
+
+            <h4>Figuras retóricas más importantes</h4>
+
+            <div class="conectores-lista">
+
+                <div class="conector-item">
+                    <strong>Metáfora</strong>
+                    <span>Identifica un elemento con otro por semejanza.</span>
+                    <p>Ejemplo: Tus ojos son dos estrellas.</p>
+                </div>
+
+                <div class="conector-item">
+                    <strong>Símil o comparación</strong>
+                    <span>Compara dos elementos utilizando palabras como "parece" o "como".</span>
+                    <p>Ejemplo: Sus ojos brillan como estrellas.</p>
+                </div>
+
+                <div class="conector-item">
+                    <strong>Hipérbole</strong>
+                    <span>Exagera una característica o situación.</span>
+                    <p>Ejemplo: Te he esperado un millón de años.</p>
+                </div>
+
+                <div class="conector-item">
+                    <strong>Anáfora</strong>
+                    <span>Repite una o varias palabras al inicio de versos u oraciones.</span>
+                    <p>Ejemplo: Aquí se sueña, aquí se aprende, aquí se crece.</p>
+                </div>
+
+                <div class="conector-item">
+                    <strong>Personificación</strong>
+                    <span>Atribuye características humanas a objetos o animales.</span>
+                    <p>Ejemplo: El viento susurraba entre los árboles.</p>
+                </div>
+
+                <div class="conector-item">
+                    <strong>Metonimia</strong>
+                    <span>Nombra algo utilizando otro elemento relacionado con ello.</span>
+                    <p>Ejemplo: Leí a Cervantes. (Se refiere a una obra de Cervantes).</p>
+                </div>
+
+            </div>
+
+            <div class="ejemplo-destacado">
+
+                <h4>Observa la diferencia</h4>
+
+                <p>
+                    <strong>Comparación:</strong>
+                    Tu cabello es suave como la seda.
+                </p>
+
+                <p>
+                    <strong>Metáfora:</strong>
+                    Tu cabello es seda.
+                </p>
+
+                <small>
+                    Ambas expresiones relacionan dos elementos,
+                    pero utilizan recursos diferentes.
+                </small>
+
+            </div>
+
+        </article>
+
+<!-- CORRIENTES LITERARIAS -->
+        <article class="tema-card">
+
+            <div class="tema-numero">03</div>
+
+            <div class="tema-encabezado">
+
+                <span class="tema-icono">⏳</span>
+
+                <div>
+                    <span class="nivel">NIVEL AVANZADO</span>
+                    <h3>Corrientes literarias</h3>
+                </div>
+
+            </div>
+
+            <p>
+                Las corrientes literarias son movimientos artísticos
+                que reúnen obras y escritores con características,
+                ideas y estilos semejantes durante determinadas épocas.
+            </p>
+
+            <h4>Principales corrientes literarias</h4>
+
+            <div class="conectores-lista">
+
+                <div class="conector-item">
+                    <strong>Barroco</strong>
+                    <span>Siglos XVII y parte del XVIII.</span>
+                    <p>
+                        Se caracteriza por el lenguaje elaborado,
+                        las metáforas, los contrastes y la complejidad
+                        de sus expresiones.
+                    </p>
+                    <small>Autores: Sor Juana Inés de la Cruz y Luis de Góngora.</small>
+                </div>
+
+                <div class="conector-item">
+                    <strong>Romanticismo</strong>
+                    <span>Finales del siglo XVIII y siglo XIX.</span>
+                    <p>
+                        Destaca los sentimientos, la libertad,
+                        la imaginación y la naturaleza.
+                    </p>
+                    <small>Autores: Gustavo Adolfo Bécquer y Víctor Hugo.</small>
+                </div>
+
+                <div class="conector-item">
+                    <strong>Realismo</strong>
+                    <span>Siglo XIX.</span>
+                    <p>
+                        Representa la vida cotidiana y los problemas
+                        sociales de manera detallada y objetiva.
+                    </p>
+                    <small>Autores: Benito Pérez Galdós y Gustave Flaubert.</small>
+                </div>
+
+                <div class="conector-item">
+                    <strong>Modernismo</strong>
+                    <span>Finales del siglo XIX y principios del XX.</span>
+                    <p>
+                        Busca la belleza del lenguaje, utiliza imágenes
+                        sensoriales y presta atención a la musicalidad.
+                    </p>
+                    <small>Autor representativo: Rubén Darío.</small>
+                </div>
+
+                <div class="conector-item">
+                    <strong>Vanguardismo</strong>
+                    <span>Primera mitad del siglo XX.</span>
+                    <p>
+                        Rompe con las formas tradicionales y experimenta
+                        con nuevas maneras de escribir y crear arte.
+                    </p>
+                    <small>Autores: Vicente Huidobro y André Breton.</small>
+                </div>
+
+                <div class="conector-item">
+                    <strong>Boom latinoamericano</strong>
+                    <span>Décadas de 1960 y 1970.</span>
+                    <p>
+                        Dio reconocimiento internacional a varios
+                        escritores latinoamericanos. Destaca por sus
+                        innovaciones narrativas y el uso de técnicas
+                        como el realismo mágico.
+                    </p>
+                    <small>Autores: Gabriel García Márquez, Julio Cortázar y Carlos Fuentes.</small>
+                </div>
+
+            </div>
+
+            <div class="nota">
+                <strong>Consejo para el EXANI-II:</strong>
+                Relaciona cada corriente con sus características
+                y autores representativos. Esto te ayudará a reconocer
+                los movimientos literarios en diferentes textos.
+            </div>
+
+        </article>
+
+
+        <!-- AUTORES IMPORTANTES -->
+        <article class="tema-card">
+
+            <div class="tema-numero">04</div>
+
+            <div class="tema-encabezado">
+
+                <span class="tema-icono">✒️</span>
+
+                <div>
+                    <span class="nivel">CONOCIMIENTO GENERAL</span>
+                    <h3>Autores y obras importantes</h3>
+                </div>
+
+            </div>
+
+            <p>
+                A lo largo de la historia, diferentes escritores
+                han creado obras que transformaron la literatura.
+                Conocer sus nombres y aportaciones permite comprender
+                mejor los movimientos literarios.
+            </p>
+
+            <div class="conectores-lista">
+
+                <div class="conector-item">
+                    <strong>Miguel de Cervantes</strong>
+                    <span>Literatura española.</span>
+                    <p>
+                        Fue un escritor español reconocido por su
+                        influencia en la novela moderna.
+                    </p>
+                    <small>Obra destacada: Don Quijote de la Mancha.</small>
+                </div>
+
+                <div class="conector-item">
+                    <strong>William Shakespeare</strong>
+                    <span>Teatro inglés.</span>
+                    <p>
+                        Fue un dramaturgo y poeta reconocido por sus
+                        tragedias y comedias.
+                    </p>
+                    <small>Obras: Hamlet y Romeo y Julieta.</small>
+                </div>
+
+                <div class="conector-item">
+                    <strong>Victor Hugo</strong>
+                    <span>Romanticismo francés.</span>
+                    <p>
+                        Sus obras abordaron temas sociales,
+                        la justicia y la condición humana.
+                    </p>
+                    <small>Obra destacada: Los miserables.</small>
+                </div>
+
+                <div class="conector-item">
+                    <strong>Rubén Darío</strong>
+                    <span>Modernismo.</span>
+                    <p>
+                        Fue una figura fundamental en el desarrollo
+                        del modernismo en lengua española.
+                    </p>
+                    <small>Obra destacada: Azul...</small>
+                </div>
+
+                <div class="conector-item">
+                    <strong>Gabriel García Márquez</strong>
+                    <span>Boom latinoamericano.</span>
+                    <p>
+                        Fue un escritor colombiano reconocido por
+                        incorporar elementos fantásticos en escenarios
+                        cotidianos.
+                    </p>
+                    <small>Obra destacada: Cien años de soledad.</small>
+                </div>
+
+                <div class="conector-item">
+                    <strong>Julio Cortázar</strong>
+                    <span>Boom latinoamericano.</span>
+                    <p>
+                        Fue un escritor argentino conocido por sus
+                        narraciones innovadoras y experimentales.
+                    </p>
+                    <small>Obra destacada: Rayuela.</small>
+                </div>
+
+            </div>
+
+            <div class="ejemplo-destacado">
+
+                <h4>Truco para recordar</h4>
+
+                <p>
+                    <strong>Shakespeare:</strong> Hamlet.
+                </p>
+
+                <p>
+                    <strong>Cervantes:</strong> Don Quijote de la Mancha.
+                </p>
+
+                <p>
+                    <strong>Rubén Darío:</strong> Modernismo.
+                </p>
+
+                <p>
+                    <strong>García Márquez:</strong> Boom latinoamericano.
+                </p>
+
+            </div>
+
+        </article>
+
+    </section>
+
+
+    <!-- EJERCICIOS -->
+    <section class="ejercicios" id="ejercicios">
+
+        <div class="titulo-seccion">
+
+            <span>PON A PRUEBA TUS CONOCIMIENTOS</span>
+
+            <h2>Ejercicios de literatura</h2>
+
+            <p>
+                Resuelve las siguientes preguntas de nivel secundaria
+                y preparatoria. Demuestra lo que has aprendido.
+            </p>
+
+        </div>
+
+
+        <div class="nivel-ejercicios">
+
+            <span>✦ NIVEL SECUNDARIA Y PREPARATORIA</span>
+
+            <h3>Selecciona la respuesta correcta</h3>
+
+        </div>
+
+
+        <form id="formulario-literatura">
+
+            <!-- PREGUNTA 1 -->
+            <div class="pregunta" data-answer="a">
+
+                <span class="pregunta-numero">PREGUNTA 01</span>
+
+                <h3>¿Qué género literario relata acontecimientos?</h3>
+
+                <label>
+                    <input type="radio" name="p1" value="a">
+                    A) Narrativo.
+                </label>
+
+                <label>
+                    <input type="radio" name="p1" value="b">
+                    B) Lírico.
+                </label>
+
+                <label>
+                    <input type="radio" name="p1" value="c">
+                    C) Dramático.
+                </label>
+
+            </div>
+
+
+            <!-- PREGUNTA 2 -->
+            <div class="pregunta" data-answer="b">
+
+                <span class="pregunta-numero">PREGUNTA 02</span>
+
+                <h3>¿Cuál es la finalidad principal del género lírico?</h3>
+
+                <label>
+                    <input type="radio" name="p2" value="a">
+                    A) Dar instrucciones.
+                </label>
+
+                <label>
+                    <input type="radio" name="p2" value="b">
+                    B) Expresar sentimientos y emociones.
+                </label>
+
+                <label>
+                    <input type="radio" name="p2" value="c">
+                    C) Representar una obra teatral.
+                </label>
+
+            </div>
+
+
+            <!-- PREGUNTA 3 -->
+            <div class="pregunta" data-answer="c">
+
+                <span class="pregunta-numero">PREGUNTA 03</span>
+
+                <h3>¿Qué figura retórica utiliza una exageración?</h3>
+
+                <label>
+                    <input type="radio" name="p3" value="a">
+                    A) Metáfora.
+                </label>
+
+                <label>
+                    <input type="radio" name="p3" value="b">
+                    B) Anáfora.
+                </label>
+
+                <label>
+                    <input type="radio" name="p3" value="c">
+                    C) Hipérbole.
+                </label>
+
+            </div>
+
+
+            <!-- PREGUNTA 4 -->
+            <div class="pregunta" data-answer="a">
+
+                <span class="pregunta-numero">PREGUNTA 04</span>
+
+                <h3>
+                    ¿Qué figura retórica aparece en la expresión
+                    "el viento susurraba"?
+                </h3>
+
+                <label>
+                    <input type="radio" name="p4" value="a">
+                    A) Personificación.
+                </label>
+
+                <label>
+                    <input type="radio" name="p4" value="b">
+                    B) Hipérbole.
+                </label>
+
+                <label>
+                    <input type="radio" name="p4" value="c">
+                    C) Metonimia.
+                </label>
+
+            </div>
+
+
+            <!-- PREGUNTA 5 -->
+            <div class="pregunta" data-answer="b">
+
+                <span class="pregunta-numero">PREGUNTA 05</span>
+
+                <h3>
+                    ¿Qué corriente literaria destaca los sentimientos
+                    y la libertad?
+                </h3>
+
+                <label>
+                    <input type="radio" name="p5" value="a">
+                    A) Realismo.
+                </label>
+
+                <label>
+                    <input type="radio" name="p5" value="b">
+                    B) Romanticismo.
+                </label>
+
+                <label>
+                    <input type="radio" name="p5" value="c">
+                    C) Barroco.
+                </label>
+
+            </div>
+<!-- PREGUNTA 6 -->
+            <div class="pregunta" data-answer="c">
+
+                <span class="pregunta-numero">PREGUNTA 06</span>
+
+                <h3>
+                    ¿Qué corriente literaria busca representar
+                    la realidad cotidiana?
+                </h3>
+
+                <label>
+                    <input type="radio" name="p6" value="a">
+                    A) Romanticismo.
+                </label>
+
+                <label>
+                    <input type="radio" name="p6" value="b">
+                    B) Modernismo.
+                </label>
+
+                <label>
+                    <input type="radio" name="p6" value="c">
+                    C) Realismo.
+                </label>
+
+            </div>
+
+
+            <!-- PREGUNTA 7 -->
+            <div class="pregunta" data-answer="a">
+
+                <span class="pregunta-numero">PREGUNTA 07</span>
+
+                <h3>
+                    ¿Quién escribió Don Quijote de la Mancha?
+                </h3>
+
+                <label>
+                    <input type="radio" name="p7" value="a">
+                    A) Miguel de Cervantes.
+                </label>
+
+                <label>
+                    <input type="radio" name="p7" value="b">
+                    B) William Shakespeare.
+                </label>
+
+                <label>
+                    <input type="radio" name="p7" value="c">
+                    C) Rubén Darío.
+                </label>
+
+            </div>
+
+
+            <!-- PREGUNTA 8 -->
+            <div class="pregunta" data-answer="b">
+
+                <span class="pregunta-numero">PREGUNTA 08</span>
+
+                <h3>
+                    ¿Qué autor es uno de los principales representantes
+                    del modernismo?
+                </h3>
+
+                <label>
+                    <input type="radio" name="p8" value="a">
+                    A) Gabriel García Márquez.
+                </label>
+
+                <label>
+                    <input type="radio" name="p8" value="b">
+                    B) Rubén Darío.
+                </label>
+
+                <label>
+                    <input type="radio" name="p8" value="c">
+                    C) Julio Cortázar.
+                </label>
+
+            </div>
+
+
+            <!-- RESULTADOS -->
+            <div class="resultado" id="resultado" aria-live="polite"></div>
+
+
+            <!-- BOTONES -->
+            <div class="botones-ejercicios">
+
+                <button type="submit" class="boton-calificar">
+                    Comprobar mis respuestas
+                </button>
+
+                <button type="button" id="reiniciar" class="boton-reiniciar">
+                    Volver a intentar
+                </button>
+
+                <a href="{{ url_for('ejercicios_literatura') }}" class="gold-button">
+                     VOLVER ARRIBA:clic aqui
+                </a>
+
+            </div>
+
+        </form>
+
+    </section>
+
+</main>
+
+
+<!-- PIE DE PÁGINA -->
+<footer class="pie-pagina">
+
+
+    <p>
+        Mundo del Saber · Aprende, practica y descubre.
+    </p>
+
+</footer>
+
+
+<!-- JAVASCRIPT -->
+<script src="{{ url_for('static', filename='js/literatura.js') }}" defer></script>
+
+</body>
+</html>

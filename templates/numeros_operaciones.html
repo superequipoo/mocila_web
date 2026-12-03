@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Números y operaciones | Matemáticas I</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/numeros_operaciones.css') }}">
+</head>
+<body>
+  <header class="encabezado" id="inicio">
+    <a class="marca" href="#inicio">
+      <span class="sello">M1</span>
+      <span>MATEMÁTICAS <strong>I</strong>
+        <small>PRIMER PARCIAL · NÚMEROS Y OPERACIONES</small>
+      </span>
+    </a>
+
+    <nav aria-label="Navegación principal">
+      <a href="#aprendizajes">Aprendizajes</a>
+      <a href="#operaciones">Operaciones</a>
+      <a href="#practica">Práctica</a>
+    </nav>
+
+    <a class="boton-nav" href="#practica">Empezar ↗</a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-texto">
+        <p class="etiqueta">PRIMER AÑO DE PREPARATORIA <span>·</span> PRIMER PARCIAL</p>
+        <h1>Los números<br>también cuentan<br><em>historias.</em></h1>
+        <p class="bajada">
+          Aprende a representar cantidades, operar con números reales
+          y explicar cómo llegas a una solución.
+        </p>
+        <a class="boton boton-rojo" href="#aprendizajes">Explorar el tema <span>→</span></a>
+        <a class="boton boton-rojo" href="{{ url_for('matematicas_1parcial')}}">Volver a secciones <span>→</span></a>
+
+        <p class="hero-nota">UNIDAD 01 <i></i> NÚMEROS Y OPERACIONES</p>
+      </div>
+
+      <div class="hero-visual" aria-label="Números y símbolos matemáticos">
+        <div class="halo"></div>
+        <div class="orbita"></div>
+        <div class="numero-grande">123</div>
+        <span class="simbolo simbolo-mas">+</span>
+        <span class="simbolo simbolo-raiz">√</span>
+        <span class="simbolo simbolo-pi">π</span>
+        <span class="simbolo simbolo-igual">=</span>
+        <div class="visual-caption">NÚMEROS REALES · OPERACIONES · REPRESENTACIONES</div>
+      </div>
+    </section>
+
+    <section class="resumen" id="aprendizajes">
+      <div class="resumen-titulo">
+        <p class="eyebrow">EN ESTE TEMA</p>
+        <h2>Una base para<br><em>seguir aprendiendo.</em></h2>
+      </div>
+      <p class="resumen-texto">
+        Los números nos ayudan a describir cantidades, comparar situaciones
+        y resolver problemas. En este parcial practicarás distintas maneras
+        de representarlos y operar con ellos. También aprenderás a comprobar
+        tus resultados usando estimaciones y operaciones inversas.
+      </p>
+      <div class="resumen-dato">
+        <span class="dato-icono">✦</span>
+        <span><b>Meta</b><small>Calcular y explicar</small></span>
+      </div>
+    </section>
+
+    <section class="contenido">
+      <div class="bloque-intro">
+        <p class="eyebrow">CONCEPTOS CLAVE</p>
+        <h2>Conoce las<br><em>herramientas.</em></h2>
+        <p>Usa estas ideas para entender y resolver ejercicios del tema.</p>
+      </div>
+
+      <div class="conceptos">
+        <article class="concepto">
+          <span class="concepto-numero">01</span>
+          <div class="concepto-icono">ℝ</div>
+          <h3>Números reales</h3>
+          <p>
+            Incluyen los números racionales e irracionales. Los racionales
+            pueden escribirse como fracción; los irracionales tienen decimales
+            infinitos que no se repiten. Todos se ubican en la recta numérica.
+          </p>
+          <div class="ejemplo">Ejemplos: <b>−4, 0, ⅔, √5, π</b></div>
+        </article>
+
+        <article class="concepto">
+          <span class="concepto-numero">02</span>
+          <div class="concepto-icono">±</div>
+          <h3>Signos y operaciones</h3>
+          <p>
+            Al sumar números con el mismo signo, se suman sus valores y se
+            conserva el signo. Con signos distintos, se restan y se conserva
+            el signo del número con mayor valor absoluto.
+          </p>
+          <div class="ejemplo">Ejemplos: <b>(−3)(4) = −12</b> y <b>−7 + 3 = −4</b></div>
+        </article>
+
+        <article class="concepto">
+          <span class="concepto-numero">03</span>
+          <div class="concepto-icono">ⁿ√</div>
+          <h3>Potencias y raíces</h3>
+          <p>
+            Una potencia expresa una multiplicación repetida: la base se
+            multiplica tantas veces como indica el exponente. La raíz es la
+            operación inversa de una potencia.
+          </p>
+          <div class="ejemplo">Ejemplo: <b>3² = 9</b> y <b>√9 = 3</b></div>
+        </article>
+
+        <article class="concepto">
+          <span class="concepto-numero">04</span>
+          <div class="concepto-icono">⅟</div>
+          <h3>Fracciones y decimales</h3>
+          <p>
+            Una misma cantidad puede escribirse como fracción, decimal o
+            porcentaje. Para convertir un decimal a porcentaje, multiplícalo
+            por 100 y agrega el símbolo %.
+          </p>
+          <div class="ejemplo">Ejemplo: <b>¾ = 0.75 = 75%</b></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="operaciones" id="operaciones">
+      <div class="operaciones-encabezado">
+        <div>
+          <p class="eyebrow">ORDEN DE LAS OPERACIONES</p>
+          <h2>Resuelve en el <em>orden correcto.</em></h2>
+        </div>
+        <p>Cuando aparecen varias operaciones, sigue esta secuencia:</p>
+      </div>
+
+      <div class="orden">
+        <article><span>01</span><b>Paréntesis</b><small>( ) [ ] { }</small></article>
+        <div class="flecha">→</div>
+        <article><span>02</span><b>Potencias y raíces</b><small>² · √</small></article>
+        <div class="flecha">→</div>
+        <article><span>03</span><b>Multiplicación y división</b><small>De izquierda a derecha</small></article>
+        <div class="flecha">→</div>
+        <article><span>04</span><b>Suma y resta</b><small>De izquierda a derecha</small></article>
+      </div>
+
+      <div class="ejemplo-resuelto">
+        <div class="ejemplo-titulo">
+          <span class="ejemplo-etiqueta">EJEMPLO RESUELTO</span>
+          <h3>Sigamos cada paso</h3>
+        </div>
+        <div class="ecuacion">
+          <span class="paso-ecuacion">2 + 3 × (4 − 1)<small>Primero, el paréntesis</small></span>
+          <span class="flecha-ecuacion">→</span>
+          <span class="paso-ecuacion">2 + 3 × 3<small>Después, multiplicamos</small></span>
+          <span class="flecha-ecuacion">→</span>
+          <span class="paso-ecuacion resultado">11<small>Al final, sumamos</small></span>
+        </div>
+      </div>
+    </section>
+
+    <section class="recta">
+      <div class="recta-texto">
+        <p class="eyebrow">UNA FORMA DE REPRESENTAR</p>
+        <h2>Ubica números<br>en la <em>recta numérica.</em></h2>
+        <p>
+          En la recta, los números aumentan hacia la derecha y disminuyen
+          hacia la izquierda. Así puedes compararlos y visualizar su posición.
+          La distancia de un número al cero se llama valor absoluto; por eso,
+          el valor absoluto de −3 es 3.
+        </p>
+      </div>
+
+      <div class="recta-visual" aria-label="Recta numérica desde menos tres hasta tres">
+        <div class="linea-numerica"></div>
+        <div class="marcas">
+          <span><i></i><b>−3</b></span>
+          <span><i></i><b>−2</b></span>
+          <span><i></i><b>−1</b></span>
+          <span class="cero"><i></i><b>0</b></span>
+          <span><i></i><b>1</b></span>
+          <span><i></i><b>2</b></span>
+          <span><i></i><b>3</b></span>
+        </div>
+        <p>MENOR <span>LOS NÚMEROS AUMENTAN →</span> MAYOR</p>
+      </div>
+    </section>
+
+    <section class="practica" id="practica">
+      <div class="practica-encabezado">
+        <p class="eyebrow">AHORA TE TOCA</p>
+        <h2>Prueba lo que <em>aprendiste.</em></h2>
+        <p>Resuelve en tu cuaderno y luego revisa las respuestas.</p>
+      </div>
+
+      <div class="ejercicios">
+        <article class="ejercicio">
+          <span>01</span>
+          <p>Resuelve respetando el orden de las operaciones:</p>
+          <b>5 + 2 × (8 − 3)</b>
+        </article>
+        <article class="ejercicio">
+          <span>02</span>
+          <p>Escribe <b>0.4</b> como fracción simplificada y como porcentaje.</p>
+          <b>0.4 = ? = ?%</b>
+        </article>
+        <article class="ejercicio">
+          <span>03</span>
+          <p>Calcula la potencia y comprueba con la raíz:</p>
+          <b>4² = ? &nbsp; √16 = ?</b>
+        </article>
+      </div>
+
+      <details class="respuestas">
+        <summary>Mostrar respuestas</summary>
+        <p><b>01.</b> 15 &nbsp; <b>02.</b> ²⁄₅ y 40% &nbsp; <b>03.</b> 16 y 4</p>
+      </details>
+    </section>
+
+    <section class="consejo">
+      <div class="nota-visual">
+        <div class="papel">
+          <span>RECUERDA</span>
+          <i></i><i></i><i></i>
+          <b>✓</b>
+        </div>
+        <span class="lapiz">✎</span>
+      </div>
+
+      <div class="consejo-texto">
+        <p class="eyebrow">UN CONSEJO PARA TI</p>
+        <h2>Escribe los pasos,<br>no solo <em>el resultado.</em></h2>
+        <blockquote>
+          “Mostrar tu procedimiento te ayuda a encontrar errores y explicar tu razonamiento.”
+        </blockquote>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-marca">
+      <a class="marca" href="#inicio">
+        <span class="sello">M1</span>
+        <span>MATEMÁTICAS <strong>I</strong>
+          <small>NÚMEROS · OPERACIONES · IDEAS</small>
+        </span>
+      </a>
+      <p>Primer año de preparatoria<br>Primer parcial</p>
+    </div>
+
+    <div class="footer-enlaces">
+      <b>EN ESTA PÁGINA</b>
+      <a href="#aprendizajes">Aprendizajes</a>
+      <a href="#operaciones">Orden de operaciones</a>
+      <a href="#practica">Ejercicios</a>
+    </div>
+
+    <div class="footer-nota">
+      <b>PARA RECORDAR</b>
+      <p>Piensa con calma.<br>Revisa cada paso.</p>
+    </div>
+
+    <small class="copyright">MATEMÁTICAS I · PRIMER PARCIAL</small>
+  </footer>
+</body>
+</html>

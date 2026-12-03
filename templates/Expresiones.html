@@ -1,0 +1,329 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Expresiones algebraicas | Matemáticas III</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/Expresiones.css') }}">
+  <script src="{{ url_for('static', filename='js/Expresiones.js') }}" defer></script>
+</head>
+<body>
+  <header class="encabezado" id="inicio">
+    <a class="marca" href="#inicio">
+      <span class="sello">M3</span>
+      <span>MATEMÁTICAS <strong>III</strong>
+        <small>TERCER AÑO DE PREPARATORIA · EXPRESIONES</small>
+      </span>
+    </a>
+
+    <nav aria-label="Navegación principal">
+      <a href="#conceptos">Conceptos</a>
+      <a href="#ejemplo">Ejemplo</a>
+      <a href="#practica">Práctica</a>
+    </nav>
+
+    <a class="boton-nav" href="#practica">Practicar ↗</a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-texto">
+        <p class="etiqueta">MATEMÁTICAS III <span>·</span> TERCER AÑO DE PREPARATORIA</p>
+        <h1>Transforma<br>expresiones.<br><em>Descubre relaciones.</em></h1>
+        <p class="bajada">
+          Simplifica, desarrolla y evalúa expresiones algebraicas para
+          representar ideas y resolver problemas.
+        </p>
+        <a class="boton boton-rojo" href="#conceptos">
+          Empezar la lección <span>→</span>
+        </a>
+        <a class="boton boton-rojo" href="{{ url_for('matematicas_3parcial') }}">
+          Volver a secciones <span>→</span>
+        </a>
+        <p class="hero-nota">TEMA 01 <i></i> EXPRESIONES ALGEBRAICAS</p>
+      </div>
+
+      <div class="hero-visual" aria-label="Expresión algebraica decorativa">
+        <div class="orbita"></div>
+        <div class="expresion-hero">
+          <span>(a + b)</span><i>²</i>
+        </div>
+        <span class="decoracion decoracion-uno">x² − 4</span>
+        <span class="decoracion decoracion-dos">f(x)</span>
+        <p>REPRESENTA · SIMPLIFICA · EVALÚA</p>
+      </div>
+    </section>
+
+    <section class="resumen">
+      <div>
+        <p class="eyebrow">PROPÓSITO DEL TEMA</p>
+        <h2>Usa símbolos<br>con <em>sentido.</em></h2>
+      </div>
+      <p class="resumen-texto">
+        Aprenderás a reconocer los elementos de una expresión, combinar
+        términos semejantes, aplicar la propiedad distributiva y sustituir
+        valores para calcular resultados.
+      </p>
+      <div class="meta">
+        <span>✦</span>
+        <p><b>Meta</b><small>Transformar y explicar</small></p>
+      </div>
+    </section>
+
+    <section class="contenido" id="conceptos">
+      <div class="bloque-intro">
+        <p class="eyebrow">INFORMACIÓN NECESARIA</p>
+        <h2>Las partes<br>de una <em>expresión.</em></h2>
+        <p>
+          Antes de operar, identifica las variables, los coeficientes,
+          las constantes y los exponentes.
+        </p>
+      </div>
+
+      <div class="conceptos">
+        <article class="concepto">
+          <span class="concepto-numero">01</span>
+          <div class="icono">x</div>
+          <h3>Variable y término</h3>
+          <p>
+            La variable representa un número. Un término es una parte
+            de la expresión separada por suma o resta.
+          </p>
+          <div class="ejemplo">En <b>4x² − 3x + 7</b> hay tres términos.</div>
+        </article>
+
+        <article class="concepto">
+          <span class="concepto-numero">02</span>
+          <div class="icono">4</div>
+          <h3>Coeficiente y constante</h3>
+          <p>
+            El coeficiente multiplica a la parte literal. La constante
+            es un término que no tiene variable.
+          </p>
+          <div class="ejemplo">En <b>4x² + 7</b>, 4 es coeficiente y 7 constante.</div>
+        </article>
+
+        <article class="concepto">
+          <span class="concepto-numero">03</span>
+          <div class="icono">x²</div>
+          <h3>Términos semejantes</h3>
+          <p>
+            Tienen las mismas variables elevadas a los mismos exponentes.
+            Se suman o restan sus coeficientes.
+          </p>
+          <div class="ejemplo"><b>3x² + 5x² = 8x²</b></div>
+        </article>
+
+        <article class="concepto">
+          <span class="concepto-numero">04</span>
+          <div class="icono">a( )</div>
+          <h3>Propiedad distributiva</h3>
+          <p>
+            Multiplica el factor que está fuera del paréntesis por cada
+            término que está dentro.
+          </p>
+          <div class="ejemplo"><b>3(x + 2) = 3x + 6</b></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="reglas">
+      <div>
+        <p class="eyebrow">¿CÓMO TRANSFORMAR UNA EXPRESIÓN?</p>
+        <h2>Trabaja en <em>orden.</em></h2>
+      </div>
+
+      <div class="reglas-grid">
+        <article>
+          <span>01</span>
+          <h3>Elimina paréntesis</h3>
+          <p>Aplica la propiedad distributiva cuando haya un factor afuera.</p>
+        </article>
+        <article>
+          <span>02</span>
+          <h3>Cuida los signos</h3>
+          <p>Distribuye también el signo negativo si precede a un paréntesis.</p>
+        </article>
+        <article>
+          <span>03</span>
+          <h3>Combina semejantes</h3>
+          <p>Suma o resta coeficientes de términos con la misma parte literal.</p>
+        </article>
+        <article>
+          <span>04</span>
+          <h3>Sustituye al final</h3>
+          <p>Reemplaza cada variable por el valor indicado y calcula.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="ejemplo-resuelto" id="ejemplo">
+      <div class="ejemplo-intro">
+        <p class="eyebrow">EJEMPLO PASO A PASO</p>
+        <h2>Simplifica y evalúa<br><em>2(3x − 1) + 4x + 5.</em></h2>
+        <p>Calcula el valor cuando <strong>x = 2</strong>.</p>
+      </div>
+
+      <div class="solucion">
+        <div class="paso">
+          <span>01</span>
+          <p>Distribuye el 2:<br><b>6x − 2 + 4x + 5</b></p>
+        </div>
+        <div class="paso">
+          <span>02</span>
+          <p>Combina términos semejantes:<br><b>10x + 3</b></p>
+        </div>
+        <div class="paso">
+          <span>03</span>
+          <p>Sustituye x = 2:<br><b>10(2) + 3 = 23</b></p>
+        </div>
+        <div class="respuesta-ejemplo">
+          <small>RESULTADO</small>
+          <strong>La expresión simplificada vale 23.</strong>
+        </div>
+      </div>
+    </section>
+
+    <section class="contenido">
+      <div class="bloque-intro">
+        <p class="eyebrow">PRODUCTOS NOTABLES</p>
+        <h2>Reconoce los<br><em>patrones.</em></h2>
+        <p>
+          Algunas multiplicaciones aparecen con frecuencia y pueden
+          desarrollarse mediante reglas conocidas.
+        </p>
+      </div>
+
+      <div class="conceptos">
+        <article class="concepto">
+          <span class="concepto-numero">05</span>
+          <div class="icono">( )²</div>
+          <h3>Cuadrado de un binomio</h3>
+          <p>
+            El cuadrado de una suma incluye el cuadrado de cada término
+            y el doble producto de ambos.
+          </p>
+          <div class="ejemplo"><b>(a + b)² = a² + 2ab + b²</b></div>
+        </article>
+
+        <article class="concepto">
+          <span class="concepto-numero">06</span>
+          <div class="icono">a²−b²</div>
+          <h3>Diferencia de cuadrados</h3>
+          <p>
+            Una resta de cuadrados se puede escribir como el producto
+            de la suma por la diferencia de sus raíces.
+          </p>
+          <div class="ejemplo"><b>a² − b² = (a − b)(a + b)</b></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="practica" id="practica">
+      <div class="practica-cabecera">
+        <p class="eyebrow">PRÁCTICA INTERACTIVA</p>
+        <h2>Resuelve aquí mismo.</h2>
+        <p>
+          Escribe el resultado numérico y presiona “Revisar”.
+          Usa “Nuevo ejercicio” para obtener otro reto.
+        </p>
+      </div>
+
+      <div class="panel-reto" aria-live="polite">
+        <div class="reto-topline">
+          <span class="reto-etiqueta">RETO DE EXPRESIONES</span>
+          <span id="reto-numero">Reto 1</span>
+        </div>
+
+        <p class="tipo-reto" id="tipo-reto"></p>
+        <h3 id="pregunta">Cargando ejercicio…</h3>
+        <p class="instruccion" id="instruccion"></p>
+
+        <form id="formulario-reto">
+          <label for="respuesta">Tu respuesta</label>
+          <div class="campo-respuesta">
+            <input
+              id="respuesta"
+              name="respuesta"
+              type="text"
+              inputmode="decimal"
+              autocomplete="off"
+              placeholder="Escribe un número"
+              required
+            >
+            <button class="boton boton-rojo" type="submit">Revisar</button>
+          </div>
+        </form>
+
+        <p id="resultado" class="resultado" aria-live="polite"></p>
+
+        <div class="acciones-reto">
+          <button id="ver-pasos" class="boton-texto" type="button">
+            Ver explicación paso a paso
+          </button>
+          <button id="nuevo-reto" class="boton-secundario" type="button">
+            Nuevo ejercicio ↻
+          </button>
+        </div>
+
+        <div id="explicacion-reto" class="explicacion-reto" hidden></div>
+
+        <p class="contador">
+          Ejercicios diferentes mostrados en este navegador: <b id="contador">0</b>
+        </p>
+      </div>
+
+      <p class="nota-practica">
+        El navegador guarda las preguntas mostradas para evitar repetirlas.
+        Si borras los datos del sitio, el registro comienza de nuevo.
+      </p>
+    </section>
+
+    <section class="consejo">
+      <div class="nota-visual">
+        <div class="papel">
+          <span>RECUERDA</span>
+          <i></i><i></i><i></i>
+          <b>Respeta los signos</b>
+        </div>
+        <span class="lapiz">✎</span>
+      </div>
+
+      <div class="consejo-texto">
+        <p class="eyebrow">UNA ESTRATEGIA ÚTIL</p>
+        <h2>Transforma primero,<br>evalúa <em>después.</em></h2>
+        <blockquote>
+          Simplificar antes de sustituir puede hacer los cálculos más claros.
+          Revisa los signos y los exponentes en cada paso.
+        </blockquote>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div>
+      <a class="marca" href="#inicio">
+        <span class="sello">M3</span>
+        <span>MATEMÁTICAS <strong>III</strong>
+          <small>EXPRESIONES · POLINOMIOS · OPERACIONES</small>
+        </span>
+      </a>
+      <p>Tercer año de preparatoria<br>Expresiones algebraicas</p>
+    </div>
+
+    <div class="footer-enlaces">
+      <b>EN ESTA PÁGINA</b>
+      <a href="#conceptos">Conceptos</a>
+      <a href="#ejemplo">Ejemplo explicado</a>
+      <a href="#practica">Práctica interactiva</a>
+    </div>
+
+    <div class="footer-nota">
+      <b>PARA RECORDAR</b>
+      <p>Ordena los términos.<br>Comprueba el resultado.</p>
+    </div>
+
+    <small class="copyright">MATEMÁTICAS III · EXPRESIONES ALGEBRAICAS</small>
+  </footer>
+</body>
+</html>

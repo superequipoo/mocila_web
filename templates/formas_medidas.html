@@ -1,0 +1,207 @@
+ <!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Formas y medidas | Matemáticas</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/formas_medidas.css') }}">
+  <script src="{{ url_for('static', filename='js/formas_medidas.js') }}" defer></script>
+</head>
+<body>
+  <header class="encabezado" id="inicio">
+    <a class="marca" href="#inicio">
+      <span class="sello">F</span>
+      <span>MATEMÁTICAS
+        <small>SECUNDARIA · FORMAS Y MEDIDAS</small>
+      </span>
+    </a>
+
+    <nav aria-label="Navegación principal">
+      <a href="#temas">Aprender</a>
+      <a href="#ejemplo">Ejemplo</a>
+      <a href="#practica">Practicar</a>
+    </nav>
+
+    <a class="boton-nav" href="#practica">Practicar ↗</a>
+  </header>
+
+  <main>
+    <section class="portada">
+      <p class="etiqueta">EMPECEMOS POR OBSERVAR</p>
+      <h1>Formas y<br><em>medidas</em></h1>
+      <p class="introduccion">
+        Mira con atención: descubre figuras, longitudes y ángulos
+        en los objetos que te rodean.
+      </p>
+      <a class="boton" href="#temas">Explorar el tema <span>→</span></a>
+        <a class="boton" href="{{ url_for('matematicas_1año') }}">
+          Volver a secciones <span>→</span>
+        </a>
+      <div class="datos-portada">
+        <span>FIGURAS</span>
+        <span>LONGITUDES</span>
+        <span>ÁNGULOS</span>
+      </div>
+    </section>
+
+    <section class="seccion" id="temas">
+      <div class="titulo-seccion">
+        <p class="etiqueta">01 · CONCEPTOS CLAVE</p>
+        <h2>¿Qué podemos descubrir?</h2>
+        <p>Las formas tienen lados, ángulos y medidas que podemos comparar.</p>
+      </div>
+
+      <div class="tarjetas">
+        <article class="tarjeta">
+          <div class="ilustracion ilustracion-formas">
+            <span>○ △ □</span>
+            <small>01</small>
+          </div>
+          <div class="tarjeta-contenido">
+            <p class="categoria">FIGURAS</p>
+            <h3>Mirar con atención</h3>
+            <p>Reconoce círculos, triángulos, cuadrados y otras formas.</p>
+            <details>
+              <summary>Ver más <span>↗</span></summary>
+              <p>
+                Un triángulo tiene tres lados. Un cuadrilátero tiene cuatro.
+                Un círculo no tiene lados rectos.
+              </p>
+            </details>
+          </div>
+        </article>
+
+        <article class="tarjeta">
+          <div class="ilustracion ilustracion-longitudes">
+            <span>↔ cm</span>
+            <small>02</small>
+          </div>
+          <div class="tarjeta-contenido">
+            <p class="categoria">LONGITUDES</p>
+            <h3>Medir los lados</h3>
+            <p>Las longitudes nos dicen qué tan largo o corto es un lado.</p>
+            <details>
+              <summary>Ver más <span>↗</span></summary>
+              <p>
+                Puedes medir con una regla. Anota la unidad, por ejemplo
+                centímetros (cm) o metros (m).
+              </p>
+            </details>
+          </div>
+        </article>
+
+        <article class="tarjeta">
+          <div class="ilustracion ilustracion-angulos">
+            <span>∠ 90°</span>
+            <small>03</small>
+          </div>
+          <div class="tarjeta-contenido">
+            <p class="categoria">ÁNGULOS</p>
+            <h3>Observar las esquinas</h3>
+            <p>Un ángulo se forma cuando dos líneas se encuentran.</p>
+            <details>
+              <summary>Ver más <span>↗</span></summary>
+              <p>
+                Una esquina cuadrada mide 90°. Un ángulo menor que 90°
+                es agudo; uno mayor que 90° y menor que 180° es obtuso.
+              </p>
+            </details>
+          </div>
+        </article>
+
+        <article class="tarjeta">
+          <div class="ilustracion ilustracion-medidas">
+            <span>P · A</span>
+            <small>04</small>
+          </div>
+          <div class="tarjeta-contenido">
+            <p class="categoria">PERÍMETRO Y ÁREA</p>
+            <h3>Contorno y superficie</h3>
+            <p>El perímetro mide alrededor; el área mide la superficie.</p>
+            <details>
+              <summary>Ver más <span>↗</span></summary>
+              <p>
+                Para el perímetro, suma los lados. Para el área de un
+                rectángulo, multiplica largo por ancho.
+              </p>
+            </details>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="seccion seccion-clara" id="ejemplo">
+      <div class="titulo-seccion">
+        <p class="etiqueta">02 · EJEMPLO RESUELTO</p>
+        <h2>Calculemos el contorno</h2>
+      </div>
+
+      <div class="ejemplo">
+        <div>
+          <p class="categoria">PERÍMETRO</p>
+          <h3>Un rectángulo mide <span>6 cm × 3 cm</span></h3>
+          <p>
+            Para conocer cuánto mide todo su contorno, sumamos sus cuatro lados.
+          </p>
+        </div>
+        <div class="pasos">
+          <p><b>01</b> Tiene dos lados de 6 cm y dos de 3 cm.</p>
+          <p><b>02</b> Sumamos: 6 + 3 + 6 + 3 = 18.</p>
+          <p class="resultado-ejemplo">
+            El perímetro es <strong>18 cm</strong>.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion practica" id="practica">
+      <div class="titulo-seccion">
+        <p class="etiqueta">03 · PRACTICA</p>
+        <h2>Ahora te toca</h2>
+        <p>Lee el problema, calcula y escribe una respuesta numérica.</p>
+      </div>
+
+      <div class="reto" aria-live="polite">
+        <div class="reto-cabecera">
+          <span id="numero-reto">EJERCICIO 01</span>
+          <button class="boton-texto" id="nuevo-reto" type="button">
+            Otro ejercicio ↻
+          </button>
+        </div>
+
+        <p id="tipo-reto" class="tipo-reto"></p>
+        <h3 id="pregunta" class="pregunta">Cargando ejercicio…</h3>
+        <p id="instruccion" class="instruccion"></p>
+
+        <form id="formulario">
+          <label for="respuesta">Tu respuesta</label>
+          <div class="campo-respuesta">
+            <input
+              id="respuesta"
+              name="respuesta"
+              type="number"
+              step="any"
+              inputmode="decimal"
+              required
+            >
+            <button class="boton" type="submit">Revisar</button>
+          </div>
+        </form>
+
+        <p id="resultado" class="resultado" aria-live="polite"></p>
+        <div id="explicacion" class="explicacion" hidden></div>
+      </div>
+
+      <p class="nota-practica">
+        El navegador recuerda los ejercicios que ya mostró para intentar
+        no repetirlos. Si borras los datos del sitio, el registro se reinicia.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <a class="marca" href="#inicio">AULA <span>MATEMÁTICA</span></a>
+    <p>Matemáticas de secundaria · Observa, mide y calcula.</p>
+  </footer>
+</body>
+</html>

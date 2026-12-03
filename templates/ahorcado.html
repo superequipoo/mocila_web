@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Ahorcado | Mundo del Saber</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/ahorcado.css') }}">
+    <script src="{{ url_for('static', filename='js/ahorcado.js') }}" defer></script>
+</head>
+
+<body>
+
+    <!-- ENCABEZADO -->
+    <header class="encabezado">
+
+        <div class="logo">
+            <span>✦</span>
+            <h2>Mundo del Saber</h2>
+        </div>
+
+        <nav>
+            <a href="{{ url_for('panel') }}">Inicio</a>
+            <a href="{{ url_for('lengua') }}">Lengua y comunicación</a>
+            <a href="{{ url_for('lengua') }}">Videojuegos</a>
+        </nav>
+
+    </header>
+
+
+    <!-- PORTADA -->
+    <section class="portada">
+
+        <div class="portada-contenido">
+
+            <span class="etiqueta">DESAFÍO EDUCATIVO</span>
+
+            <h1>El juego del <span>Ahorcado</span></h1>
+
+            <p>
+                Descubre la palabra secreta utilizando las pistas.
+                Pon a prueba tu vocabulario, consigue puntos y
+                demuestra cuánto sabes.
+            </p>
+
+        <a href="{{ url_for('lengua')}}" class="boton-principal">
+            volver a lengua:clic aqui
+        </a>
+
+        </div>
+
+        <div class="decoracion">
+            <span>A</span>
+            <span>?</span>
+            <span>✦</span>
+        </div>
+
+    </section>
+
+
+    <!-- ESTADÍSTICAS -->
+    <section class="estadisticas">
+
+        <div class="estadistica">
+            <span>🏆</span>
+            <div>
+                <small>PUNTUACIÓN</small>
+                <h2 id="puntuacion">0</h2>
+            </div>
+        </div>
+
+        <div class="estadistica">
+            <span>🔥</span>
+            <div>
+                <small>RACHA ACTUAL</small>
+                <h2 id="racha">0</h2>
+            </div>
+        </div>
+
+        <div class="estadistica">
+            <span>⭐</span>
+            <div>
+                <small>MEJOR RACHA</small>
+                <h2 id="mejor-racha">0</h2>
+            </div>
+        </div>
+
+        <div class="estadistica">
+            <span>🥇</span>
+            <div>
+                <small>RÉCORD DE PUNTOS</small>
+                <h2 id="record">0</h2>
+            </div>
+        </div>
+
+    </section>
+
+
+    <!-- INSTRUCCIONES -->
+    <section class="introduccion">
+
+        <span class="sobrelinea">¿CÓMO SE JUEGA?</span>
+
+        <h2>Descubre la palabra oculta</h2>
+
+        <p>
+            Lee la pista que aparece en pantalla y selecciona
+            las letras que creas que forman la palabra secreta.
+            Cada acierto te acerca a la victoria.
+        </p>
+
+        <div class="reglas">
+
+            <div class="regla">
+                <strong>100 puntos</strong>
+                <span>Por cada palabra adivinada.</span>
+            </div>
+
+            <div class="regla">
+                <strong>6 oportunidades</strong>
+                <span>Para descubrir cada palabra.</span>
+            </div>
+
+            <div class="regla">
+                <strong>¡Consigue rachas!</strong>
+                <span>Gana rondas consecutivamente.</span>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- JUEGO -->
+    <main class="contenedor-juego" id="juego">
+
+        <div class="juego-encabezado">
+
+            <div>
+                <span class="sobrelinea">TU DESAFÍO</span>
+                <h2>¿Cuál será la palabra?</h2>
+            </div>
+
+            <span class="nivel">NIVEL EDUCATIVO</span>
+
+        </div>
+
+
+        <div class="juego-contenido">
+
+            <!-- DIBUJO -->
+            <section class="panel-dibujo">
+
+                <h3>Intentos disponibles</h3>
+
+                <div class="dibujo-contenedor">
+
+                    <svg viewBox="0 0 220 240" class="dibujo-svg">
+
+                        <line x1="20" y1="220" x2="195" y2="220"/>
+                        <line x1="60" y1="220" x2="60" y2="20"/>
+                        <line x1="60" y1="20" x2="155" y2="20"/>
+                        <line x1="155" y1="20" x2="155" y2="48"/>
+
+                        <circle class="parte" data-parte="1"
+                            cx="155" cy="70" r="22"/>
+
+                        <line class="parte" data-parte="2"
+                            x1="155" y1="92" x2="155" y2="150"/>
+
+                        <line class="parte" data-parte="3"
+                            x1="155" y1="108" x2="125" y2="130"/>
+
+                        <line class="parte" data-parte="4"
+                            x1="155" y1="108" x2="185" y2="130"/>
+
+                        <line class="parte" data-parte="5"
+                            x1="155" y1="150" x2="130" y2="185"/>
+
+                        <line class="parte" data-parte="6"
+                            x1="155" y1="150" x2="180" y2="185"/>
+
+                    </svg>
+
+                </div>
+
+                <div class="intentos">
+                    Errores: <strong id="errores">0</strong> / 6
+                </div>
+
+                <div class="vidas" id="vidas">
+                    <span>♥</span>
+                    <span>♥</span>
+                    <span>♥</span>
+                    <span>♥</span>
+                    <span>♥</span>
+                    <span>♥</span>
+                </div>
+
+            </section>
+
+
+            <!-- PANEL DE RESPUESTA -->
+            <section class="panel-juego">
+
+                <div class="pista">
+
+                    <span class="pista-etiqueta">PISTA</span>
+
+                    <h3 id="categoria">Cargando...</h3>
+
+                    <p id="pista">
+                        Descubre la palabra secreta.
+                    </p>
+
+                </div>
+
+
+                <div class="palabra-contenedor">
+
+                    <span class="sobrelinea">PALABRA SECRETA</span>
+
+                    <div class="palabra" id="palabra">
+                    </div>
+
+                </div>
+
+
+                <div class="teclado-contenedor">
+
+                    <h3>Selecciona una letra</h3>
+
+                    <div class="teclado" id="teclado">
+                    </div>
+
+                </div>
+
+
+                <p class="mensaje" id="mensaje">
+                    ¡Selecciona una letra para comenzar!
+                </p>
+
+                <button class="boton-principal boton-nueva" id="nueva-partida">
+                    Nueva palabra
+                </button>
+
+            </section>
+
+        </div>
+
+    </main>
+
+
+    <!-- RESULTADO -->
+    <section class="resultado" id="resultado" hidden>
+
+        <span class="resultado-icono" id="resultado-icono">🏆</span>
+
+        <h2 id="resultado-titulo">¡Excelente!</h2>
+
+        <p id="resultado-descripcion"></p>
+
+        <div class="resultado-puntos">
+
+            <small>PUNTUACIÓN TOTAL</small>
+
+            <strong id="puntos-finales">0</strong>
+
+        </div>
+
+        <p id="resultado-racha"></p>
+
+        <button class="boton-principal" id="siguiente-palabra">
+            Continuar jugando
+        </button>
+
+    </section>
+
+
+    <!-- PIE DE PÁGINA -->
+    <footer class="pie-pagina">
+
+        <div class="logo">
+            <span>✦</span>
+            <h2>Mundo del Saber</h2>
+        </div>
+
+        <p>Aprende, juega y supera nuevos desafíos.</p>
+
+        <small>© 2026 Mundo del Saber</small>
+
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Funciones y gráficas | Matemáticas III</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/funciones_graficas.css') }}">
+  <script src="{{ url_for('static', filename='js/funciones_graficas.js') }}" defer></script>
+</head>
+<body>
+  <header class="encabezado" id="inicio">
+    <a class="marca" href="#inicio">
+      <span class="sello">F3</span>
+      <span>MATEMÁTICAS <strong>III</strong>
+        <small>FUNCIONES · GRÁFICAS · REPRESENTACIÓN</small>
+      </span>
+    </a>
+
+    <nav aria-label="Navegación principal">
+      <a href="#conceptos">Conceptos</a>
+      <a href="#ejemplo">Ejemplo</a>
+      <a href="#practica">Práctica</a>
+    </nav>
+
+    <a class="boton-nav" href="#practica">Practicar ↗</a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-texto">
+        <p class="etiqueta">MATEMÁTICAS III <span>·</span> TERCER AÑO DE PREPARATORIA</p>
+        <h1>Funciones y<br><em>gráficas.</em></h1>
+        <p class="bajada">
+          Una función relaciona valores de entrada con valores de salida.
+          Su gráfica permite observar patrones, comparar cambios y comunicar
+          información de manera visual.
+        </p>
+        <a class="boton boton-rojo" href="#conceptos">
+          Explorar la unidad <span>→</span>
+        </a>
+        <a class="boton boton-rojo" href="{{ url_for('matematicas_3parcial') }}">
+          Volver a secciones <span>→</span>
+        </a>
+        <p class="hero-nota">UNIDAD 01 <i></i> FUNCIONES · REPRESENTACIÓN · ANÁLISIS</p>
+      </div>
+
+      <div class="hero-visual" aria-label="Representación de una función">
+        <div class="halo"></div>
+        <div class="orbita"></div>
+        <div class="expresion-hero">
+          <span>f(x)</span><i>→</i><span>y</span>
+        </div>
+        <span class="decoracion decoracion-uno">y = 2x + 1</span>
+        <span class="decoracion decoracion-dos">x ↦ y</span>
+        <p>ENTRADA · REGLA · SALIDA</p>
+      </div>
+    </section>
+
+    <section class="resumen">
+      <div class="resumen-titulo">
+        <p class="eyebrow">PROPÓSITO DEL TEMA</p>
+        <h2>Una regla puede<br>mostrar <em>un patrón.</em></h2>
+      </div>
+      <p class="resumen-texto">
+        Aprenderás a evaluar funciones, interpretar dominio y rango,
+        reconocer intersecciones y describir cómo cambia una gráfica.
+        Puedes representar una relación con una regla, una tabla o un plano.
+      </p>
+      <div class="meta">
+        <span>✦</span>
+        <p><b>Meta</b><small>Representar e interpretar</small></p>
+      </div>
+    </section>
+
+    <section class="contenido" id="conceptos">
+      <div class="bloque-intro">
+        <p class="eyebrow">CONCEPTOS CLAVE</p>
+        <h2>¿Qué nos dice<br><em>una función?</em></h2>
+        <p>
+          Identifica las entradas y salidas, observa la regla
+          y revisa cómo se comporta la gráfica.
+        </p>
+      </div>
+
+      <div class="conceptos">
+        <article class="concepto">
+          <span class="concepto-numero">01</span>
+          <div class="icono">x</div>
+          <h3>Dominio</h3>
+          <p>
+            Es el conjunto de valores de entrada permitidos.
+            En una fracción, por ejemplo, el denominador no puede ser cero.
+          </p>
+          <div class="ejemplo">En <b>f(x) = 2x + 1</b>, cualquier número real puede ser entrada.</div>
+        </article>
+
+        <article class="concepto">
+          <span class="concepto-numero">02</span>
+          <div class="icono">y</div>
+          <h3>Rango</h3>
+          <p>
+            Es el conjunto de valores de salida que la función puede producir.
+            La gráfica ayuda a observarlo.
+          </p>
+          <div class="ejemplo">Si <b>f(x) = x²</b>, entonces <b>y ≥ 0</b>.</div>
+        </article>
+
+        <article class="concepto">
+          <span class="concepto-numero">03</span>
+          <div class="icono">m</div>
+          <h3>Pendiente</h3>
+          <p>
+            En una recta, describe cuánto cambia y cuando x aumenta.
+            Una pendiente positiva sube de izquierda a derecha.
+          </p>
+          <div class="ejemplo">En <b>y = 2x + 1</b>, la pendiente es <b>2</b>.</div>
+        </article>
+
+        <article class="concepto">
+          <span class="concepto-numero">04</span>
+          <div class="icono">0</div>
+          <h3>Ceros e intersecciones</h3>
+          <p>
+            Un cero ocurre cuando y = 0. La intersección con el eje y
+            se encuentra al evaluar la función en x = 0.
+          </p>
+          <div class="ejemplo">Para hallar un cero, resuelve <b>f(x) = 0</b>.</div>
+        </article>
+      </div>
+    </section>
+
+    <section class="reglas">
+      <div>
+        <p class="eyebrow">TRES FORMAS DE REPRESENTAR</p>
+        <h2>Una relación, <em>varias vistas.</em></h2>
+      </div>
+
+      <div class="reglas-grid">
+        <article>
+          <span>01</span>
+          <h3>Regla</h3>
+          <p>Una expresión como f(x) = 2x + 1 indica cómo calcular cada salida.</p>
+        </article>
+        <article>
+          <span>02</span>
+          <h3>Tabla</h3>
+          <p>Organiza entradas y salidas en pares de valores.</p>
+        </article>
+        <article>
+          <span>03</span>
+          <h3>Gráfica</h3>
+          <p>Ubica cada par (x, y) como punto en el plano cartesiano.</p>
+        </article>
+        <article>
+          <span>04</span>
+          <h3>Contexto</h3>
+          <p>Las unidades y la situación explican qué representa cada eje.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="ejemplo-resuelto" id="ejemplo">
+      <div class="ejemplo-intro">
+        <p class="eyebrow">EJEMPLO PASO A PASO</p>
+        <h2>Representa<br><em>f(x) = 2x + 1.</em></h2>
+        <p>Calcula varias salidas para construir puntos de la gráfica.</p>
+      </div>
+
+      <div class="solucion">
+        <div class="paso">
+          <span>01</span>
+          <p>Si x = 0:<br><b>f(0) = 2(0) + 1 = 1</b>, punto (0, 1).</p>
+        </div>
+        <div class="paso">
+          <span>02</span>
+          <p>Si x = 1:<br><b>f(1) = 2(1) + 1 = 3</b>, punto (1, 3).</p>
+        </div>
+        <div class="paso">
+          <span>03</span>
+          <p>Si x = 2:<br><b>f(2) = 2(2) + 1 = 5</b>, punto (2, 5).</p>
+        </div>
+        <div class="respuesta-ejemplo">
+          <small>INTERPRETACIÓN</small>
+          <strong>Los puntos están en una recta que sube hacia la derecha.</strong>
+        </div>
+      </div>
+    </section>
+
+    <section class="practica" id="practica">
+      <div class="practica-cabecera">
+        <p class="eyebrow">PRÁCTICA INTERACTIVA</p>
+        <h2>Tu turno</h2>
+        <p>Resuelve el reto y revisa la explicación de los pasos.</p>
+      </div>
+
+      <div class="panel-reto" aria-live="polite">
+        <div class="reto-topline">
+          <span class="reto-etiqueta">RETO DE FUNCIONES Y GRÁFICAS</span>
+          <span id="numero-reto">RETO 01</span>
+        </div>
+
+        <p id="tipo-reto" class="tipo-reto"></p>
+        <h3 id="pregunta" class="pregunta">Cargando ejercicio…</h3>
+        <p id="instruccion" class="instruccion"></p>
+
+        <form id="formulario">
+          <label for="respuesta">Tu respuesta</label>
+          <div class="campo-respuesta">
+            <input
+              id="respuesta"
+              name="respuesta"
+              type="number"
+              step="any"
+              inputmode="decimal"
+              required
+            >
+            <button class="boton boton-rojo" type="submit">Comprobar</button>
+          </div>
+        </form>
+
+        <p id="resultado" class="resultado" aria-live="polite"></p>
+
+        <div class="acciones-reto">
+          <button class="boton-texto" id="ver-pasos" type="button">
+            Ver explicación
+          </button>
+          <button class="boton-secundario" id="nuevo-reto" type="button">
+            Otro ejercicio ↻
+          </button>
+        </div>
+
+        <div id="explicacion" class="explicacion-reto" hidden></div>
+        <p class="contador">
+          Ejercicios distintos en este navegador: <b id="contador">0</b>
+        </p>
+      </div>
+
+      <p class="nota-practica">
+        El navegador recuerda las preguntas mostradas. Si borras sus datos,
+        el registro de ejercicios se reinicia.
+      </p>
+    </section>
+
+    <section class="consejo">
+      <div class="consejo-texto">
+        <p class="eyebrow">PARA INTERPRETAR</p>
+        <h2>Observa los ejes<br>y explica <em>el patrón.</em></h2>
+        <blockquote>
+          Antes de concluir, revisa qué representa cada variable,
+          cuáles son sus unidades y cómo cambia la relación.
+        </blockquote>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-marca">
+      <a class="marca" href="#inicio">
+        <span class="sello">F3</span>
+        <span>MATEMÁTICAS <strong>III</strong>
+          <small>FUNCIONES · GRÁFICAS · ANÁLISIS</small>
+        </span>
+      </a>
+      <p>Tercer año de preparatoria<br>Funciones y gráficas</p>
+    </div>
+
+    <div class="footer-enlaces">
+      <b>EN ESTA PÁGINA</b>
+      <a href="#conceptos">Conceptos</a>
+      <a href="#ejemplo">Ejemplo</a>
+      <a href="#practica">Práctica</a>
+    </div>
+
+    <small class="copyright">MATEMÁTICAS III · FUNCIONES Y GRÁFICAS</small>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,674 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Ortografía | Mundo del Saber</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/ortografia.css') }}">
+</head>
+
+<body>
+
+<!-- ENCABEZADO -->
+<header class="encabezado">
+
+    <a href="{{ url_for('lengua') }}" class="logo">
+        Mundo del Saber
+    </a>
+
+    <nav>
+        <a href="{{ url_for('ejercicios_lengua') }}">Lengua y Comunicación</a>
+        <a href="#contenido">Aprender</a>
+        <a href="#ejercicios">Ejercicios</a>
+    </nav>
+
+</header>
+
+
+<main>
+
+    <!-- PORTADA -->
+    <section class="portada">
+
+        <span class="etiqueta">ÁREA DE APRENDIZAJE · LENGUA Y COMUNICACIÓN</span>
+
+        <h1>Ortografía Práctica</h1>
+
+        <p>
+            Aprende a escribir correctamente, descubre las reglas
+            ortográficas y mejora tu forma de comunicarte.
+            ¡Es momento de poner en práctica tus conocimientos!
+        </p>
+
+        <a href="{{ url_for('lengua')}}" class="boton-principal">
+            volver a lengua:clic aqui
+        </a>
+
+    </section>
+
+
+    <!-- INTRODUCCIÓN -->
+    <section class="introduccion" id="contenido">
+
+        <div class="introduccion-texto">
+
+            <span class="sobrelinea">CONOCE EL TEMA</span>
+
+            <h2>¿Qué es la ortografía?</h2>
+
+            <p>
+                La ortografía es el conjunto de reglas que establece
+                cómo deben escribirse correctamente las palabras
+                de un idioma. Estas reglas incluyen el uso adecuado
+                de las letras, los acentos y los signos de puntuación.
+            </p>
+
+            <p>
+                Su importancia está en que permite transmitir
+                nuestras ideas de manera clara y comprensible.
+                Una palabra mal escrita puede cambiar el sentido
+                de una oración o dificultar la comunicación.
+            </p>
+
+            <p>
+                Aprender ortografía no consiste únicamente en memorizar
+                reglas, sino también en leer, practicar y reconocer
+                cómo se escriben las palabras.
+            </p>
+
+        </div>
+
+        <div class="introduccion-dato">
+
+            <div class="dato-icono">✒️</div>
+
+            <h3>¿Por qué es importante?</h3>
+
+            <p>
+                Nos ayuda a escribir trabajos escolares,
+                redactar textos, comprender lecturas y
+                expresarnos correctamente en nuestra vida diaria.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- TEMAS -->
+    <section class="temas">
+
+        <div class="titulo-seccion">
+
+            <span>APRENDE LAS REGLAS</span>
+
+            <h2>Temas de ortografía</h2>
+
+            <p>
+                Conoce las principales reglas y observa ejemplos
+                para comprender mejor cada tema.
+            </p>
+
+        </div>
+
+
+        <!-- B Y V -->
+        <article class="tema-card">
+
+            <div class="tema-numero">01</div>
+
+            <div class="tema-encabezado">
+                <span class="tema-icono">🅱️</span>
+                <div>
+                    <span class="nivel">NIVEL BÁSICO</span>
+                    <h3>Uso de B y V</h3>
+                </div>
+            </div>
+
+            <p>
+                Las letras B y V representan sonidos muy parecidos
+                en la mayoría de las regiones hispanohablantes.
+                Por eso, es importante conocer las reglas que
+                permiten distinguir cuándo utilizar cada una.
+            </p>
+
+            <h4>Reglas principales</h4>
+
+            <ul>
+                <li>
+                    Se escriben con B las palabras que terminan
+                    en <strong>-aba, -abas, -ábamos</strong> cuando
+                    pertenecen al pretérito imperfecto de los verbos
+                    terminados en -ar.
+                </li>
+
+                <li>
+                    Se escriben con B los verbos terminados en
+                    <strong>-bir</strong>, excepto hervir, servir y vivir
+                    y sus derivados.
+                </li>
+
+                <li>
+                    Se escriben con V las palabras que comienzan
+                    con <strong>eva-, eve-, evi- y evo-</strong>,
+                    con algunas excepciones.
+                </li>
+
+                <li>
+                    Después de las letras N, D y B suele escribirse V,
+                    como en enviar, advertir y obvio.
+                </li>
+            </ul>
+
+            <div class="ejemplos">
+                <h4>Ejemplos</h4>
+
+                <div class="ejemplos-grid">
+                    <span>📝 Cantaba</span>
+                    <span>📚 Escribir</span>
+                    <span>🌟 Evento</span>
+                    <span>✉️ Enviar</span>
+                </div>
+            </div>
+
+        </article>
+
+
+        <!-- S C Z -->
+        <article class="tema-card">
+
+            <div class="tema-numero">02</div>
+
+            <div class="tema-encabezado">
+                <span class="tema-icono">🐍</span>
+                <div>
+                    <span class="nivel">NIVEL INTERMEDIO</span>
+                    <h3>Uso de S, C y Z</h3>
+                </div>
+            </div>
+
+            <p>
+                Las letras S, C y Z pueden producir sonidos similares
+                dependiendo de la región. Su escritura depende de
+                las reglas ortográficas y de la formación de las palabras.
+            </p>
+
+            <h4>Reglas principales</h4>
+
+            <ul>
+                <li>
+                    Se escriben con S muchas palabras terminadas
+                    en <strong>-oso y -osa</strong>, como hermoso
+                    y maravillosa.
+                </li>
+
+                <li>
+                    Se escriben con C los sustantivos terminados
+                    en <strong>-ción</strong> relacionados con palabras
+                    que contienen -to, -tor o -do, entre otros casos.
+                </li>
+
+                <li>
+                    Se escriben con Z muchas palabras terminadas
+                    en <strong>-anza y -eza</strong>, como esperanza
+                    y belleza.
+                </li>
+
+                <li>
+                    El plural de muchas palabras terminadas en Z
+                    cambia esa letra por C, como luz y luces.
+                </li>
+            </ul>
+
+            <div class="ejemplos">
+                <h4>Ejemplos</h4>
+
+                <div class="ejemplos-grid">
+                    <span>🌸 Hermosa</span>
+                    <span>📖 Educación</span>
+                    <span>✨ Belleza</span>
+                    <span>💡 Luces</span>
+                </div>
+            </div>
+
+        </article>
+
+
+        <!-- H -->
+        <article class="tema-card">
+
+            <div class="tema-numero">03</div>
+
+            <div class="tema-encabezado">
+                <span class="tema-icono">🤫</span>
+                <div>
+                    <span class="nivel">NIVEL INTERMEDIO</span>
+                    <h3>Uso de la H</h3>
+                </div>
+            </div>
+
+            <p>
+                La letra H es especial porque no representa un sonido
+                en la pronunciación habitual del español. Sin embargo,
+                debe escribirse en determinadas palabras por razones
+                históricas y ortográficas.
+            </p>
+
+            <h4>Reglas principales</h4>
+
+            <ul>
+                <li>
+                    Se escriben con H las palabras que comienzan
+                    con <strong>hie- y hue-</strong>, como hielo y huevo.
+                </li>
+
+                <li>
+                    Las palabras que comienzan con los diptongos
+                    <strong>hia-, hie-, hue- y hui-</strong>
+                    suelen escribirse con H.
+                </li>
+
+                <li>
+                    Los verbos haber, hacer, hablar y hallar
+                    conservan la H en sus diferentes formas.
+                </li>
+
+                <li>
+                    Algunas palabras cambian completamente de significado
+                    dependiendo de su escritura.
+                </li>
+            </ul>
+
+            <div class="ejemplos">
+                <h4>Palabras que debes distinguir</h4>
+
+                <div class="comparacion">
+                    <div>
+                        <strong>Hay</strong>
+                        <p>Del verbo haber.</p>
+                        <small>Hay muchos libros.</small>
+                    </div>
+
+                    <div>
+                        <strong>Ahí</strong>
+                        <p>Indica un lugar.</p>
+                        <small>El libro está ahí.</small>
+                    </div>
+
+                    <div>
+                        <strong>Ay</strong>
+                        <p>Expresa emoción o dolor.</p>
+                        <small>¡Ay, qué sorpresa!</small>
+                    </div>
+                </div>
+            </div>
+
+        </article>
+
+
+        <!-- ACENTUACIÓN -->
+        <article class="tema-card">
+
+            <div class="tema-numero">04</div>
+
+            <div class="tema-encabezado">
+                <span class="tema-icono">⚡</span>
+                <div>
+                    <span class="nivel">NIVEL AVANZADO</span>
+                    <h3>Acentuación</h3>
+                </div>
+            </div>
+
+            <p>
+                La acentuación permite identificar la sílaba que
+                se pronuncia con mayor intensidad dentro de una palabra.
+                Algunas palabras llevan tilde y otras no, dependiendo
+                de las reglas correspondientes.
+            </p>
+
+            <h4>Clasificación de las palabras</h4>
+
+            <div class="acentuacion-grid">
+
+                <div class="acento-item">
+                    <h4>Agudas</h4>
+                    <p>
+                        La sílaba tónica es la última.
+                        Llevan tilde cuando terminan en N, S o vocal.
+                    </p>
+                    <span>Canción · Café</span>
+                </div>
+
+                <div class="acento-item">
+                    <h4>Graves o llanas</h4>
+                    <p>
+                        La sílaba tónica es la penúltima.
+                        Llevan tilde cuando NO terminan en N, S o vocal.
+                    </p>
+                    <span>Lápiz · Árbol</span>
+                </div>
+
+                <div class="acento-item">
+                    <h4>Esdrújulas</h4>
+                    <p>
+                        La sílaba tónica es la antepenúltima.
+                        Siempre llevan tilde.
+                    </p>
+                    <span>Música · Pájaro</span>
+                </div>
+
+                <div class="acento-item">
+                    <h4>Sobresdrújulas</h4>
+                    <p>
+                        La sílaba tónica está antes de la antepenúltima.
+                        Generalmente llevan tilde.
+                    </p>
+                    <span>Explícamelo · Dígamelo</span>
+                </div>
+
+            </div>
+
+            <div class="nota">
+                <strong>Recuerda:</strong>
+                El acento prosódico es la mayor intensidad con la que
+                pronunciamos una sílaba. La tilde es el signo gráfico
+                que se coloca sobre una vocal cuando las reglas lo indican.
+            </div>
+
+        </article>
+
+    </section>
+
+
+    <!-- EJERCICIOS -->
+    <section class="ejercicios" id="ejercicios">
+
+        <div class="titulo-seccion">
+
+            <span>PON A PRUEBA TUS CONOCIMIENTOS</span>
+
+            <h2>Ejercicios de ortografía</h2>
+
+            <p>
+                Resuelve las siguientes preguntas de nivel secundaria
+                y preparatoria. Lee cuidadosamente antes de responder.
+            </p>
+
+        </div>
+
+
+        <div class="nivel-ejercicios">
+            <span>✦ NIVEL SECUNDARIA Y PREPARATORIA</span>
+            <h3>Selecciona la respuesta correcta</h3>
+        </div>
+
+
+        <form id="formulario-ortografia">
+
+
+            <!-- PREGUNTA 1 -->
+            <div class="pregunta" data-answer="b">
+
+                <span class="pregunta-numero">PREGUNTA 01</span>
+
+                <h3>¿Cuál de las siguientes palabras está escrita correctamente?</h3>
+
+                <label>
+                    <input type="radio" name="p1" value="a">
+                    A) Bivir
+                </label>
+
+                <label>
+                    <input type="radio" name="p1" value="b">
+                    B) Vivir
+                </label>
+
+                <label>
+                    <input type="radio" name="p1" value="c">
+                    C) Bibir
+                </label>
+
+            </div>
+
+
+            <!-- PREGUNTA 2 -->
+            <div class="pregunta" data-answer="c">
+
+                <span class="pregunta-numero">PREGUNTA 02</span>
+
+                <h3>Completa correctamente: Ayer yo ___ en el parque.</h3>
+
+                <label>
+                    <input type="radio" name="p2" value="a">
+                    A) Juguava
+                </label>
+
+                <label>
+                    <input type="radio" name="p2" value="b">
+                    B) Juguava
+                </label>
+
+                <label>
+                    <input type="radio" name="p2" value="c">
+                    C) Jugaba
+                </label>
+
+            </div>
+
+
+            <!-- PREGUNTA 3 -->
+            <div class="pregunta" data-answer="a">
+
+                <span class="pregunta-numero">PREGUNTA 03</span>
+
+                <h3>¿Qué palabra está escrita correctamente?</h3>
+
+                <label>
+                    <input type="radio" name="p3" value="a">
+                    A) Belleza
+                </label>
+
+                <label>
+                    <input type="radio" name="p3" value="b">
+                    B) Velleza
+                </label>
+
+                <label>
+                    <input type="radio" name="p3" value="c">
+                    C) Bellezaa
+                </label>
+
+            </div>
+
+
+            <!-- PREGUNTA 4 -->
+            <div class="pregunta" data-answer="b">
+
+                <span class="pregunta-numero">PREGUNTA 04</span>
+
+                <h3>¿Cuál es el plural correcto de la palabra "luz"?</h3>
+
+                <label>
+                    <input type="radio" name="p4" value="a">
+                    A) Luzes
+                </label>
+
+                <label>
+                    <input type="radio" name="p4" value="b">
+                    B) Luces
+                </label>
+
+                <label>
+                    <input type="radio" name="p4" value="c">
+                    C) Lus
+                </label>
+
+            </div>
+
+
+            <!-- PREGUNTA 5 -->
+            <div class="pregunta" data-answer="c">
+
+                <span class="pregunta-numero">PREGUNTA 05</span>
+
+                <h3>Completa la oración: En mi casa ___ muchos libros.</h3>
+
+                <label>
+                    <input type="radio" name="p5" value="a">
+                    A) Ahí
+                </label>
+
+                <label>
+                    <input type="radio" name="p5" value="b">
+                    B) Ay
+                </label>
+
+                <label>
+                    <input type="radio" name="p5" value="c">
+                    C) Hay
+                </label>
+
+            </div>
+
+
+            <!-- PREGUNTA 6 -->
+            <div class="pregunta" data-answer="a">
+
+                <span class="pregunta-numero">PREGUNTA 06</span>
+
+                <h3>¿Cuál de estas palabras debe llevar H?</h3>
+
+                <label>
+                    <input type="radio" name="p6" value="a">
+                    A) Huevo
+                </label>
+
+                <label>
+                    <input type="radio" name="p6" value="b">
+                    B) Uevo
+                </label>
+
+                <label>
+                    <input type="radio" name="p6" value="c">
+                    C) Güevo
+                </label>
+
+            </div>
+
+
+            <!-- PREGUNTA 7 -->
+            <div class="pregunta" data-answer="b">
+
+                <span class="pregunta-numero">PREGUNTA 07</span>
+
+                <h3>¿Cuál de las siguientes palabras es esdrújula?</h3>
+
+                <label>
+                    <input type="radio" name="p7" value="a">
+                    A) Café
+                </label>
+
+                <label>
+                    <input type="radio" name="p7" value="b">
+                    B) Música
+                </label>
+
+                <label>
+                    <input type="radio" name="p7" value="c">
+                    C) Papel
+                </label>
+
+            </div>
+
+
+            <!-- PREGUNTA 8 -->
+            <div class="pregunta" data-answer="c">
+
+                <span class="pregunta-numero">PREGUNTA 08</span>
+
+                <h3>¿Cuál es la regla correcta para las palabras agudas?</h3>
+
+                <label>
+                    <input type="radio" name="p8" value="a">
+                    A) Todas llevan tilde.
+                </label>
+
+                <label>
+                    <input type="radio" name="p8" value="b">
+                    B) Nunca llevan tilde.
+                </label>
+
+                <label>
+                    <input type="radio" name="p8" value="c">
+                    C) Llevan tilde si terminan en N, S o vocal.
+                </label>
+
+            </div>
+
+
+            <button type="submit" class="boton-calificar">
+                Comprobar mis respuestas
+            </button>
+
+
+        </form>
+
+
+
+        <!-- RESULTADO -->
+        <div id="resultado" class="resultado" aria-live="polite">
+
+            <h3>Tu resultado aparecerá aquí</h3>
+
+            <p>
+                Responde todas las preguntas y comprueba
+                cuánto has aprendido.
+            </p>
+
+        </div>
+
+        <button type="button" id="reiniciar" class="boton-reiniciar">
+            Volver a intentar
+        </button>
+
+        <a href="{{ url_for('ejercicios_ortografia') }}" class="gold-button">
+            VOLVER ARRIBA:clic aqui
+        </a>
+
+    </section>
+
+
+    <!-- CONSEJO FINAL -->
+    <section class="consejo-final">
+
+        <span>✦</span>
+
+        <h2>¡La práctica hace al maestro!</h2>
+
+        <p>
+            Leer constantemente, escribir tus propias oraciones
+            y revisar tus errores son excelentes formas de mejorar
+            tu ortografía. No tengas miedo de equivocarte:
+            cada error es una oportunidad para aprender.
+        </p>
+
+    </section>
+
+
+</main>
+
+
+<!-- PIE DE PÁGINA -->
+<footer>
+    <p>© 2026 Mundo del Saber | El conocimiento abre caminos.</p>
+</footer>
+
+
+<script src="{{ url_for('static', filename='js/ortografia.js') }}"></script>
+
+</body>
+</html>

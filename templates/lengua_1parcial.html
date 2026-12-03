@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lengua y Comunicación I | Cuaderno Abierto</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/lengua_1parcial.css') }}">
+</head>
+<body>
+  <header class="encabezado">
+    <a class="marca" href="#inicio">
+      <span class="sello">CA</span>
+      <span>CUADERNO <strong>ABIERTO</strong>
+        <small>PALABRAS · IDEAS · HISTORIAS</small>
+      </span>
+    </a>
+
+    <nav>
+      <a href="#temas">Temas</a>
+      <a href="#recursos">Recursos</a>
+      <a href="#ruta">Ruta de aprendizaje</a>
+    </nav>
+
+    <a class="boton-nav" href="#temas">Comenzar ↗</a>
+  </header>
+
+  <main>
+    <section class="portada" id="inicio">
+      <div class="texto-portada">
+        <p class="etiqueta">PRIMER AÑO DE PREPARATORIA · LENGUA Y COMUNICACIÓN I</p>
+        <h1>Las palabras<br>también <em>abren</em><br>mundos.</h1>
+        <p class="descripcion">
+          Leer con curiosidad. Escribir con intención.
+          Comunicar ideas que dejan huella.
+        </p>
+        <a class="boton rojo" href="#temas">Explorar el curso <span>→</span></a>
+         <a class="boton rojo" href="{{ url_for('lengua')}}">Volver a secciones <span>→</span></a>
+      </div>
+
+      <div class="ilustracion" aria-label="Libro abierto decorativo">
+        <span class="estrella">✦</span>
+        <div class="libro-abierto">
+          <div class="pagina">
+            <i></i><i></i><i></i><i></i>
+          </div>
+          <div class="pagina">
+            <i></i><i></i><i></i><i></i>
+          </div>
+        </div>
+        <div class="pluma">✎</div>
+        <p>LECTURA · ESCRITURA · EXPRESIÓN</p>
+      </div>
+
+      <div class="pie-portada">
+        <span>01 / 04</span><span class="linea"></span>
+        <span>EL VIAJE COMIENZA AQUÍ</span>
+      </div>
+    </section>
+
+    <section class="temas" id="temas">
+      <div class="introduccion">
+        <p class="subtitulo">UN CURSO PARA EXPLORAR</p>
+        <h2>Ideas que se convierten<br>en <em>historias.</em></h2>
+        <p>
+          Descubre herramientas para comprender textos, organizar tus ideas
+          y expresarte con claridad.
+        </p>
+        <a class="enlace" href="#ruta">VER LA RUTA COMPLETA →</a>
+      </div>
+
+      <div class="tarjetas">
+        <article class="tarjeta">
+          <div class="imagen-tarjeta lectura"><span>01</span>▤</div>
+          <div class="contenido-tarjeta">
+            <p class="categoria">COMPRENSIÓN</p>
+            <h3>Leer entre líneas</h3>
+            <p>Encuentra ideas principales, pistas y significados en cada texto.</p>
+            <a href="{{ url_for('comprencion_1parcial')}}">Explorar tema <span>↗</span></a>
+          </div>
+        </article>
+
+        <article class="tarjeta">
+          <div class="imagen-tarjeta escritura"><span>02</span>✎</div>
+          <div class="contenido-tarjeta">
+            <p class="categoria">ESCRITURA</p>
+            <h3>Dar forma a las ideas</h3>
+            <p>Planea, escribe y revisa textos que comuniquen lo que piensas.</p>
+            <a href="#recursos">Explorar tema <span>↗</span></a>
+          </div>
+        </article>
+
+        <article class="tarjeta">
+          <div class="imagen-tarjeta comunicacion"><span>03</span>“</div>
+          <div class="contenido-tarjeta">
+            <p class="categoria">COMUNICACIÓN</p>
+            <h3>Tu voz en acción</h3>
+            <p>Escucha, conversa y presenta tus ideas con respeto y claridad.</p>
+            <a href="#recursos">Explorar tema <span>↗</span></a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="destacado" id="recursos">
+      <div class="imagen-destacada">
+        <p class="subtitulo">LECTURA DESTACADA</p>
+        <blockquote>“Leer es viajar<br>sin moverse<br>del lugar.”</blockquote>
+        <small>— ANÓNIMO</small>
+      </div>
+
+      <div class="info-destacada">
+        <p class="subtitulo">EN ESTA UNIDAD</p>
+        <h2>El arte de<br><em>contar historias</em></h2>
+        <p>
+          Las narraciones nos permiten imaginar otros mundos y entender mejor
+          el nuestro. Conoce sus elementos y escribe una historia propia.
+        </p>
+        <a class="boton oscuro" href="{{ url_for('tiposlectura')}}">Ver la unidad →</a>
+        <div class="datos">
+          <span>UNIDAD 01</span>
+          <span>LECTURA · NARRATIVA</span>
+          <span>4 ACTIVIDADES</span>
+        </div>
+      </div>
+
+      <div class="pasos">
+        <div><b>◉</b><strong>Observa</strong><small>Personajes y ambiente</small></div>
+        <div><b>⌁</b><strong>Comprende</strong><small>Conflicto y secuencia</small></div>
+        <div><b>✎</b><strong>Crea</strong><small>Tu propia narración</small></div>
+      </div>
+    </section>
+
+    <section class="ruta" id="ruta">
+      <div>
+        <p class="subtitulo">TU RECORRIDO</p>
+        <h2>Una ruta para<br><em>hacerte escuchar.</em></h2>
+      </div>
+
+      <div class="pasos-ruta">
+        <article><span>01</span><h3>Leer</h3><p>Comprender distintos tipos de texto.</p></article>
+        <article><span>02</span><h3>Analizar</h3><p>Reconocer ideas e intenciones.</p></article>
+        <article><span>03</span><h3>Escribir</h3><p>Expresar tus propias ideas.</p></article>
+        <article><span>04</span><h3>Compartir</h3><p>Comunicar y escuchar a los demás.</p></article>
+      </div>
+    </section>
+
+    <section class="nota">
+      <div class="hoja">
+        <span>✳</span><i></i><i></i><i></i><i></i>
+      </div>
+      <div class="texto-nota">
+        <p class="subtitulo">UNA NOTA PARA TI</p>
+        <h2>Tu manera de decirlo<br>también <em>importa.</em></h2>
+        <blockquote>
+          “Las ideas crecen cuando encontramos las palabras para compartirlas.”
+        </blockquote>
+        <p class="firma">✦ CUADERNO ABIERTO</p>
+      </div>
+    </section>
+
+    <section class="invitacion">
+      <div>
+        <p class="subtitulo">¿LISTO PARA EMPEZAR?</p>
+        <h2>Abre una página.<br><em>Todo puede comenzar.</em></h2>
+      </div>
+      <a class="boton rojo" href="#temas">Explorar temas →</a>
+    </section>
+  </main>
+
+  <footer>
+    <div>
+      <a class="marca" href="#inicio">
+        <span class="sello">CA</span>
+        <span>CUADERNO <strong>ABIERTO</strong>
+          <small>PALABRAS · IDEAS · HISTORIAS</small>
+        </span>
+      </a>
+      <p>Lengua y Comunicación I<br>Primer año de preparatoria</p>
+    </div>
+    <div>
+      <strong>EXPLORA</strong>
+      <a href="#temas">Temas del curso</a>
+      <a href="#ruta">Ruta de aprendizaje</a>
+      <a href="#recursos">Lecturas y recursos</a>
+    </div>
+    <div>
+      <strong>RECUERDA</strong>
+      <p>Leer, escribir y conversar<br>son formas de descubrir.</p>
+    </div>
+    <small class="copyright">© 2026 CUADERNO ABIERTO · APRENDER TAMBIÉN ES CONTAR.</small>
+  </footer>
+</body>
+</html>

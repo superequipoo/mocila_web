@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lengua y Comunicación | 2.º de Secundaria</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/español_2año.css') }}">
+</head>
+<body>
+  <header class="encabezado" id="inicio">
+    <a class="marca" href="#inicio">
+      <span class="sello">LC</span>
+      <span>MI CUADERNO <strong>DE PALABRAS</strong>
+        <small>LEER · ESCRIBIR · COMPARTIR</small>
+      </span>
+    </a>
+
+    <nav aria-label="Navegación principal">
+      <a href="#temas">Temas</a>
+      <a href="#lectura">Lectura</a>
+      <a href="#ruta">Mi recorrido</a>
+    </nav>
+
+    <a class="boton-nav" href="#temas">¡Vamos! ↗</a>
+  </header>
+
+  <main>
+    <section class="portada">
+      <div class="texto-portada">
+        <p class="etiqueta">2.º DE SECUNDARIA · LENGUA Y COMUNICACIÓN</p>
+        <h1>Piensa, pregunta<br>y comparte<br><em>lo que importa.</em></h1>
+        <p class="descripcion">
+          Explora distintos puntos de vista, crea textos con intención
+          y expresa tus ideas con confianza.
+        </p>
+        <a class="boton rojo" href="#temas">Conocer los temas <span>→</span></a>
+         <a class="boton rojo" href="{{ url_for('lengua')}}">Volver a secciones <span>→</span></a>
+        <p class="nota-portada">✦ Tus ideas pueden iniciar grandes conversaciones.</p>
+      </div>
+
+      <div class="ilustracion" aria-label="Ilustración decorativa de un cuaderno y libros">
+        <div class="circulo circulo-grande"></div>
+        <div class="circulo circulo-pequeno"></div>
+        <div class="libros">
+          <div class="libro libro-uno"></div>
+          <div class="libro libro-dos"></div>
+          <div class="libro libro-tres"></div>
+        </div>
+        <div class="cuaderno">
+          <span class="espiral">••••••</span>
+          <span class="renglon"></span>
+          <span class="renglon"></span>
+          <span class="renglon corto"></span>
+          <span class="garabato">✎</span>
+        </div>
+        <span class="estrella estrella-uno">✦</span>
+        <span class="estrella estrella-dos">✧</span>
+        <p>IDEAS · OPINIONES · DIÁLOGO</p>
+      </div>
+
+      <div class="pie-portada">
+        <span>02 / 03</span><span class="linea"></span>
+        <span>APRENDER A EXPRESARTE</span>
+      </div>
+    </section>
+
+    <section class="temas" id="temas">
+      <div class="introduccion">
+        <p class="subtitulo">¿QUÉ VAMOS A DESCUBRIR?</p>
+        <h2>Leer con atención.<br><em>Comunicar mejor.</em></h2>
+        <p>
+          Aprende a interpretar mensajes, construir opiniones y escribir
+          para compartir información e ideas.
+        </p>
+        <a class="enlace" href="#ruta">VER MI RECORRIDO →</a>
+      </div>
+
+      <div class="tarjetas">
+        <article class="tarjeta">
+          <div class="imagen-tarjeta lectura"><span>01</span><b>📖</b></div>
+          <div class="contenido-tarjeta">
+            <p class="categoria">LECTURA CRÍTICA</p>
+            <h3>Mirar desde otro lado</h3>
+            <p>Compara ideas y descubre distintos puntos de vista en un texto.</p>
+            <a href="#lectura">Ver más <span>↗</span></a>
+          </div>
+        </article>
+
+        <article class="tarjeta">
+          <div class="imagen-tarjeta escritura"><span>02</span><b>✍</b></div>
+          <div class="contenido-tarjeta">
+            <p class="categoria">ESCRITURA</p>
+            <h3>Explicar y convencer</h3>
+            <p>Organiza tus razones para escribir opiniones claras y completas.</p>
+            <a href="#ruta">Ver más <span>↗</span></a>
+          </div>
+        </article>
+
+        <article class="tarjeta">
+          <div class="imagen-tarjeta hablar"><span>03</span><b>💬</b></div>
+          <div class="contenido-tarjeta">
+            <p class="categoria">DIÁLOGO</p>
+            <h3>Ideas en conversación</h3>
+            <p>Participa, escucha y responde con respeto a otras opiniones.</p>
+            <a href="#ruta">Ver más <span>↗</span></a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="lectura-destacada" id="lectura">
+      <div class="ilustracion-lectura">
+        <span class="luna">☾</span>
+        <span class="arbol">♣</span>
+        <p class="texto-imagen">Cada texto<br>nos invita a<br>mirar distinto.</p>
+        <small>LECTURA DE LA UNIDAD</small>
+      </div>
+
+      <div class="contenido-lectura">
+        <p class="subtitulo">LEAMOS CON CURIOSIDAD</p>
+        <h2>Ideas, razones<br>y <em>opiniones</em></h2>
+        <p>
+          ¿Cómo sabemos qué piensa quien escribe? Busca sus razones,
+          ejemplos y palabras clave para comprender mejor su mensaje.
+        </p>
+        <a class="boton oscuro" href="#ruta">Explorar la lectura →</a>
+
+        <div class="datos">
+          <span>UNIDAD 01</span>
+          <span>OPINIÓN Y ARGUMENTOS</span>
+          <span>3 ACTIVIDADES</span>
+        </div>
+      </div>
+
+      <div class="mini-pasos">
+        <div><span>👀</span><b>Identifica</b><small>¿Qué idea presenta?</small></div>
+        <div><span>💡</span><b>Reflexiona</b><small>¿Qué razones da?</small></div>
+        <div><span>📝</span><b>Responde</b><small>¿Qué piensas tú?</small></div>
+      </div>
+    </section>
+
+    <section class="ruta" id="ruta">
+      <div class="ruta-titulo">
+        <p class="subtitulo">MI RECORRIDO</p>
+        <h2>De una idea<br>a <em>una conversación.</em></h2>
+      </div>
+
+      <div class="pasos-ruta">
+        <article>
+          <span>01</span>
+          <h3>Observo</h3>
+          <p>Leo y reconozco las ideas principales.</p>
+        </article>
+        <article>
+          <span>02</span>
+          <h3>Pregunto</h3>
+          <p>Busco razones y reviso la información.</p>
+        </article>
+        <article>
+          <span>03</span>
+          <h3>Expreso</h3>
+          <p>Escribo mi opinión con ejemplos.</p>
+        </article>
+        <article>
+          <span>04</span>
+          <h3>Dialogo</h3>
+          <p>Comparto y escucho con respeto.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="consejo">
+      <div class="dibujo-consejo">
+        <div class="hojita">
+          <span>MI OPINIÓN</span>
+          <i></i><i></i><i></i>
+          <b>✦</b>
+        </div>
+        <span class="lapiz">✎</span>
+      </div>
+
+      <div class="texto-consejo">
+        <p class="subtitulo">UN CONSEJO PARA TI</p>
+        <h2>Escuchar también<br>es parte de <em>dialogar.</em></h2>
+        <blockquote>
+          “Una conversación mejora cuando compartimos razones y damos espacio a otras voces.”
+        </blockquote>
+        <p class="firma">✦ TU CUADERNO DE PALABRAS</p>
+      </div>
+    </section>
+
+    <section class="invitacion">
+      <div>
+        <p class="subtitulo">¿LISTO PARA EMPEZAR?</p>
+        <h2>Haz preguntas.<br><em>Comparte tus ideas.</em></h2>
+      </div>
+      <a class="boton rojo" href="#temas">¡Empezar! →</a>
+      <span class="adorno">✳</span>
+    </section>
+  </main>
+
+  <footer>
+    <div>
+      <a class="marca" href="#inicio">
+        <span class="sello">LC</span>
+        <span>MI CUADERNO <strong>DE PALABRAS</strong>
+          <small>LEER · ESCRIBIR · COMPARTIR</small>
+        </span>
+      </a>
+      <p>Lengua y Comunicación<br>2.º de secundaria</p>
+    </div>
+
+    <div class="enlaces-pie">
+      <strong>EXPLORA</strong>
+      <a href="#temas">Temas</a>
+      <a href="#lectura">Lectura destacada</a>
+      <a href="#ruta">Mi recorrido</a>
+    </div>
+
+    <div class="recuerda">
+      <strong>RECUERDA</strong>
+      <p>Leer con atención.<br>Dialogar con respeto.</p>
+    </div>
+
+    <small class="copyright">© 2026 · MI CUADERNO DE PALABRAS</small>
+  </footer>
+</body>
+</html>

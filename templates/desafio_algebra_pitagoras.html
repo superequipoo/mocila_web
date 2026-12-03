@@ -1,0 +1,337 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Lección de álgebra para Matemáticas I.">
+  <title>Álgebra | Matemáticas I</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/algebra.css') }}">
+  <script src="{{ url_for('static', filename='js/algebra.js') }}" defer></script>
+</head>
+<body>
+  <header class="encabezado" id="inicio">
+    <a class="marca" href="#inicio">
+      <span class="sello">M1</span>
+      <span>MATEMÁTICAS <strong>I</strong>
+        <small>PRIMER PARCIAL · ÁLGEBRA</small>
+      </span>
+    </a>
+
+    <nav aria-label="Navegación principal">
+      <a href="#conceptos">Conceptos</a>
+      <a href="#ejemplo">Ejemplo</a>
+      <a href="#practica">Práctica</a>
+    </nav>
+
+    <a class="boton-nav" href="#practica">Practicar ↗</a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-texto">
+        <p class="etiqueta">MATEMÁTICAS I <span>·</span> PRIMER AÑO DE PREPARATORIA</p>
+        <h1>Las letras<br>también pueden<br><em>ser números.</em></h1>
+        <p class="bajada">
+          Descubre cómo el álgebra representa cantidades, encuentra patrones
+          y ayuda a resolver problemas.
+        </p>
+        <a class="boton boton-rojo" href="#conceptos">
+          Empezar la lección <span>→</span>
+        </a>
+        <a class="boton boton-rojo" href="{{ url_for('matematicas_1parcial') }}">
+          Volver a secciones <span>→</span>
+        </a>
+        <p class="hero-nota">
+          TEMA 02 <i></i> VARIABLES, EXPRESIONES Y ECUACIONES
+        </p>
+      </div>
+
+      <div class="hero-visual" aria-label="Expresión algebraica x más y">
+        <div class="halo"></div>
+        <div class="orbita"></div>
+        <span class="decoracion deco-uno">3x + 2</span>
+        <span class="decoracion deco-dos">a = b</span>
+        <div class="expresion-hero">
+          <span>x</span><i>+</i><span>y</span>
+        </div>
+        <span class="simbolo sim-uno">∑</span>
+        <span class="simbolo sim-dos">x²</span>
+        <p class="visual-caption">LETRAS · OPERACIONES · RELACIONES</p>
+      </div>
+    </section>
+
+    <section class="resumen">
+      <div>
+        <p class="eyebrow">PROPÓSITO DEL TEMA</p>
+        <h2>Representa ideas<br>con <em>símbolos.</em></h2>
+      </div>
+
+      <p class="resumen-texto">
+        Al terminar, podrás reconocer las partes de una expresión algebraica,
+        sustituir valores en variables, simplificar términos semejantes
+        y resolver ecuaciones sencillas. También podrás traducir situaciones
+        simples a expresiones matemáticas.
+      </p>
+
+      <div class="meta">
+        <span>✦</span>
+        <p><b>Meta</b><small>Resolver y explicar</small></p>
+      </div>
+    </section>
+
+    <section class="contenido" id="conceptos">
+      <div class="bloque-intro">
+        <p class="eyebrow">INFORMACIÓN NECESARIA</p>
+        <h2>Las piezas<br>del <em>álgebra.</em></h2>
+        <p>
+          Antes de resolver, identifica qué representa cada símbolo
+          y qué operaciones aparecen.
+        </p>
+      </div>
+
+      <div class="conceptos">
+        <article class="concepto">
+          <span class="concepto-numero">01</span>
+          <div class="icono">x</div>
+          <h3>Variable</h3>
+          <p>Una letra que representa un número desconocido o que puede cambiar.</p>
+          <div class="ejemplo">En <b>4x + 3</b>, la variable es <b>x</b>.</div>
+        </article>
+
+        <article class="concepto">
+          <span class="concepto-numero">02</span>
+          <div class="icono">4x</div>
+          <h3>Coeficiente</h3>
+          <p>El número que multiplica a la variable. Si no se ve, se entiende que es 1.</p>
+          <div class="ejemplo">En <b>4x</b>, el coeficiente es <b>4</b>.</div>
+        </article>
+
+        <article class="concepto">
+          <span class="concepto-numero">03</span>
+          <div class="icono">+ 3</div>
+          <h3>Constante</h3>
+          <p>Un número que aparece solo y no está multiplicando a una variable.</p>
+          <div class="ejemplo">En <b>4x + 3</b>, la constante es <b>3</b>.</div>
+        </article>
+
+        <article class="concepto">
+          <span class="concepto-numero">04</span>
+          <div class="icono">=</div>
+          <h3>Ecuación</h3>
+          <p>Una igualdad con variables. Resolverla es encontrar el valor que la hace verdadera.</p>
+          <div class="ejemplo"><b>2x + 1 = 9</b> se cumple si <b>x = 4</b>.</div>
+        </article>
+      </div>
+    </section>
+
+    <section class="reglas">
+      <div class="reglas-cabecera">
+        <p class="eyebrow">¿QUÉ SE OCUPA PARA RESOLVER?</p>
+        <h2>Cuatro ideas que te <em>ayudan.</em></h2>
+      </div>
+
+      <div class="reglas-grid">
+        <article>
+          <span>01</span>
+          <h3>Orden de operaciones</h3>
+          <p>
+            Resuelve primero paréntesis, luego potencias, multiplicaciones
+            y divisiones, y al final sumas y restas.
+          </p>
+        </article>
+
+        <article>
+          <span>02</span>
+          <h3>Sustituir con cuidado</h3>
+          <p>
+            Cambia la variable por el valor indicado. Usa paréntesis
+            si sustituyes un número negativo.
+          </p>
+        </article>
+
+        <article>
+          <span>03</span>
+          <h3>Combinar semejantes</h3>
+          <p>
+            Solo se suman términos con la misma variable y exponente:
+            <b>3x + 2x = 5x</b>.
+          </p>
+        </article>
+
+        <article>
+          <span>04</span>
+          <h3>Mantener la igualdad</h3>
+          <p>
+            En una ecuación, cualquier operación que hagas en un lado
+            debes hacerla también en el otro.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section class="ejemplo-resuelto" id="ejemplo">
+      <div class="ejemplo-intro">
+        <p class="eyebrow">EJEMPLO PASO A PASO</p>
+        <h2>Resolvamos<br><em>2x + 3 = 11.</em></h2>
+        <p>Buscamos el valor de x que hace verdadera la igualdad.</p>
+      </div>
+
+      <div class="solucion">
+        <div class="paso">
+          <span>01</span>
+          <p>Restamos 3 en ambos lados:<br><b>2x + 3 − 3 = 11 − 3</b></p>
+        </div>
+
+        <div class="paso">
+          <span>02</span>
+          <p>Simplificamos:<br><b>2x = 8</b></p>
+        </div>
+
+        <div class="paso">
+          <span>03</span>
+          <p>Dividimos ambos lados entre 2:<br><b>x = 4</b></p>
+        </div>
+
+        <div class="comprobacion">
+          <small>COMPROBACIÓN</small>
+          <b>2(4) + 3 = 8 + 3 = 11 ✓</b>
+        </div>
+      </div>
+    </section>
+
+    <section class="contenido" id="lenguaje">
+      <div class="bloque-intro">
+        <p class="eyebrow">DEL LENGUAJE A LOS SÍMBOLOS</p>
+        <h2>Traduce una idea<br><em>al álgebra.</em></h2>
+        <p>
+          Elige una letra para representar la cantidad desconocida
+          y escribe las operaciones que describe la frase.
+        </p>
+      </div>
+
+      <div class="conceptos">
+        <article class="concepto">
+          <span class="concepto-numero">A</span>
+          <div class="icono">x</div>
+          <h3>Una cantidad</h3>
+          <p>“Un número aumentado en 5” significa que al número se le suman 5 unidades.</p>
+          <div class="ejemplo">Expresión: <b>x + 5</b></div>
+        </article>
+
+        <article class="concepto">
+          <span class="concepto-numero">B</span>
+          <div class="icono">2x</div>
+          <h3>El doble</h3>
+          <p>“El doble de un número” significa multiplicar ese número por 2.</p>
+          <div class="ejemplo">Expresión: <b>2x</b></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="practica" id="practica">
+      <div class="practica-cabecera">
+        <p class="eyebrow">PRÁCTICA INTERACTIVA</p>
+        <h2>Resuelve aquí mismo.</h2>
+        <p>
+          Escribe tu respuesta y presiona “Revisar”. Usa “Nuevo ejercicio”
+          para recibir otro reto. Los retos ya mostrados se guardan en este navegador.
+        </p>
+      </div>
+
+      <div class="panel-reto" aria-live="polite">
+        <div class="reto-topline">
+          <span class="reto-etiqueta">RETO DE ÁLGEBRA</span>
+          <span id="reto-numero">Reto 1</span>
+        </div>
+
+        <p class="tipo-reto" id="tipo-reto"></p>
+        <h3 id="pregunta">Cargando ejercicio…</h3>
+        <p class="instruccion" id="instruccion"></p>
+
+        <form id="formulario-reto">
+          <label for="respuesta">Tu respuesta</label>
+          <div class="campo-respuesta">
+            <input
+              id="respuesta"
+              name="respuesta"
+              type="text"
+              inputmode="decimal"
+              autocomplete="off"
+              placeholder="Escribe aquí"
+              required
+            >
+            <button class="boton boton-rojo" type="submit">Revisar</button>
+          </div>
+        </form>
+
+        <p id="resultado" class="resultado" aria-live="polite"></p>
+
+        <div class="acciones-reto">
+          <button id="ver-pasos" class="boton-texto" type="button">
+            Ver explicación paso a paso
+          </button>
+          <button id="nuevo-reto" class="boton-secundario" type="button">
+            Nuevo ejercicio ↻
+          </button>
+        </div>
+
+        <div id="explicacion-reto" class="explicacion-reto" hidden></div>
+        <p class="contador">
+          Ejercicios diferentes mostrados en este navegador: <b id="contador">0</b>
+        </p>
+      </div>
+
+      <p class="nota-practica">
+        El navegador guarda los ejercicios ya mostrados para evitar repetirlos.
+        Si borras sus datos guardados, el registro comenzará de nuevo.
+      </p>
+    </section>
+
+    <section class="consejo">
+      <div class="nota-visual">
+        <div class="papel">
+          <span>RECUERDA</span>
+          <i></i><i></i><i></i>
+          <b>Comprueba tu respuesta</b>
+        </div>
+        <span class="lapiz">✎</span>
+      </div>
+
+      <div class="consejo-texto">
+        <p class="eyebrow">UNA ESTRATEGIA ÚTIL</p>
+        <h2>Escribe los pasos,<br>no solo <em>el resultado.</em></h2>
+        <blockquote>
+          Identifica la variable, decide qué operación necesitas y comprueba
+          tu respuesta sustituyéndola en el ejercicio original.
+        </blockquote>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div>
+      <a class="marca" href="#inicio">
+        <span class="sello">M1</span>
+        <span>MATEMÁTICAS <strong>I</strong>
+          <small>VARIABLES · EXPRESIONES · ECUACIONES</small>
+        </span>
+      </a>
+      <p>Primer año de preparatoria<br>Álgebra · Primer parcial</p>
+    </div>
+
+    <div class="footer-enlaces">
+      <b>EN ESTA PÁGINA</b>
+      <a href="#conceptos">Conceptos</a>
+      <a href="#ejemplo">Ejemplo explicado</a>
+      <a href="#practica">Práctica interactiva</a>
+    </div>
+
+    <div class="footer-nota">
+      <b>PARA RECORDAR</b>
+      <p>Representa la idea.<br>Comprueba el resultado.</p>
+    </div>
+
+    <small class="copyright">MATEMÁTICAS I · ÁLGEBRA · PRIMER PARCIAL</small>
+  </footer>
+</body>
+</html>

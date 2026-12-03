@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Matemáticas III | Mi Cuaderno de Ideas</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/matematicas_3parcial.css') }}">
+</head>
+<body>
+  <header class="encabezado" id="inicio">
+    <a class="marca" href="#inicio">
+      <span class="sello">M3</span>
+      <span>MI CUADERNO <strong>DE IDEAS</strong>
+        <small>NÚMEROS · FUNCIONES · CAMBIO</small>
+      </span>
+    </a>
+
+    <nav aria-label="Navegación principal">
+      <a href="#temas">Temas</a>
+      <a href="#unidad">Unidad</a>
+      <a href="#ruta">Mi recorrido</a>
+    </nav>
+
+    <a class="boton-nav" href="#temas">¡Vamos! ↗</a>
+  </header>
+
+  <main>
+    <section class="portada">
+      <div class="texto-portada">
+        <p class="etiqueta">3.º DE PREPARATORIA · MATEMÁTICAS III</p>
+        <h1>Conecta ideas.<br>Explora el<br><em>cambio.</em></h1>
+        <p class="descripcion">
+          Analiza funciones, interpreta gráficas y usa el razonamiento
+          matemático para comprender situaciones.
+        </p>
+        <a class="boton rojo" href="#temas">Explorar los temas <span>→</span></a>
+         <a class="boton rojo" href="{{ url_for('matematicas')}}">Volver a secciones <span>→</span></a>
+
+        <p class="nota-portada">✦ Cada gráfica cuenta una historia distinta.</p>
+      </div>
+
+      <div class="ilustracion" aria-label="Ilustración decorativa de una gráfica matemática">
+        <div class="circulo circulo-grande"></div>
+        <div class="circulo circulo-pequeno"></div>
+        <div class="ejes-principales">
+          <span class="eje-x"></span>
+          <span class="eje-y"></span>
+          <span class="curva"></span>
+          <span class="punto punto-uno"></span>
+          <span class="punto punto-dos"></span>
+        </div>
+        <span class="simbolo simbolo-f">f(x)</span>
+        <span class="simbolo simbolo-pi">π</span>
+        <span class="simbolo simbolo-x">x²</span>
+        <p>FUNCIONES · GRÁFICAS · CAMBIO</p>
+      </div>
+
+      <div class="pie-portada">
+        <span>03 / 04</span><span class="linea"></span>
+        <span>OBSERVA CÓMO CAMBIAN LAS IDEAS</span>
+      </div>
+    </section>
+
+    <section class="temas" id="temas">
+      <div class="introduccion">
+        <p class="subtitulo">¿QUÉ VAMOS A DESCUBRIR?</p>
+        <h2>Relaciones que<br><em>describen el mundo.</em></h2>
+        <p>
+          Representa situaciones, encuentra conexiones y explica lo que
+          muestran las expresiones y gráficas.
+        </p>
+        <a class="enlace" href="#ruta">VER MI RECORRIDO →</a>
+      </div>
+
+      <div class="tarjetas">
+        <article class="tarjeta">
+          <div class="imagen-tarjeta funciones"><span>01</span><b>f(x)</b></div>
+          <div class="contenido-tarjeta">
+            <p class="categoria">FUNCIONES</p>
+            <h3>Relacionar cantidades</h3>
+            <p>Explora cómo cambia una cantidad cuando otra toma distintos valores.</p>
+            <a href="{{ url_for('funciones')}}">Ver más <span>↗</span></a>
+          </div>
+        </article>
+
+        <article class="tarjeta">
+          <div class="imagen-tarjeta algebra"><span>02</span><b>x²</b></div>
+          <div class="contenido-tarjeta">
+            <p class="categoria">EXPRESIONES</p>
+            <h3>Representar situaciones</h3>
+            <p>Usa expresiones algebraicas para describir relaciones y resolver problemas.</p>
+            <a href="{{ url_for('Expresiones')}}">Ver más <span>↗</span></a>
+          </div>
+        </article>
+
+        <article class="tarjeta">
+          <div class="imagen-tarjeta graficas"><span>03</span><b>∿</b></div>
+          <div class="contenido-tarjeta">
+            <p class="categoria">GRÁFICAS</p>
+            <h3>Leer el cambio</h3>
+            <p>Interpreta tendencias y características en representaciones gráficas.</p>
+            <a href="{{ url_for('Graficas')}}">Ver más <span>↗</span></a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="unidad" id="unidad">
+      <div class="ilustracion-unidad">
+        <span class="cuadricula"></span>
+        <span class="eje-unidad eje-horizontal"></span>
+        <span class="eje-unidad eje-vertical"></span>
+        <span class="curva-unidad"></span>
+        <span class="punto-unidad punto-a"></span>
+        <span class="punto-unidad punto-b"></span>
+        <p class="texto-imagen">Una gráfica<br>muestra cómo<br>cambian las cosas.</p>
+        <small>IDEA DE LA UNIDAD</small>
+      </div>
+
+      <div class="contenido-unidad">
+        <p class="subtitulo">EMPECEMOS POR EXPLORAR</p>
+        <h2>Funciones y<br><em>gráficas</em></h2>
+        <p>
+          Una función relaciona valores de entrada con valores de salida.
+          Su gráfica permite observar patrones, comparar cambios y comunicar
+          información de manera visual.
+        </p>
+        <a class="boton oscuro" href="{{ url_for('funciones_graficas')}}">Explorar la unidad →</a>
+
+        <div class="datos">
+          <span>UNIDAD 01</span>
+          <span>FUNCIONES · REPRESENTACIÓN</span>
+          <span>3 ACTIVIDADES</span>
+        </div>
+      </div>
+
+      <div class="mini-pasos">
+        <div><span>🔎</span><b>Identifica</b><small>¿Qué cantidades aparecen?</small></div>
+        <div><span>📈</span><b>Representa</b><small>¿Qué muestra la gráfica?</small></div>
+        <div><span>✎</span><b>Interpreta</b><small>¿Qué puedes concluir?</small></div>
+      </div>
+    </section>
+
+    <section class="ruta" id="ruta">
+      <div class="ruta-titulo">
+        <p class="subtitulo">MI RECORRIDO</p>
+        <h2>De una situación<br>a <em>una representación.</em></h2>
+      </div>
+
+      <div class="pasos-ruta">
+        <article>
+          <span>01</span>
+          <h3>Observo</h3>
+          <p>Reconozco las cantidades y sus relaciones.</p>
+        </article>
+        <article>
+          <span>02</span>
+          <h3>Represento</h3>
+          <p>Escribo una expresión o construyo una gráfica.</p>
+        </article>
+        <article>
+          <span>03</span>
+          <h3>Analizo</h3>
+          <p>Busco patrones y describo cómo cambia la relación.</p>
+        </article>
+        <article>
+          <span>04</span>
+          <h3>Comunico</h3>
+          <p>Explico el resultado con claridad y argumentos.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="consejo">
+      <div class="dibujo-consejo">
+        <div class="hojita">
+          <span>MI OBSERVACIÓN</span>
+          <i></i><i></i><i></i>
+          <b>f(x)</b>
+        </div>
+        <span class="lapiz">✎</span>
+      </div>
+
+      <div class="texto-consejo">
+        <p class="subtitulo">UN CONSEJO PARA TI</p>
+        <h2>Una gráfica puede<br>ayudarte a <em>ver la relación.</em></h2>
+        <blockquote>
+          “Observa los ejes, identifica los puntos y describe el patrón con tus propias palabras.”
+        </blockquote>
+        <p class="firma">✦ MI CUADERNO DE MATEMÁTICAS</p>
+      </div>
+    </section>
+
+    <section class="invitacion">
+      <div>
+        <p class="subtitulo">¿LISTO PARA EMPEZAR?</p>
+        <h2>Explora los patrones.<br><em>Comprende el cambio.</em></h2>
+      </div>
+      <a class="boton rojo" href="#temas">¡Empezar! →</a>
+      <span class="adorno">∿</span>
+    </section>
+  </main>
+
+  <footer>
+    <div>
+      <a class="marca" href="#inicio">
+        <span class="sello">M3</span>
+        <span>MI CUADERNO <strong>DE IDEAS</strong>
+          <small>NÚMEROS · FUNCIONES · CAMBIO</small>
+        </span>
+      </a>
+      <p>Matemáticas III<br>3.º de preparatoria</p>
+    </div>
+
+    <div class="enlaces-pie">
+      <strong>EXPLORA</strong>
+      <a href="#temas">Temas</a>
+      <a href="#unidad">Unidad destacada</a>
+      <a href="#ruta">Mi recorrido</a>
+    </div>
+
+    <div class="recuerda">
+      <strong>RECUERDA</strong>
+      <p>Representa con claridad.<br>Interpreta con curiosidad.</p>
+    </div>
+
+    <small class="copyright">© 2026 · MI CUADERNO DE IDEAS</small>
+  </footer>
+</body>
+</html>

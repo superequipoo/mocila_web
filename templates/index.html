@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Mundo del Saber | Bienvenido</title>
+
+    <!-- CONEXIÓN CON CSS -->
+    <link rel="stylesheet"
+    href="{{ url_for('static', filename='css/estilos.css') }}">
+</head>
+
+<body>
+
+    <!-- ENCABEZADO -->
+    <header class="navbar">
+
+        <div class="logo">
+            <span class="logo-icon">✦</span>
+
+            <div>
+                <h2>MUNDO DEL SABER</h2>
+                <small>APRENDE · DESCUBRE · CRECE</small>
+            </div>
+        </div>
+
+        <nav class="menu">
+            <a href="#inicio">Inicio</a>
+            <a href="#bienvenida">Conócenos</a>
+        </nav>
+
+        <div class="nav-buttons">
+            <a href="{{ url_for('login') }}" class="btn-login">
+                Iniciar sesión
+            </a>
+
+            <a href="{{ url_for('registro') }}" class="btn-register">
+                Registrarse
+            </a>
+        </div>
+
+    </header>
+
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main>
+
+        <section class="hero" id="inicio">
+
+            <div class="hero-content">
+
+                <span class="subtitle">
+                    BIENVENIDO A MUNDO DEL SABER
+                </span>
+
+                <h1>
+                    El conocimiento
+                    abre nuevas
+                    <span>posibilidades.</span>
+                </h1>
+
+                <p>
+                    Un espacio creado para aprender, descubrir
+                    y desarrollar nuevas habilidades.
+
+                    Fortalece tus conocimientos a tu propio ritmo
+                    y convierte cada aprendizaje en una oportunidad.
+                </p>
+
+                <div class="hero-buttons">
+
+                    <a href="{{ url_for('registro') }}"
+                    class="btn-primary">
+                        Comenzar a aprender →
+                    </a>
+
+                    <a href="{{ url_for('login') }}"
+                    class="btn-secondary">
+                        Ya tengo una cuenta
+                    </a>
+
+                </div>
+
+                <div class="hero-note">
+                    ✦ Aprende hoy, descubre un mundo mañana.
+                </div>
+
+            </div>
+
+
+            <!-- ILUSTRACIÓN -->
+            <div class="hero-image">
+
+                <div class="image-decoration"></div>
+
+                <div class="book-illustration">
+                    <span>📖</span>
+                </div>
+
+                <div class="floating-card card-one">
+                    <span>✧</span>
+
+                    <div>
+                        <strong>Aprendizaje</strong>
+                        <small>Descubre nuevos conocimientos</small>
+                    </div>
+                </div>
+
+                <div class="floating-card card-two">
+                    <span>∑</span>
+
+                    <div>
+                        <strong>Conocimiento</strong>
+                        <small>Desarrolla tus habilidades</small>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- SECCIÓN DE BIENVENIDA -->
+        <section class="about" id="bienvenida">
+
+            <div class="about-decoration">✦</div>
+
+            <span>NUESTRA PLATAFORMA</span>
+
+            <h2>Un espacio para aprender sin límites.</h2>
+
+            <p>
+                Mundo del Saber es una plataforma educativa
+                diseñada para estudiantes de secundaria y
+                preparatoria.
+
+                Nuestro propósito es apoyar el aprendizaje
+                mediante recursos educativos, lecturas,
+                explicaciones y actividades que permitan
+                desarrollar nuevas habilidades académicas.
+            </p>
+
+        </section>
+
+    </main>
+
+
+    <!-- PIE DE PÁGINA -->
+    <footer class="footer">
+
+        <div class="footer-logo">
+            ✦ MUNDO DEL SABER
+        </div>
+
+        <p>
+            Aprender hoy, descubrir un mundo mañana.
+        </p>
+
+        <div class="footer-line"></div>
+
+        <small>
+            © 2026 Mundo del Saber. Todos los derechos reservados.
+        </small>
+
+    </footer>
+
+</body>
+</html>

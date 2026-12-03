@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Sopa de letras | Mundo del Saber</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/sopa_letras.css') }}">
+    <script src="{{ url_for('static', filename='js/sopa_letras.js') }}" defer></script>
+</head>
+
+<body>
+
+    <!-- ENCABEZADO -->
+    <header class="encabezado">
+
+        <div class="logo">
+            <span>✦</span>
+            <h2>Mundo del Saber</h2>
+        </div>
+
+        <nav>
+            <a href="{{ url_for('panel') }}">Inicio</a>
+            <a href="{{ url_for('lengua') }}">Lengua y comunicación</a>
+            <a href="{{ url_for('lengua') }}">Videojuegos</a>
+        </nav>
+
+    </header>
+
+
+    <!-- PORTADA -->
+    <section class="portada">
+
+        <div class="portada-contenido">
+
+            <span class="etiqueta">DESAFÍO EDUCATIVO</span>
+
+            <h1>Sopa de <span>letras</span></h1>
+
+            <p>
+                Encuentra las palabras escondidas, acumula puntos
+                y consigue la mayor racha posible.
+                ¡Demuestra tu habilidad!
+            </p>
+
+            <a href="{{ url_for('lengua')}}" class="boton-principal">
+                volver a lengua:clic aqui
+            </a>
+
+        </div>
+
+        <div class="decoracion">✦</div>
+
+    </section>
+
+
+    <!-- MARCADOR -->
+    <section class="estadisticas" id="juego">
+
+        <div class="estadistica">
+            <span class="estadistica-icono">🏆</span>
+            <div>
+                <small>PUNTUACIÓN</small>
+                <h2 id="puntuacion">0</h2>
+            </div>
+        </div>
+
+        <div class="estadistica">
+            <span class="estadistica-icono">🔥</span>
+            <div>
+                <small>RACHA ACTUAL</small>
+                <h2 id="racha">0</h2>
+            </div>
+        </div>
+
+        <div class="estadistica">
+            <span class="estadistica-icono">⭐</span>
+            <div>
+                <small>MEJOR RACHA</small>
+                <h2 id="mejor-racha">0</h2>
+            </div>
+        </div>
+
+        <div class="estadistica">
+            <span class="estadistica-icono">🥇</span>
+            <div>
+                <small>RÉCORD DE PUNTOS</small>
+                <h2 id="record">0</h2>
+            </div>
+        </div>
+
+    </section>
+
+
+    <!-- INSTRUCCIONES -->
+    <section class="instrucciones">
+
+        <span class="sobrelinea">¿CÓMO SE JUEGA?</span>
+
+        <h2>Encuentra las palabras</h2>
+
+        <p>
+            Busca las palabras de la lista dentro de la cuadrícula.
+            Selecciona una letra inicial y una letra final para
+            marcar la palabra que encontraste.
+        </p>
+
+        <div class="reglas">
+
+            <div class="regla">
+                <strong>100 puntos</strong>
+                <span>Por cada palabra encontrada.</span>
+            </div>
+
+            <div class="regla">
+                <strong>+50 puntos</strong>
+                <span>Por completar toda la partida.</span>
+            </div>
+
+            <div class="regla">
+                <strong>¡Racha!</strong>
+                <span>Encuentra palabras consecutivamente.</span>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- JUEGO -->
+    <main class="contenedor-juego">
+
+        <section class="panel-palabras">
+
+            <div class="panel-titulo">
+                <h3>Palabras por encontrar</h3>
+                <span id="contador-palabras">0 / 6</span>
+            </div>
+
+            <p class="texto-ayuda">
+                Encuentra todas las palabras ocultas.
+            </p>
+
+            <div class="lista-palabras" id="lista-palabras">
+            </div>
+
+            <div class="progreso">
+                <div class="progreso-texto">
+                    <span>Progreso de la partida</span>
+                    <span id="porcentaje">0%</span>
+                </div>
+
+                <div class="barra-fondo">
+                    <div class="barra-progreso" id="barra-progreso"></div>
+                </div>
+            </div>
+
+            <div class="puntos-ayuda">
+                <span>✦</span>
+                Cada palabra encontrada aumenta tu puntuación.
+            </div>
+
+            <button class="boton-reiniciar" id="reiniciar">
+                Nueva partida
+            </button>
+
+        </section>
+
+
+        <section class="panel-tablero">
+
+            <div class="tablero-encabezado">
+
+                <div>
+                    <span class="sobrelinea">TU DESAFÍO</span>
+                    <h3>Cuadrícula de letras</h3>
+                </div>
+
+                <span class="etiqueta-nivel">NIVEL 01</span>
+
+            </div>
+
+            <p class="instruccion-seleccion">
+                Toca una letra y después selecciona otra para formar
+                la palabra. También puedes arrastrar entre las letras.
+            </p>
+
+            <div class="tablero" id="tablero">
+            </div>
+
+            <div class="mensaje" id="mensaje">
+                ¡Encuentra tu primera palabra!
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- RESULTADO -->
+    <section class="resultado" id="resultado" hidden>
+
+        <span class="resultado-icono">🏆</span>
+
+        <h2>¡Desafío completado!</h2>
+
+        <p>Has encontrado todas las palabras.</p>
+
+        <div class="resultado-puntos">
+            <small>PUNTUACIÓN FINAL</small>
+            <strong id="puntos-finales">0</strong>
+        </div>
+
+        <p id="mensaje-final"></p>
+
+        <button class="boton-principal" id="jugar-otra-vez">
+            Jugar otra vez
+        </button>
+
+    </section>
+
+
+    <!-- FRASE FINAL -->
+    <footer class="pie-pagina">
+
+        <div class="logo">
+            <span>✦</span>
+            <h2>Mundo del Saber</h2>
+        </div>
+
+        <p>Aprende, juega y supera tus propios récords.</p>
+
+        <small>© 2026 Mundo del Saber</small>
+
+    </footer>
+
+</body>
+</html>

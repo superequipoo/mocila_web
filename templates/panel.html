@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Panel principal - Mundo del Saber</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/panel.css') }}">
+</head>
+
+<body>
+
+    <header class="encabezado">
+        <h1>Mundo del Saber</h1>
+        <a href="{{ url_for('logout') }}" class="cerrar">
+            Cerrar sesión
+        </a>
+    </header>
+
+    <main class="contenido">
+
+        <section class="bienvenida">
+            <h2>¡Bienvenido a Mundo del Saber!</h2>
+
+            <h3>Hola, {{ session['usuario_nombre'] }}</h3>
+
+            <p>
+                Tu sesión se inició correctamente.
+                ¿Qué materia deseas estudiar hoy?
+            </p>
+        </section>
+
+        <section class="materias">
+
+            <a href="{{ url_for('matematicas') }}" class="tarjeta matematicas">
+
+                <div class="icono">∑</div>
+
+                <h2>Matemáticas</h2>
+
+                <p>
+                    Aprende, practica y resuelve ejercicios
+                    para desarrollar tus habilidades matemáticas.
+                </p>
+
+                <span>Entrar a la materia →</span>
+
+            </a>
+
+            <a href="{{ url_for('lengua') }}" class="tarjeta lengua">
+
+                <div class="icono">📖</div>
+
+                <h2>Lengua y Comunicación</h2>
+
+                <p>
+                    Descubre lecturas, mejora tu comprensión
+                    y desarrolla tus habilidades de comunicación.
+                </p>
+
+                <span>Entrar a la materia →</span>
+
+            </a>
+
+        </section>
+
+        <footer>
+            <p>© 2026 Mundo del Saber | Aprende algo nuevo cada día</p>
+        </footer>
+
+    </main>
+
+</body>
+</html>

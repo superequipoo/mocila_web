@@ -1,0 +1,334 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Datos y razonamiento | Matemáticas II</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/datos_razonamiento.css') }}">
+  <script src="{{ url_for('static', filename='js/datos_razonamiento.js') }}" defer></script>
+</head>
+<body>
+  <header class="encabezado" id="inicio">
+    <a class="marca" href="#inicio">
+      <span class="sello">D2</span>
+      <span>MATEMÁTICAS <strong>II</strong>
+        <small>DATOS · AZAR · RAZONAMIENTO</small>
+      </span>
+    </a>
+
+    <nav aria-label="Navegación principal">
+      <a href="#conceptos">Conceptos</a>
+      <a href="#ejemplo">Ejemplo</a>
+      <a href="#practica">Práctica</a>
+    </nav>
+
+    <a class="boton-nav" href="#practica">Practicar ↗</a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-texto">
+        <p class="etiqueta">MATEMÁTICAS II <span>·</span> SEGUNDO AÑO DE PREPARATORIA</p>
+        <h1>Lee los datos.<br>Encuentra<br><em>lo que cuentan.</em></h1>
+        <p class="bajada">
+          Organiza información, identifica tendencias y usa el razonamiento
+          para tomar decisiones con evidencia.
+        </p>
+        <a class="boton boton-rojo" href="#conceptos">
+          Empezar la lección <span>→</span>
+        </a>
+        <a class="boton boton-rojo" href="{{ url_for('matematicas_2parcial') }}">
+          Volver a secciones <span>→</span>
+        </a>
+        <p class="hero-nota">ESTADÍSTICA <i></i> DATOS, MEDIDAS Y PROBABILIDAD</p>
+      </div>
+
+      <div class="hero-visual" aria-label="Gráfica decorativa de datos">
+        <div class="orbita"></div>
+        <div class="grafica">
+          <span class="barra barra-uno"></span>
+          <span class="barra barra-dos"></span>
+          <span class="barra barra-tres"></span>
+          <span class="barra barra-cuatro"></span>
+          <span class="linea-grafica"></span>
+        </div>
+        <span class="decoracion decoracion-uno">Σ</span>
+        <span class="decoracion decoracion-dos">%</span>
+        <p>OBSERVA · ORGANIZA · INTERPRETA</p>
+      </div>
+    </section>
+
+    <section class="resumen">
+      <div>
+        <p class="eyebrow">PROPÓSITO DEL TEMA</p>
+        <h2>Usa evidencia<br>para <em>razonar.</em></h2>
+      </div>
+      <p class="resumen-texto">
+        Aprenderás a resumir conjuntos de datos, comparar sus valores
+        y calcular probabilidades sencillas. También podrás distinguir
+        cuándo un dato extremo cambia la interpretación de un promedio.
+      </p>
+      <div class="meta">
+        <span>✦</span>
+        <p><b>Meta</b><small>Analizar y explicar</small></p>
+      </div>
+    </section>
+
+    <section class="contenido" id="conceptos">
+      <div class="bloque-intro">
+        <p class="eyebrow">INFORMACIÓN NECESARIA</p>
+        <h2>Del conjunto<br>a <em>la conclusión.</em></h2>
+        <p>
+          Ordena los datos, elige una medida adecuada y explica
+          qué puedes concluir.
+        </p>
+      </div>
+
+      <div class="conceptos">
+        <article class="concepto">
+          <span class="concepto-numero">01</span>
+          <div class="icono">x̄</div>
+          <h3>Media</h3>
+          <p>
+            Es el promedio. Suma todos los datos y divide entre
+            la cantidad de datos.
+          </p>
+          <div class="ejemplo">Fórmula: <b>media = suma ÷ cantidad</b></div>
+        </article>
+
+        <article class="concepto">
+          <span class="concepto-numero">02</span>
+          <div class="icono">↕</div>
+          <h3>Mediana</h3>
+          <p>
+            Es el valor central cuando los datos están ordenados.
+            Si hay dos valores centrales, se promedian.
+          </p>
+          <div class="ejemplo">Primero: <b>ordena los datos</b>.</div>
+        </article>
+
+        <article class="concepto">
+          <span class="concepto-numero">03</span>
+          <div class="icono">R</div>
+          <h3>Rango</h3>
+          <p>
+            Muestra qué tan separados están los datos: se resta
+            el valor menor al valor mayor.
+          </p>
+          <div class="ejemplo">Fórmula: <b>rango = máximo − mínimo</b></div>
+        </article>
+
+        <article class="concepto">
+          <span class="concepto-numero">04</span>
+          <div class="icono">P</div>
+          <h3>Probabilidad</h3>
+          <p>
+            Compara los resultados favorables con todos los resultados
+            posibles, si estos tienen la misma oportunidad de ocurrir.
+          </p>
+          <div class="ejemplo"><b>P = favorables ÷ posibles</b></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="reglas">
+      <div>
+        <p class="eyebrow">¿CÓMO ANALIZAR UN CONJUNTO?</p>
+        <h2>Razona con <em>orden.</em></h2>
+      </div>
+
+      <div class="reglas-grid">
+        <article>
+          <span>01</span>
+          <h3>Identifica</h3>
+          <p>Reconoce qué se midió y cuántos datos tienes.</p>
+        </article>
+        <article>
+          <span>02</span>
+          <h3>Organiza</h3>
+          <p>Ordena los valores o agrúpalos en una tabla.</p>
+        </article>
+        <article>
+          <span>03</span>
+          <h3>Calcula</h3>
+          <p>Elige la media, mediana, rango o probabilidad adecuada.</p>
+        </article>
+        <article>
+          <span>04</span>
+          <h3>Interpreta</h3>
+          <p>Explica qué significa el resultado en la situación.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="ejemplo-resuelto" id="ejemplo">
+      <div class="ejemplo-intro">
+        <p class="eyebrow">EJEMPLO PASO A PASO</p>
+        <h2>Analicemos estos<br><em>resultados.</em></h2>
+        <p>Un grupo registró estas cantidades: <strong>4, 6, 6, 8, 11</strong>.</p>
+      </div>
+
+      <div class="solucion">
+        <div class="paso">
+          <span>01</span>
+          <p>Los datos ya están ordenados:<br><b>4, 6, 6, 8, 11</b>.</p>
+        </div>
+        <div class="paso">
+          <span>02</span>
+          <p>Media: suma y divide entre 5.<br><b>(4 + 6 + 6 + 8 + 11) ÷ 5 = 7</b>.</p>
+        </div>
+        <div class="paso">
+          <span>03</span>
+          <p>Mediana: toma el dato central.<br><b>La mediana es 6</b>.</p>
+        </div>
+        <div class="respuesta-ejemplo">
+          <small>INTERPRETACIÓN</small>
+          <strong>El promedio es 7 y el valor central es 6.</strong>
+        </div>
+      </div>
+    </section>
+
+    <section class="contenido">
+      <div class="bloque-intro">
+        <p class="eyebrow">OTRA FORMA DE RESUMIR</p>
+        <h2>Observa la<br><em>frecuencia.</em></h2>
+        <p>
+          Además del promedio y la mediana, revisa qué valor aparece
+          más veces y si hay algún dato muy alejado.
+        </p>
+      </div>
+
+      <div class="conceptos">
+        <article class="concepto">
+          <span class="concepto-numero">05</span>
+          <div class="icono">Mo</div>
+          <h3>Moda</h3>
+          <p>
+            Es el dato que aparece con mayor frecuencia. Puede haber
+            una moda, varias o ninguna si todos aparecen igual cantidad de veces.
+          </p>
+          <div class="ejemplo">Ejemplo: <b>2, 3, 3, 5</b> tiene moda <b>3</b>.</div>
+        </article>
+
+        <article class="concepto">
+          <span class="concepto-numero">06</span>
+          <div class="icono">!</div>
+          <h3>Dato extremo</h3>
+          <p>
+            Es un valor mucho mayor o menor que los demás. Puede afectar
+            la media, por eso conviene compararla con la mediana.
+          </p>
+          <div class="ejemplo">Compara: <b>3, 4, 4, 5, 30</b>.</div>
+        </article>
+      </div>
+    </section>
+
+    <section class="practica" id="practica">
+      <div class="practica-cabecera">
+        <p class="eyebrow">PRÁCTICA INTERACTIVA</p>
+        <h2>Resuelve aquí mismo.</h2>
+        <p>
+          Escribe un número y presiona “Revisar”. Usa “Nuevo ejercicio”
+          para recibir otro problema.
+        </p>
+      </div>
+
+      <div class="panel-reto" aria-live="polite">
+        <div class="reto-topline">
+          <span class="reto-etiqueta">RETO DE DATOS Y RAZONAMIENTO</span>
+          <span id="reto-numero">Reto 1</span>
+        </div>
+
+        <p class="tipo-reto" id="tipo-reto"></p>
+        <h3 id="pregunta">Cargando ejercicio…</h3>
+        <p class="instruccion" id="instruccion"></p>
+
+        <form id="formulario-reto">
+          <label for="respuesta">Tu respuesta</label>
+          <div class="campo-respuesta">
+            <input
+              id="respuesta"
+              name="respuesta"
+              type="text"
+              inputmode="decimal"
+              autocomplete="off"
+              placeholder="Escribe un número"
+              required
+            >
+            <span id="unidad-respuesta"></span>
+            <button class="boton boton-rojo" type="submit">Revisar</button>
+          </div>
+        </form>
+
+        <p id="resultado" class="resultado" aria-live="polite"></p>
+
+        <div class="acciones-reto">
+          <button id="ver-pasos" class="boton-texto" type="button">
+            Ver explicación paso a paso
+          </button>
+          <button id="nuevo-reto" class="boton-secundario" type="button">
+            Nuevo ejercicio ↻
+          </button>
+        </div>
+
+        <div id="explicacion-reto" class="explicacion-reto" hidden></div>
+
+        <p class="contador">
+          Ejercicios diferentes mostrados en este navegador: <b id="contador">0</b>
+        </p>
+      </div>
+
+      <p class="nota-practica">
+        El navegador guarda las preguntas mostradas para evitar repetirlas.
+        Si borras los datos del sitio, el registro comienza de nuevo.
+      </p>
+    </section>
+
+    <section class="consejo">
+      <div class="nota-visual">
+        <div class="papel">
+          <span>RECUERDA</span>
+          <i></i><i></i><i></i>
+          <b>Interpreta el resultado</b>
+        </div>
+        <span class="lapiz">✎</span>
+      </div>
+
+      <div class="consejo-texto">
+        <p class="eyebrow">UNA ESTRATEGIA ÚTIL</p>
+        <h2>El cálculo importa,<br>también <em>su significado.</em></h2>
+        <blockquote>
+          Antes de concluir, revisa qué representan los datos y si la medida
+          que calculaste responde a la pregunta.
+        </blockquote>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div>
+      <a class="marca" href="#inicio">
+        <span class="sello">D2</span>
+        <span>MATEMÁTICAS <strong>II</strong>
+          <small>DATOS · AZAR · RAZONAMIENTO</small>
+        </span>
+      </a>
+      <p>Segundo año de preparatoria<br>Datos y razonamiento</p>
+    </div>
+
+    <div class="footer-enlaces">
+      <b>EN ESTA PÁGINA</b>
+      <a href="#conceptos">Conceptos</a>
+      <a href="#ejemplo">Ejemplo explicado</a>
+      <a href="#practica">Práctica interactiva</a>
+    </div>
+
+    <div class="footer-nota">
+      <b>PARA RECORDAR</b>
+      <p>Organiza la información.<br>Explica lo que concluyes.</p>
+    </div>
+
+    <small class="copyright">MATEMÁTICAS II · DATOS Y RAZONAMIENTO</small>
+  </footer>
+</body>
+</html>

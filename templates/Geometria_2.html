@@ -1,0 +1,343 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Geometría II | Matemáticas de Preparatoria</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/Geometria_2.css') }}">
+  <script src="{{ url_for('static', filename='js/Geometria_2.js') }}" defer></script>
+</head>
+<body>
+  <header class="encabezado" id="inicio">
+    <a class="marca" href="#inicio">
+      <span class="sello">G2</span>
+      <span>MATEMÁTICAS <strong>II</strong>
+        <small>GEOMETRÍA ANALÍTICA · SEGUNDO AÑO</small>
+      </span>
+    </a>
+
+    <nav aria-label="Navegación principal">
+      <a href="#conceptos">Conceptos</a>
+      <a href="#ejemplo">Ejemplo</a>
+      <a href="#practica">Práctica</a>
+    </nav>
+
+    <a class="boton-nav" href="#practica">Practicar ↗</a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-texto">
+        <p class="etiqueta">MATEMÁTICAS II <span>·</span> SEGUNDO AÑO DE PREPARATORIA</p>
+        <h1>Encuentra la<br>geometría en<br><em>el plano.</em></h1>
+        <p class="bajada">
+          Usa coordenadas y fórmulas para describir puntos, rectas
+          y distancias en el plano cartesiano.
+        </p>
+        <a class="boton boton-rojo" href="#conceptos">
+          Empezar la lección <span>→</span>
+        </a>
+        <a class="boton boton-rojo" href="{{ url_for('matematicas_2parcial') }}">
+          Volver a secciones <span>→</span>
+        </a>
+        <p class="hero-nota">GEOMETRÍA ANALÍTICA <i></i> PUNTOS, RECTAS Y DISTANCIAS</p>
+      </div>
+
+      <div class="hero-visual" aria-label="Plano cartesiano decorativo">
+        <div class="orbita"></div>
+        <div class="plano">
+          <span class="eje eje-x"></span>
+          <span class="eje eje-y"></span>
+          <span class="recta-plano"></span>
+          <span class="punto punto-a">A</span>
+          <span class="punto punto-b">B</span>
+        </div>
+        <span class="simbolo simbolo-m">m</span>
+        <span class="simbolo simbolo-x">x, y</span>
+        <p>COORDENADAS · RELACIONES · REPRESENTACIÓN</p>
+      </div>
+    </section>
+
+    <section class="resumen">
+      <div>
+        <p class="eyebrow">PROPÓSITO DEL TEMA</p>
+        <h2>Describe figuras<br>con <em>coordenadas.</em></h2>
+      </div>
+
+      <p class="resumen-texto">
+        Aprenderás a calcular la pendiente de una recta, hallar la distancia
+        entre dos puntos, encontrar el punto medio y representar rectas
+        mediante ecuaciones. También observarás cómo cambia una recta
+        según su pendiente.
+      </p>
+
+      <div class="meta">
+        <span>✦</span>
+        <p><b>Meta</b><small>Calcular e interpretar</small></p>
+      </div>
+    </section>
+
+    <section class="contenido" id="conceptos">
+      <div class="bloque-intro">
+        <p class="eyebrow">INFORMACIÓN NECESARIA</p>
+        <h2>El plano y<br><em>sus relaciones.</em></h2>
+        <p>
+          Ubica los puntos, reconoce qué datos tienes y selecciona
+          la fórmula adecuada.
+        </p>
+      </div>
+
+      <div class="conceptos">
+        <article class="concepto">
+          <span class="concepto-numero">01</span>
+          <div class="icono">m</div>
+          <h3>Pendiente</h3>
+          <p>
+            Indica cuánto cambia y cuando x aumenta. Una pendiente positiva
+            sube de izquierda a derecha; una negativa baja.
+          </p>
+          <div class="ejemplo">Fórmula: <b>m = (y₂ − y₁) ÷ (x₂ − x₁)</b></div>
+        </article>
+
+        <article class="concepto">
+          <span class="concepto-numero">02</span>
+          <div class="icono">↔</div>
+          <h3>Distancia entre puntos</h3>
+          <p>
+            Calcula la longitud del segmento que une dos puntos del plano.
+            Se obtiene usando el teorema de Pitágoras.
+          </p>
+          <div class="ejemplo">
+            Fórmula: <b>d = √[(x₂ − x₁)² + (y₂ − y₁)²]</b>
+          </div>
+        </article>
+
+        <article class="concepto">
+          <span class="concepto-numero">03</span>
+          <div class="icono">M</div>
+          <h3>Punto medio</h3>
+          <p>
+            Es el punto que queda exactamente a la mitad entre dos extremos.
+            Se promedian las coordenadas x y las coordenadas y.
+          </p>
+          <div class="ejemplo">
+            Fórmula: <b>M = ((x₁ + x₂) ÷ 2, (y₁ + y₂) ÷ 2)</b>
+          </div>
+        </article>
+
+        <article class="concepto">
+          <span class="concepto-numero">04</span>
+          <div class="icono">y=</div>
+          <h3>Ecuación de una recta</h3>
+          <p>
+            La forma y = mx + b representa una recta. La letra m indica
+            su pendiente y b dónde cruza el eje y.
+          </p>
+          <div class="ejemplo"><b>y = mx + b</b></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="formulas">
+      <div>
+        <p class="eyebrow">¿QUÉ SE OCUPA PARA RESOLVER?</p>
+        <h2>Elige la fórmula según <em>lo que buscas.</em></h2>
+      </div>
+
+      <div class="formulas-grid">
+        <article>
+          <span>BUSCAS LA INCLINACIÓN</span>
+          <b>Pendiente</b>
+          <p>Resta las coordenadas y₂ − y₁ y divide entre x₂ − x₁.</p>
+        </article>
+        <article>
+          <span>BUSCAS LA LONGITUD</span>
+          <b>Distancia</b>
+          <p>Eleva al cuadrado las diferencias, súmalas y saca la raíz.</p>
+        </article>
+        <article>
+          <span>BUSCAS EL CENTRO</span>
+          <b>Punto medio</b>
+          <p>Suma las coordenadas del mismo tipo y divide entre dos.</p>
+        </article>
+        <article>
+          <span>BUSCAS UN VALOR DE y</span>
+          <b>Ecuación de la recta</b>
+          <p>Sustituye x, multiplica por la pendiente y suma b.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="ejemplo-resuelto" id="ejemplo">
+      <div class="ejemplo-intro">
+        <p class="eyebrow">EJEMPLO PASO A PASO</p>
+        <h2>Analicemos dos<br><em>puntos.</em></h2>
+        <p>
+          Encuentra la pendiente y la distancia entre A(1, 2) y B(5, 5).
+        </p>
+      </div>
+
+      <div class="solucion">
+        <div class="paso">
+          <span>01</span>
+          <p>Calcula las diferencias:<br><b>y₂ − y₁ = 5 − 2 = 3</b> y <b>x₂ − x₁ = 5 − 1 = 4</b>.</p>
+        </div>
+        <div class="paso">
+          <span>02</span>
+          <p>Pendiente:<br><b>m = 3 ÷ 4 = 0.75</b>.</p>
+        </div>
+        <div class="paso">
+          <span>03</span>
+          <p>Distancia:<br><b>d = √(4² + 3²) = √25 = 5</b>.</p>
+        </div>
+        <div class="respuesta-ejemplo">
+          <small>RESULTADOS</small>
+          <strong>Pendiente: 0.75 · Distancia: 5 unidades</strong>
+        </div>
+      </div>
+    </section>
+
+    <section class="contenido">
+      <div class="bloque-intro">
+        <p class="eyebrow">OTRAS RELACIONES</p>
+        <h2>Compara<br><em>las pendientes.</em></h2>
+        <p>
+          La pendiente también permite reconocer cuándo dos rectas
+          tienen la misma dirección o forman un ángulo recto.
+        </p>
+      </div>
+
+      <div class="conceptos">
+        <article class="concepto">
+          <span class="concepto-numero">05</span>
+          <div class="icono">∥</div>
+          <h3>Rectas paralelas</h3>
+          <p>
+            En el plano, dos rectas paralelas tienen la misma pendiente
+            y no se cruzan.
+          </p>
+          <div class="ejemplo">Ejemplo: <b>m₁ = 2</b> y <b>m₂ = 2</b></div>
+        </article>
+
+        <article class="concepto">
+          <span class="concepto-numero">06</span>
+          <div class="icono">⊥</div>
+          <h3>Rectas perpendiculares</h3>
+          <p>
+            Dos rectas perpendiculares se cruzan formando un ángulo de 90°.
+            Sus pendientes son recíprocos con signo opuesto.
+          </p>
+          <div class="ejemplo">Ejemplo: <b>m₁ = 2</b> y <b>m₂ = −½</b></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="practica" id="practica">
+      <div class="practica-cabecera">
+        <p class="eyebrow">PRÁCTICA INTERACTIVA</p>
+        <h2>Resuelve aquí mismo.</h2>
+        <p>
+          Escribe el valor numérico y presiona “Revisar”.
+          Usa “Nuevo ejercicio” para recibir otro problema.
+        </p>
+      </div>
+
+      <div class="panel-reto" aria-live="polite">
+        <div class="reto-topline">
+          <span class="reto-etiqueta">RETO DE GEOMETRÍA ANALÍTICA</span>
+          <span id="reto-numero">Reto 1</span>
+        </div>
+
+        <p class="tipo-reto" id="tipo-reto"></p>
+        <h3 id="pregunta">Cargando ejercicio…</h3>
+        <p class="instruccion" id="instruccion"></p>
+
+        <form id="formulario-reto">
+          <label for="respuesta">Tu respuesta</label>
+          <div class="campo-respuesta">
+            <input
+              id="respuesta"
+              name="respuesta"
+              type="text"
+              inputmode="decimal"
+              autocomplete="off"
+              placeholder="Escribe un número"
+              required
+            >
+            <span id="unidad-respuesta"></span>
+            <button class="boton boton-rojo" type="submit">Revisar</button>
+          </div>
+        </form>
+
+        <p id="resultado" class="resultado" aria-live="polite"></p>
+
+        <div class="acciones-reto">
+          <button id="ver-pasos" class="boton-texto" type="button">
+            Ver explicación paso a paso
+          </button>
+          <button id="nuevo-reto" class="boton-secundario" type="button">
+            Nuevo ejercicio ↻
+          </button>
+        </div>
+
+        <div id="explicacion-reto" class="explicacion-reto" hidden></div>
+
+        <p class="contador">
+          Ejercicios diferentes mostrados en este navegador: <b id="contador">0</b>
+        </p>
+      </div>
+
+      <p class="nota-practica">
+        El navegador guarda las preguntas mostradas para evitar repetirlas.
+        Si borras los datos guardados del sitio, el registro comienza de nuevo.
+      </p>
+    </section>
+
+    <section class="consejo">
+      <div class="nota-visual">
+        <div class="papel">
+          <span>RECUERDA</span>
+          <i></i><i></i><i></i>
+          <b>Escribe las coordenadas</b>
+        </div>
+        <span class="lapiz">✎</span>
+      </div>
+
+      <div class="consejo-texto">
+        <p class="eyebrow">UNA ESTRATEGIA ÚTIL</p>
+        <h2>Dibuja el plano<br>y revisa <em>los datos.</em></h2>
+        <blockquote>
+          Ordena las coordenadas como (x, y), sustituye con cuidado
+          y comprueba que el resultado tenga sentido en el plano.
+        </blockquote>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div>
+      <a class="marca" href="#inicio">
+        <span class="sello">G2</span>
+        <span>MATEMÁTICAS <strong>II</strong>
+          <small>GEOMETRÍA ANALÍTICA · SEGUNDO AÑO</small>
+        </span>
+      </a>
+      <p>Segundo año de preparatoria<br>Geometría analítica</p>
+    </div>
+
+    <div class="footer-enlaces">
+      <b>EN ESTA PÁGINA</b>
+      <a href="#conceptos">Conceptos</a>
+      <a href="#ejemplo">Ejemplo explicado</a>
+      <a href="#practica">Práctica interactiva</a>
+    </div>
+
+    <div class="footer-nota">
+      <b>PARA RECORDAR</b>
+      <p>Ubica los puntos.<br>Explica la relación.</p>
+    </div>
+
+    <small class="copyright">MATEMÁTICAS II · GEOMETRÍA ANALÍTICA</small>
+  </footer>
+</body>
+</html>

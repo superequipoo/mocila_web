@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lengua y Comunicación | 1.º de Secundaria</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/español_1año.css') }}">
+</head>
+<body>
+  <header class="encabezado" id="inicio">
+    <a class="marca" href="#inicio">
+      <span class="sello">LC</span>
+      <span>MI CUADERNO <strong>DE PALABRAS</strong>
+        <small>LEER · ESCRIBIR · COMPARTIR</small>
+      </span>
+    </a>
+
+    <nav aria-label="Navegación principal">
+      <a href="#temas">Temas</a>
+      <a href="#lectura">Lectura</a>
+      <a href="#ruta">Mi recorrido</a>
+    </nav>
+
+    <a class="boton-nav" href="#temas">¡Vamos! ↗</a>
+  </header>
+
+  <main>
+    <section class="portada">
+      <div class="texto-portada">
+        <p class="etiqueta">1.º DE SECUNDARIA · LENGUA Y COMUNICACIÓN</p>
+        <h1>Lee, imagina<br>y encuentra<br><em>tu propia voz.</em></h1>
+        <p class="descripcion">
+          Explora historias, juega con las palabras y comparte todo lo que
+          tienes por decir.
+        </p>
+        <a class="boton rojo" href="#temas">Conocer los temas <span>→</span></a>
+         <a class="boton rojo" href="{{ url_for('lengua')}}">Volver a secciones <span>→</span></a>
+        <p class="nota-portada">✦ Cada palabra puede abrir una nueva idea.</p>
+      </div>
+
+      <div class="ilustracion" aria-label="Ilustración decorativa de cuadernos y libros">
+        <div class="circulo circulo-grande"></div>
+        <div class="circulo circulo-pequeno"></div>
+        <div class="libros">
+          <div class="libro libro-uno"></div>
+          <div class="libro libro-dos"></div>
+          <div class="libro libro-tres"></div>
+        </div>
+        <div class="cuaderno">
+          <span class="espiral">••••••</span>
+          <span class="renglon"></span>
+          <span class="renglon"></span>
+          <span class="renglon corto"></span>
+          <span class="garabato">✎</span>
+        </div>
+        <span class="estrella estrella-uno">✦</span>
+        <span class="estrella estrella-dos">✧</span>
+        <p>UN LUGAR PARA TUS IDEAS</p>
+      </div>
+
+      <div class="pie-portada">
+        <span>01 / 03</span><span class="linea"></span>
+        <span>¡EMPIEZA A EXPLORAR!</span>
+      </div>
+    </section>
+
+    <section class="temas" id="temas">
+      <div class="introduccion">
+        <p class="subtitulo">¿QUÉ VAMOS A DESCUBRIR?</p>
+        <h2>Palabras para<br><em>muchas aventuras.</em></h2>
+        <p>
+          Practica cómo comprender lo que lees, escribir tus ideas y
+          conversar con otras personas.
+        </p>
+        <a class="enlace" href="#ruta">VER MI RECORRIDO →</a>
+      </div>
+
+      <div class="tarjetas">
+        <article class="tarjeta">
+          <div class="imagen-tarjeta lectura"><span>01</span><b>📖</b></div>
+          <div class="contenido-tarjeta">
+            <p class="categoria">LECTURA</p>
+            <h3>Historias que atrapan</h3>
+            <p>Conoce personajes, lugares y aventuras en cuentos y relatos.</p>
+            <a href="#lectura">Ver más <span>↗</span></a>
+          </div>
+        </article>
+
+        <article class="tarjeta">
+          <div class="imagen-tarjeta escritura"><span>02</span><b>✍</b></div>
+          <div class="contenido-tarjeta">
+            <p class="categoria">ESCRITURA</p>
+            <h3>Ideas en el papel</h3>
+            <p>Escribe textos propios y descubre cómo ordenarlos y mejorarlos.</p>
+            <a href="#ruta">Ver más <span>↗</span></a>
+          </div>
+        </article>
+
+        <article class="tarjeta">
+          <div class="imagen-tarjeta hablar"><span>03</span><b>💬</b></div>
+          <div class="contenido-tarjeta">
+            <p class="categoria">CONVERSACIÓN</p>
+            <h3>Hablar y escuchar</h3>
+            <p>Comparte tus ideas y escucha con atención a los demás.</p>
+            <a href="#ruta">Ver más <span>↗</span></a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="lectura-destacada" id="lectura">
+      <div class="ilustracion-lectura">
+        <span class="luna">☾</span>
+        <span class="arbol">♣</span>
+        <p class="texto-imagen">Una historia<br>puede llevarte<br>muy lejos.</p>
+        <small>LECTURA DE LA UNIDAD</small>
+      </div>
+
+      <div class="contenido-lectura">
+        <p class="subtitulo">LEAMOS JUNTOS</p>
+        <h2>La aventura<br>de los <em>cuentos</em></h2>
+        <p>
+          En cada cuento hay personajes, lugares y situaciones por descubrir.
+          Lee con atención y encuentra las pistas que dejó quien lo escribió.
+        </p>
+        <a class="boton oscuro" href="#ruta">Explorar la lectura →</a>
+
+        <div class="datos">
+          <span>UNIDAD 01</span>
+          <span>CUENTOS Y RELATOS</span>
+          <span>3 ACTIVIDADES</span>
+        </div>
+      </div>
+
+      <div class="mini-pasos">
+        <div><span>👀</span><b>Observa</b><small>¿Quiénes aparecen?</small></div>
+        <div><span>💡</span><b>Imagina</b><small>¿Qué podría pasar?</small></div>
+        <div><span>📝</span><b>Escribe</b><small>Inventa otro final</small></div>
+      </div>
+    </section>
+
+    <section class="ruta" id="ruta">
+      <div class="ruta-titulo">
+        <p class="subtitulo">MI RECORRIDO</p>
+        <h2>Paso a paso,<br><em>¡voy aprendiendo!</em></h2>
+      </div>
+
+      <div class="pasos-ruta">
+        <article>
+          <span>01</span>
+          <h3>Leo</h3>
+          <p>Descubro cuentos, poemas y otros textos.</p>
+        </article>
+        <article>
+          <span>02</span>
+          <h3>Pienso</h3>
+          <p>Encuentro ideas y hago preguntas.</p>
+        </article>
+        <article>
+          <span>03</span>
+          <h3>Escribo</h3>
+          <p>Creo mis propios textos e historias.</p>
+        </article>
+        <article>
+          <span>04</span>
+          <h3>Comparto</h3>
+          <p>Presento mis ideas y escucho a los demás.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="consejo">
+      <div class="dibujo-consejo">
+        <div class="hojita">
+          <span>MI IDEA</span>
+          <i></i><i></i><i></i>
+          <b>✦</b>
+        </div>
+        <span class="lapiz">✎</span>
+      </div>
+
+      <div class="texto-consejo">
+        <p class="subtitulo">UN CONSEJO PARA TI</p>
+        <h2>Tu imaginación<br>es una gran <em>compañera.</em></h2>
+        <blockquote>
+          “No hay una sola forma de contar una historia. ¡Prueba la tuya!”
+        </blockquote>
+        <p class="firma">✦ TU CUADERNO DE PALABRAS</p>
+      </div>
+    </section>
+
+    <section class="invitacion">
+      <div>
+        <p class="subtitulo">¿LISTO PARA EMPEZAR?</p>
+        <h2>Abre tu cuaderno.<br><em>¡Tu próxima idea te espera!</em></h2>
+      </div>
+      <a class="boton rojo" href="#temas">¡Empezar! →</a>
+      <span class="adorno">✳</span>
+    </section>
+  </main>
+
+  <footer>
+    <div>
+      <a class="marca" href="#inicio">
+        <span class="sello">LC</span>
+        <span>MI CUADERNO <strong>DE PALABRAS</strong>
+          <small>LEER · ESCRIBIR · COMPARTIR</small>
+        </span>
+      </a>
+      <p>Lengua y Comunicación<br>1.º de secundaria</p>
+    </div>
+
+    <div class="enlaces-pie">
+      <strong>EXPLORA</strong>
+      <a href="#temas">Temas</a>
+      <a href="#lectura">Lectura destacada</a>
+      <a href="#ruta">Mi recorrido</a>
+    </div>
+
+    <div class="recuerda">
+      <strong>RECUERDA</strong>
+      <p>Leer, imaginar y compartir<br>también es aprender.</p>
+    </div>
+
+    <small class="copyright">© 2026 · MI CUADERNO DE PALABRAS</small>
+  </footer>
+</body>
+</html>

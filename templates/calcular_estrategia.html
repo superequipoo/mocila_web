@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Calcular con estrategia | Matemáticas</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/calcular_estrategia.css') }}">
+  <script src="{{ url_for('static', filename='js/calcular_estrategia.js') }}" defer></script>
+</head>
+<body>
+  <header class="encabezado" id="inicio">
+    <a class="marca" href="#inicio">
+      <span class="sello">M2</span>
+      <span>MATEMÁTICAS
+        <small>SEGUNDO DE SECUNDARIA · NÚMEROS</small>
+      </span>
+    </a>
+
+    <nav aria-label="Navegación principal">
+      <a href="#temas">Aprender</a>
+      <a href="#ejemplo">Ejemplo</a>
+      <a href="#practica">Practicar</a>
+    </nav>
+
+    <a class="boton-nav" href="#practica">Practicar ↗</a>
+  </header>
+
+  <main>
+    <section class="portada">
+      <p class="etiqueta">SEGUNDO DE SECUNDARIA · NÚMEROS Y OPERACIONES</p>
+      <h1>Calcular con<br><em>estrategia</em></h1>
+      <p class="introduccion">
+        Resuelve operaciones y compara distintas formas de llegar al resultado.
+        Entender los pasos te ayuda a calcular con más seguridad.
+      </p>
+      <a class="boton" href="#temas">Explorar el tema <span>→</span></a>
+        <a class="boton" href="{{ url_for('matematicas_2año') }}">
+          Volver a secciones <span>→</span>
+        </a>
+      <div class="datos-portada">
+        <span>FRACCIONES</span>
+        <span>OPERACIONES</span>
+        <span>PORCENTAJES</span>
+      </div>
+    </section>
+
+    <section class="seccion" id="temas">
+      <div class="titulo-seccion">
+        <p class="etiqueta">01 · CONCEPTOS CLAVE</p>
+        <h2>Elige una buena estrategia</h2>
+        <p>Lee la operación, identifica qué necesitas y resuelve paso a paso.</p>
+      </div>
+
+      <div class="tarjetas">
+        <article class="tarjeta">
+          <div class="ilustracion ilustracion-fracciones">
+            <span>⅔ + ½</span>
+            <small>01</small>
+          </div>
+          <div class="tarjeta-contenido">
+            <p class="categoria">FRACCIONES</p>
+            <h3>Busca partes iguales</h3>
+            <p>
+              Para sumar fracciones, primero revisa sus denominadores.
+            </p>
+            <details>
+              <summary>Ver más <span>↗</span></summary>
+              <p>
+                Si los denominadores son distintos, conviértelas en
+                fracciones equivalentes con el mismo denominador.
+                Después suma los numeradores.
+              </p>
+            </details>
+          </div>
+        </article>
+
+        <article class="tarjeta">
+          <div class="ilustracion ilustracion-signos">
+            <span>−8 + 5</span>
+            <small>02</small>
+          </div>
+          <div class="tarjeta-contenido">
+            <p class="categoria">NÚMEROS CON SIGNO</p>
+            <h3>Observa los signos</h3>
+            <p>
+              Los números positivos y negativos representan valores
+              a distintos lados del cero.
+            </p>
+            <details>
+              <summary>Ver más <span>↗</span></summary>
+              <p>
+                Si sumas números con signos distintos, resta sus valores
+                y conserva el signo del que tiene mayor valor absoluto.
+                Por ejemplo: −8 + 5 = −3.
+              </p>
+            </details>
+          </div>
+        </article>
+
+        <article class="tarjeta">
+          <div class="ilustracion ilustracion-decimales">
+            <span>25%</span>
+            <small>03</small>
+          </div>
+          <div class="tarjeta-contenido">
+            <p class="categoria">PORCENTAJES</p>
+            <h3>Piensa en partes de 100</h3>
+            <p>
+              Un porcentaje indica cuántas partes se toman de cada 100.
+            </p>
+            <details>
+              <summary>Ver más <span>↗</span></summary>
+              <p>
+                25% significa 25 de cada 100, y equivale a ¼.
+                Para hallar un porcentaje, convierte el porcentaje
+                a decimal y multiplícalo por la cantidad.
+              </p>
+            </details>
+          </div>
+        </article>
+
+        <article class="tarjeta">
+          <div class="ilustracion ilustracion-orden">
+            <span>( ) → × → +</span>
+            <small>04</small>
+          </div>
+          <div class="tarjeta-contenido">
+            <p class="categoria">ORDEN DE OPERACIONES</p>
+            <h3>Resuelve en orden</h3>
+            <p>
+              Si una expresión tiene varias operaciones, no todas
+              se resuelven al mismo tiempo.
+            </p>
+            <details>
+              <summary>Ver más <span>↗</span></summary>
+              <p>
+                Primero resuelve paréntesis; después multiplicaciones
+                y divisiones; al final, sumas y restas.
+              </p>
+            </details>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="seccion seccion-clara" id="ejemplo">
+      <div class="titulo-seccion">
+        <p class="etiqueta">02 · EJEMPLO RESUELTO</p>
+        <h2>Sumemos dos fracciones</h2>
+      </div>
+
+      <div class="ejemplo">
+        <div>
+          <p class="categoria">DENOMINADORES DIFERENTES</p>
+          <h3>¿Cuánto es <span>⅔ + ½</span>?</h3>
+          <p>
+            Primero buscamos fracciones equivalentes con el mismo denominador.
+          </p>
+        </div>
+        <div class="pasos">
+          <p><b>01</b> Usamos 6 como denominador común.</p>
+          <p><b>02</b> Convertimos: ⅔ = ⁴⁄₆ y ½ = ³⁄₆.</p>
+          <p><b>03</b> Sumamos: ⁴⁄₆ + ³⁄₆ = ⁷⁄₆.</p>
+          <p class="resultado-ejemplo">
+            Resultado: <strong>1 ⅙</strong>.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion practica" id="practica">
+      <div class="titulo-seccion">
+        <p class="etiqueta">03 · PRÁCTICA</p>
+        <h2>Ahora te toca</h2>
+        <p>Resuelve el ejercicio y revisa la explicación.</p>
+      </div>
+
+      <div class="reto" aria-live="polite">
+        <div class="reto-cabecera">
+          <span id="numero-reto">EJERCICIO 01</span>
+          <button class="boton-texto" id="nuevo-reto" type="button">
+            Otro ejercicio ↻
+          </button>
+        </div>
+
+        <p id="tipo-reto" class="tipo-reto"></p>
+        <h3 id="pregunta" class="pregunta">Cargando ejercicio…</h3>
+        <p id="instruccion" class="instruccion"></p>
+
+        <form id="formulario">
+          <label for="respuesta">Tu respuesta</label>
+          <div class="campo-respuesta">
+            <input
+              id="respuesta"
+              name="respuesta"
+              type="number"
+              step="any"
+              inputmode="decimal"
+              required
+            >
+            <button class="boton" type="submit">Revisar</button>
+          </div>
+        </form>
+
+        <p id="resultado" class="resultado" aria-live="polite"></p>
+        <div id="explicacion" class="explicacion" hidden></div>
+      </div>
+
+      <p class="nota-practica">
+        El navegador recuerda los ejercicios que ya mostró para intentar
+        no repetirlos. Si borras los datos del sitio, el registro se reinicia.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <a class="marca" href="#inicio">AULA <span>MATEMÁTICA</span></a>
+    <p>Segundo de secundaria · Calcula, compara y explica.</p>
+  </footer>
+</body>
+</html>

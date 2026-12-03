@@ -1,0 +1,338 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Lección interactiva de geometría para Matemáticas I.">
+  <title>Geometría | Matemáticas I</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/geometria.css') }}">
+  <script src="{{ url_for('static', filename='js/geometria.js') }}" defer></script>
+</head>
+<body>
+  <header class="encabezado" id="inicio">
+    <a class="marca" href="#inicio">
+      <span class="sello">G1</span>
+      <span>MATEMÁTICAS <strong>I</strong>
+        <small>GEOMETRÍA · PRIMER AÑO DE PREPARATORIA</small>
+      </span>
+    </a>
+
+    <nav aria-label="Navegación principal">
+      <a href="#conceptos">Conceptos</a>
+      <a href="#ejemplo">Ejemplo</a>
+      <a href="#practica">Práctica</a>
+    </nav>
+
+    <a class="boton-nav" href="#practica">Practicar ↗</a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-texto">
+        <p class="etiqueta">MATEMÁTICAS I <span>·</span> GEOMETRÍA</p>
+        <h1>Observa las formas.<br>Descubre sus<br><em>relaciones.</em></h1>
+        <p class="bajada">
+          Aprende a calcular ángulos, áreas y distancias, y a explicar
+          cómo llegas a tus respuestas.
+        </p>
+        <a class="boton boton-rojo" href="#conceptos">
+          Empezar la lección <span>→</span>
+        </a>
+        <a class="boton boton-rojo" href="{{ url_for('matematicas_1parcial') }}">
+          Volver a secciones <span>→</span>
+        </a>
+        <p class="hero-nota">TEMA 03 <i></i> FIGURAS, MEDIDAS Y RAZONAMIENTO</p>
+      </div>
+
+      <div class="hero-visual" aria-label="Figuras y símbolos geométricos">
+        <div class="orbita"></div>
+        <div class="figura circulo">○</div>
+        <div class="figura triangulo">△</div>
+        <div class="figura cuadrado">□</div>
+        <span class="simbolo simbolo-pi">π</span>
+        <span class="simbolo simbolo-angulo">∠</span>
+        <p class="visual-caption">FIGURAS · MEDIDAS · RAZONAMIENTO</p>
+      </div>
+    </section>
+
+    <section class="resumen">
+      <div>
+        <p class="eyebrow">PROPÓSITO DEL TEMA</p>
+        <h2>Describe formas<br>con <em>medidas.</em></h2>
+      </div>
+
+      <p class="resumen-texto">
+        Aprenderás a usar propiedades geométricas y fórmulas para encontrar
+        ángulos, calcular áreas y determinar distancias. También practicarás
+        cómo organizar los datos y revisar si tus resultados son razonables.
+      </p>
+
+      <div class="meta">
+        <span>✦</span>
+        <p><b>Meta</b><small>Resolver y explicar</small></p>
+      </div>
+    </section>
+
+    <section class="contenido" id="conceptos">
+      <div class="bloque-intro">
+        <p class="eyebrow">INFORMACIÓN NECESARIA</p>
+        <h2>Ideas para<br><em>resolver.</em></h2>
+        <p>
+          Identifica los datos, haz un dibujo y selecciona la propiedad
+          o fórmula que corresponde.
+        </p>
+      </div>
+
+      <div class="conceptos">
+        <article class="concepto">
+          <span class="concepto-numero">01</span>
+          <div class="icono">∠</div>
+          <h3>Ángulos de un triángulo</h3>
+          <p>
+            La suma de los tres ángulos interiores de cualquier triángulo
+            siempre es 180°.
+          </p>
+          <div class="ejemplo">Regla: <b>A + B + C = 180°</b></div>
+        </article>
+
+        <article class="concepto">
+          <span class="concepto-numero">02</span>
+          <div class="icono">△</div>
+          <h3>Área de un triángulo</h3>
+          <p>
+            Multiplica la base por la altura perpendicular y divide
+            el resultado entre dos. El área se expresa en unidades cuadradas.
+          </p>
+          <div class="ejemplo">Fórmula: <b>A = (b × h) ÷ 2</b></div>
+        </article>
+
+        <article class="concepto">
+          <span class="concepto-numero">03</span>
+          <div class="icono">√</div>
+          <h3>Teorema de Pitágoras</h3>
+          <p>
+            En un triángulo rectángulo, relaciona los catetos con la
+            hipotenusa, el lado más largo, opuesto al ángulo de 90°.
+          </p>
+          <div class="ejemplo">Fórmula: <b>a² + b² = c²</b></div>
+        </article>
+
+        <article class="concepto">
+          <span class="concepto-numero">04</span>
+          <div class="icono">↔</div>
+          <h3>Distancia en el plano</h3>
+          <p>
+            Las coordenadas de dos puntos permiten calcular qué tan lejos
+            están uno del otro. La distancia nunca es negativa.
+          </p>
+          <div class="ejemplo">
+            Fórmula: <b>d = √[(x₂ − x₁)² + (y₂ − y₁)²]</b>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="formulas">
+      <div class="formulas-cabecera">
+        <p class="eyebrow">¿QUÉ NECESITAS PARA RESOLVER?</p>
+        <h2>Elige la fórmula según <em>los datos.</em></h2>
+      </div>
+
+      <div class="formulas-grid">
+        <article>
+          <span>ÁNGULOS</span>
+          <b>Ángulos desconocidos</b>
+          <p>Resta de 180° los ángulos conocidos del triángulo.</p>
+        </article>
+        <article>
+          <span>ÁREA</span>
+          <b>Superficie triangular</b>
+          <p>Multiplica base por altura y divide entre 2.</p>
+        </article>
+        <article>
+          <span>TRIÁNGULO RECTÁNGULO</span>
+          <b>Lado desconocido</b>
+          <p>Usa a² + b² = c² y despeja el lado que buscas.</p>
+        </article>
+        <article>
+          <span>PLANO CARTESIANO</span>
+          <b>Distancia entre puntos</b>
+          <p>Resta las coordenadas, eleva al cuadrado, suma y saca raíz.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="ejemplo-resuelto" id="ejemplo">
+      <div class="ejemplo-intro">
+        <p class="eyebrow">EJEMPLO PASO A PASO</p>
+        <h2>Hallemos una<br><em>hipotenusa.</em></h2>
+        <p>
+          Un triángulo rectángulo tiene catetos de 6 cm y 8 cm.
+          ¿Cuánto mide la hipotenusa?
+        </p>
+      </div>
+
+      <div class="solucion">
+        <div class="paso">
+          <span>01</span>
+          <p>Escribe la fórmula:<br><b>a² + b² = c²</b></p>
+        </div>
+        <div class="paso">
+          <span>02</span>
+          <p>Sustituye los catetos:<br><b>6² + 8² = c²</b></p>
+        </div>
+        <div class="paso">
+          <span>03</span>
+          <p>Calcula y saca la raíz:<br><b>36 + 64 = 100; c = √100</b></p>
+        </div>
+        <div class="comprobacion">
+          <small>RESPUESTA</small>
+          <b>La hipotenusa mide 10 cm.</b>
+        </div>
+      </div>
+    </section>
+
+    <section class="contenido">
+      <div class="bloque-intro">
+        <p class="eyebrow">UNA PROPIEDAD MÁS</p>
+        <h2>Ángulos que<br><em>se complementan.</em></h2>
+        <p>
+          Las relaciones entre ángulos ayudan a encontrar medidas
+          que no aparecen directamente en un dibujo.
+        </p>
+      </div>
+
+      <div class="conceptos">
+        <article class="concepto">
+          <span class="concepto-numero">05</span>
+          <div class="icono">180°</div>
+          <h3>Ángulos suplementarios</h3>
+          <p>
+            Dos ángulos son suplementarios cuando juntos suman 180°.
+            Si conoces uno, puedes restarlo de 180° para hallar el otro.
+          </p>
+          <div class="ejemplo">Ejemplo: <b>125° + 55° = 180°</b></div>
+        </article>
+
+        <article class="concepto">
+          <span class="concepto-numero">06</span>
+          <div class="icono">cm²</div>
+          <h3>Revisa las unidades</h3>
+          <p>
+            Los ángulos se miden en grados, las longitudes en unidades
+            como centímetros y las áreas en unidades cuadradas.
+          </p>
+          <div class="ejemplo">Ejemplo: <b>área = 24 cm²</b></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="practica" id="practica">
+      <div class="practica-cabecera">
+        <p class="eyebrow">PRÁCTICA INTERACTIVA</p>
+        <h2>Resuelve aquí mismo.</h2>
+        <p>
+          Escribe tu respuesta y presiona “Revisar”. Selecciona “Nuevo ejercicio”
+          para recibir otro problema.
+        </p>
+      </div>
+
+      <div class="panel-reto" aria-live="polite">
+        <div class="reto-topline">
+          <span class="reto-etiqueta">RETO DE GEOMETRÍA</span>
+          <span id="reto-numero">Reto 1</span>
+        </div>
+
+        <p class="tipo-reto" id="tipo-reto"></p>
+        <h3 id="pregunta">Cargando ejercicio…</h3>
+        <p class="instruccion" id="instruccion"></p>
+
+        <form id="formulario-reto">
+          <label for="respuesta">Tu respuesta</label>
+          <div class="campo-respuesta">
+            <input
+              id="respuesta"
+              name="respuesta"
+              type="text"
+              inputmode="decimal"
+              autocomplete="off"
+              placeholder="Escribe aquí"
+              required
+            >
+            <span id="unidad-respuesta"></span>
+            <button class="boton boton-rojo" type="submit">Revisar</button>
+          </div>
+        </form>
+
+        <p id="resultado" class="resultado" aria-live="polite"></p>
+
+        <div class="acciones-reto">
+          <button id="ver-pasos" class="boton-texto" type="button">
+            Ver explicación paso a paso
+          </button>
+          <button id="nuevo-reto" class="boton-secundario" type="button">
+            Nuevo ejercicio ↻
+          </button>
+        </div>
+
+        <div id="explicacion-reto" class="explicacion-reto" hidden></div>
+
+        <p class="contador">
+          Ejercicios diferentes mostrados en este navegador: <b id="contador">0</b>
+        </p>
+      </div>
+
+      <p class="nota-practica">
+        El navegador guarda las preguntas mostradas para evitar repetirlas.
+        Si borras los datos guardados del sitio, el registro comienza de nuevo.
+      </p>
+    </section>
+
+    <section class="consejo">
+      <div class="nota-visual">
+        <div class="papel">
+          <span>RECUERDA</span>
+          <i></i><i></i><i></i>
+          <b>Dibuja y anota los datos</b>
+        </div>
+        <span class="lapiz">✎</span>
+      </div>
+
+      <div class="consejo-texto">
+        <p class="eyebrow">UNA ESTRATEGIA ÚTIL</p>
+        <h2>Identifica los datos<br>y elige la <em>fórmula.</em></h2>
+        <blockquote>
+          Haz un dibujo, escribe las medidas conocidas y comprueba que
+          tu respuesta tenga sentido.
+        </blockquote>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div>
+      <a class="marca" href="#inicio">
+        <span class="sello">G1</span>
+        <span>MATEMÁTICAS <strong>I</strong>
+          <small>GEOMETRÍA · FIGURAS · MEDIDAS</small>
+        </span>
+      </a>
+      <p>Geometría<br>Primer año de preparatoria</p>
+    </div>
+
+    <div class="footer-enlaces">
+      <b>EN ESTA PÁGINA</b>
+      <a href="#conceptos">Conceptos</a>
+      <a href="#ejemplo">Ejemplo explicado</a>
+      <a href="#practica">Práctica interactiva</a>
+    </div>
+
+    <div class="footer-nota">
+      <b>PARA RECORDAR</b>
+      <p>Representa con un dibujo.<br>Comprueba tus cálculos.</p>
+    </div>
+
+    <small class="copyright">MATEMÁTICAS I · GEOMETRÍA</small>
+  </footer>
+</body>
+</html>

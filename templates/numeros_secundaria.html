@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Números, operaciones y comparación para secundaria.">
+  <title>Números | Matemáticas de secundaria</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/numeros_secundaria.css') }}">
+  <script src="{{ url_for('static', filename='js/numeros_secundaria.js') }}" defer></script>
+</head>
+<body>
+  <header class="encabezado" id="inicio">
+    <a class="marca" href="#inicio">
+      <span class="sello">N</span>
+      <span>MATEMÁTICAS
+        <small>SECUNDARIA · NÚMEROS</small>
+      </span>
+    </a>
+
+    <nav aria-label="Navegación principal">
+      <a href="#temas">Temas</a>
+      <a href="#practica">Práctica</a>
+    </nav>
+    <a class="boton-nav" href="#practica">Practicar ↗</a>
+  </header>
+
+  <main>
+    <section class="portada">
+      <p class="etiqueta">EMPECEMOS POR EXPLORAR</p>
+      <h1>Números:<br><em>calcular y comparar</em></h1>
+      <p class="introduccion">
+        Los números sirven para contar, medir, comparar y resolver
+        situaciones de todos los días. Aquí practicarás cómo usarlos.
+      </p>
+      <a class="boton" href="#temas">Explorar el tema <span>→</span></a>
+        <a class="boton" href="{{ url_for('matematicas_1año') }}">
+          Volver a secciones <span>→</span>
+        </a>
+      <div class="datos-portada">
+        <span>OPERACIONES</span>
+        <span>FRACCIONES</span>
+        <span>COMPARACIONES</span>
+      </div>
+    </section>
+
+    <section class="seccion" id="temas">
+      <div class="titulo-seccion">
+        <p class="etiqueta">01 · CONCEPTOS CLAVE</p>
+        <h2>Formas de trabajar con números</h2>
+        <p>Elige una tarjeta para leer una explicación sencilla.</p>
+      </div>
+
+      <div class="tarjetas">
+        <article class="tarjeta">
+          <div class="ilustracion ilustracion-numeros">
+            <span>1 2 3</span>
+            <small>01</small>
+          </div>
+          <div class="tarjeta-contenido">
+            <p class="categoria">NÚMEROS</p>
+            <h3>Calcular y comparar</h3>
+            <p>
+              Explora cantidades, operaciones y distintas formas de calcular.
+            </p>
+            <details>
+              <summary>Ver más <span>↗</span></summary>
+              <p>
+                Puedes comparar dos números usando <strong>&gt;</strong>
+                (mayor que), <strong>&lt;</strong> (menor que) o
+                <strong>=</strong> (igual a). Por ejemplo, 8 &gt; 5.
+              </p>
+            </details>
+          </div>
+        </article>
+
+        <article class="tarjeta">
+          <div class="ilustracion ilustracion-fracciones">
+            <span>½ + ¼</span>
+            <small>02</small>
+          </div>
+          <div class="tarjeta-contenido">
+            <p class="categoria">FRACCIONES</p>
+            <h3>Partes de una cantidad</h3>
+            <p>
+              Una fracción muestra cuántas partes tomamos de un entero dividido.
+            </p>
+            <details>
+              <summary>Ver más <span>↗</span></summary>
+              <p>
+                En <strong>¾</strong>, el 4 dice en cuántas partes iguales
+                se dividió el entero y el 3 cuántas partes se toman.
+                Si los denominadores son iguales, suma o resta los numeradores.
+              </p>
+            </details>
+          </div>
+        </article>
+
+        <article class="tarjeta">
+          <div class="ilustracion ilustracion-signos">
+            <span>−  +  ×  ÷</span>
+            <small>03</small>
+          </div>
+          <div class="tarjeta-contenido">
+            <p class="categoria">OPERACIONES</p>
+            <h3>Respeta el orden</h3>
+            <p>
+              Cuando hay varias operaciones, resolverlas en orden ayuda
+              a obtener el resultado correcto.
+            </p>
+            <details>
+              <summary>Ver más <span>↗</span></summary>
+              <p>
+                Primero resuelve paréntesis; después multiplicaciones
+                y divisiones; al final, sumas y restas.
+                Si tienen la misma prioridad, avanza de izquierda a derecha.
+              </p>
+            </details>
+          </div>
+        </article>
+
+        <article class="tarjeta">
+          <div class="ilustracion ilustracion-decimales">
+            <span>0.5 = ½</span>
+            <small>04</small>
+          </div>
+          <div class="tarjeta-contenido">
+            <p class="categoria">DECIMALES Y PORCENTAJES</p>
+            <h3>La misma cantidad</h3>
+            <p>
+              Una cantidad puede escribirse como fracción, decimal
+              o porcentaje.
+            </p>
+            <details>
+              <summary>Ver más <span>↗</span></summary>
+              <p>
+                Por ejemplo, <strong>½ = 0.5 = 50%</strong>.
+                Para convertir un decimal a porcentaje, multiplícalo por 100.
+              </p>
+            </details>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="seccion seccion-clara">
+      <div class="titulo-seccion">
+        <p class="etiqueta">02 · UN EJEMPLO</p>
+        <h2>Resolvamos paso a paso</h2>
+      </div>
+
+      <div class="ejemplo">
+        <div>
+          <p class="categoria">ORDEN DE OPERACIONES</p>
+          <h3>¿Cuánto es <span>6 + 2 × 4</span>?</h3>
+          <p>
+            Primero hacemos la multiplicación y después la suma.
+          </p>
+        </div>
+        <div class="pasos">
+          <p><b>01</b> Multiplica: 2 × 4 = 8.</p>
+          <p><b>02</b> Suma: 6 + 8 = 14.</p>
+          <p class="resultado-ejemplo">La respuesta es <strong>14</strong>.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion practica" id="practica">
+      <div class="titulo-seccion">
+        <p class="etiqueta">03 · PRACTICA</p>
+        <h2>Ahora te toca</h2>
+        <p>Escribe tu respuesta y comprueba cómo te fue.</p>
+      </div>
+
+      <div class="reto" aria-live="polite">
+        <div class="reto-cabecera">
+          <span id="numero-reto">EJERCICIO 01</span>
+          <button class="boton-texto" id="nuevo-reto" type="button">
+            Otro ejercicio ↻
+          </button>
+        </div>
+
+        <p id="tipo-reto" class="tipo-reto"></p>
+        <h3 id="pregunta" class="pregunta">Cargando ejercicio…</h3>
+        <p id="instruccion" class="instruccion"></p>
+
+        <form id="formulario">
+          <label for="respuesta">Tu respuesta</label>
+          <div class="campo-respuesta">
+            <input
+              id="respuesta"
+              name="respuesta"
+              type="number"
+              step="any"
+              inputmode="decimal"
+              required
+            >
+            <button class="boton" type="submit">Revisar</button>
+          </div>
+        </form>
+
+        <p id="resultado" class="resultado" aria-live="polite"></p>
+        <div id="explicacion" class="explicacion" hidden></div>
+      </div>
+
+      <p class="nota-practica">
+        El navegador recuerda los ejercicios que ya mostró para intentar
+        no repetirlos. Si borras los datos del sitio, la lista se reinicia.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <a class="marca" href="#inicio">AULA <span>MATEMÁTICA</span></a>
+    <p>Matemáticas de secundaria · Aprende practicando.</p>
+  </footer>
+</body>
+</html>                            

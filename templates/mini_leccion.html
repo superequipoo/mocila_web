@@ -1,0 +1,294 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Patrones y relaciones | Matemáticas I</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/mini_leccion.css') }}">
+  <script src="{{ url_for('static', filename='js/mini_leccion.js') }}" defer></script>
+</head>
+<body>
+  <header class="encabezado" id="inicio">
+    <a class="marca" href="#inicio">
+      <span class="sello">M1</span>
+      <span>MATEMÁTICAS <strong>I</strong>
+        <small>PRIMER PARCIAL · PATRONES Y RELACIONES</small>
+      </span>
+    </a>
+
+    <nav aria-label="Navegación principal">
+      <a href="#conceptos">Conceptos</a>
+      <a href="#ejemplo">Ejemplo</a>
+      <a href="#practica">Práctica</a>
+    </nav>
+
+    <a class="boton-nav" href="#practica">Practicar ↗</a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-texto">
+        <p class="etiqueta">MATEMÁTICAS I <span>·</span> PRIMER AÑO DE PREPARATORIA</p>
+        <h1>Descubre el patrón<br>y encuentra<br><em>la regla.</em></h1>
+        <p class="bajada">
+          Explora secuencias, reconoce qué cambia y usa reglas para encontrar
+          términos que todavía no aparecen.
+        </p>
+        <a class="boton boton-rojo" href="#conceptos">
+          Empezar la lección <span>→</span>
+        </a>
+                 <a class="boton boton-rojo" href="{{ url_for('matematicas_1parcial')}}">Volver a secciones <span>→</span></a>
+        <p class="hero-nota">TEMA 01 <i></i> SECUENCIAS Y RELACIONES</p>
+      </div>
+
+      <div class="hero-visual" aria-label="Secuencia numérica decorativa">
+        <div class="orbita"></div>
+        <div class="secuencia-hero">
+          <span>5</span><i>→</i><span>8</span><i>→</i><span>11</span>
+        </div>
+        <span class="decoracion decoracion-uno">+3</span>
+        <span class="decoracion decoracion-dos">aₙ</span>
+        <p>OBSERVA · COMPARA · GENERALIZA</p>
+      </div>
+    </section>
+
+    <section class="introduccion" id="conceptos">
+      <div>
+        <p class="eyebrow">¿QUÉ ES UN PATRÓN?</p>
+        <h2>Una regla que<br><em>se repite.</em></h2>
+      </div>
+
+      <p>
+        Un patrón es una regularidad que permite anticipar qué sigue.
+        Puede aparecer en una secuencia de números, figuras o situaciones.
+        Para descubrirlo, compara los términos y observa cómo cambian.
+      </p>
+
+      <div class="idea-clave">
+        <span>✦</span>
+        <p><b>Pregunta clave</b><br>¿Qué cambia de un término al siguiente?</p>
+      </div>
+    </section>
+
+    <section class="contenido">
+      <div class="bloque-intro">
+        <p class="eyebrow">INFORMACIÓN NECESARIA</p>
+        <h2>De los términos<br><em>a la regla.</em></h2>
+        <p>
+          Identifica la posición de cada término y encuentra la operación
+          que relaciona uno con otro.
+        </p>
+      </div>
+
+      <div class="conceptos">
+        <article class="concepto">
+          <span class="concepto-numero">01</span>
+          <div class="icono">1, 2, 3</div>
+          <h3>Secuencia</h3>
+          <p>
+            Es una lista ordenada de números o figuras. Cada elemento
+            se llama término.
+          </p>
+          <div class="ejemplo">Ejemplo: <b>4, 7, 10, 13, …</b></div>
+        </article>
+
+        <article class="concepto">
+          <span class="concepto-numero">02</span>
+          <div class="icono">+3</div>
+          <h3>Diferencia común</h3>
+          <p>
+            En una secuencia aritmética, es la cantidad que se suma
+            para pasar de un término al siguiente.
+          </p>
+          <div class="ejemplo"><b>7 − 4 = 3</b> y <b>10 − 7 = 3</b></div>
+        </article>
+
+        <article class="concepto">
+          <span class="concepto-numero">03</span>
+          <div class="icono">×2</div>
+          <h3>Razón común</h3>
+          <p>
+            En una secuencia geométrica, es el número por el que se
+            multiplica cada término para obtener el siguiente.
+          </p>
+          <div class="ejemplo"><b>3, 6, 12, 24, …</b> se multiplica por 2.</div>
+        </article>
+
+        <article class="concepto">
+          <span class="concepto-numero">04</span>
+          <div class="icono">aₙ</div>
+          <h3>Regla general</h3>
+          <p>
+            Una expresión algebraica permite calcular un término usando
+            su posición, representada por n.
+          </p>
+          <div class="ejemplo">Para <b>4, 7, 10, …</b>: <b>aₙ = 3n + 1</b></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="reglas">
+      <div>
+        <p class="eyebrow">CÓMO ENCONTRAR LA REGLA</p>
+        <h2>Resuelve en <em>cuatro pasos.</em></h2>
+      </div>
+
+      <div class="reglas-grid">
+        <article>
+          <span>01</span>
+          <h3>Observa</h3>
+          <p>Escribe los términos en orden y comprueba sus posiciones.</p>
+        </article>
+        <article>
+          <span>02</span>
+          <h3>Compara</h3>
+          <p>Resta términos seguidos o revisa por cuánto se multiplica.</p>
+        </article>
+        <article>
+          <span>03</span>
+          <h3>Describe</h3>
+          <p>Explica la regularidad con palabras antes de escribir una fórmula.</p>
+        </article>
+        <article>
+          <span>04</span>
+          <h3>Comprueba</h3>
+          <p>Usa tu regla con varios términos para verificar que funciona.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="ejemplo-resuelto" id="ejemplo">
+      <div class="ejemplo-intro">
+        <p class="eyebrow">EJEMPLO PASO A PASO</p>
+        <h2>Encuentra el término<br><em>en la posición 6.</em></h2>
+        <p>Usaremos la secuencia <strong>5, 8, 11, 14, …</strong></p>
+      </div>
+
+      <div class="solucion">
+        <div class="paso">
+          <span>01</span>
+          <p>Compara los términos: cada uno aumenta en <b>3</b>.</p>
+        </div>
+        <div class="paso">
+          <span>02</span>
+          <p>Escribe una regla: <b>aₙ = 3n + 2</b>.</p>
+        </div>
+        <div class="paso">
+          <span>03</span>
+          <p>Sustituye n = 6: <b>a₆ = 3(6) + 2</b>.</p>
+        </div>
+        <div class="respuesta-ejemplo">
+          <small>RESULTADO</small>
+          <strong>a₆ = 20</strong>
+        </div>
+      </div>
+    </section>
+
+    <section class="practica" id="practica">
+      <div class="practica-cabecera">
+        <p class="eyebrow">PRÁCTICA INTERACTIVA</p>
+        <h2>Resuelve aquí mismo.</h2>
+        <p>
+          Escribe el número que falta y presiona “Revisar”.
+          Usa “Nuevo ejercicio” para generar otro reto.
+        </p>
+      </div>
+
+      <div class="panel-reto" aria-live="polite">
+        <div class="reto-topline">
+          <span class="reto-etiqueta">RETO DE PATRONES</span>
+          <span id="reto-numero">Reto 1</span>
+        </div>
+
+        <p class="tipo-reto" id="tipo-reto"></p>
+        <h3 id="pregunta">Cargando ejercicio…</h3>
+        <p class="instruccion" id="instruccion"></p>
+
+        <form id="formulario-reto">
+          <label for="respuesta">Tu respuesta</label>
+          <div class="campo-respuesta">
+            <input
+              id="respuesta"
+              name="respuesta"
+              type="text"
+              inputmode="decimal"
+              autocomplete="off"
+              placeholder="Escribe un número"
+              required
+            >
+            <button class="boton boton-rojo" type="submit">Revisar</button>
+          </div>
+        </form>
+
+        <p id="resultado" class="resultado" aria-live="polite"></p>
+
+        <div class="acciones-reto">
+          <button id="ver-pasos" class="boton-texto" type="button">
+            Ver explicación paso a paso
+          </button>
+          <button id="nuevo-reto" class="boton-secundario" type="button">
+            Nuevo ejercicio ↻
+          </button>
+        </div>
+
+        <div id="explicacion-reto" class="explicacion-reto" hidden></div>
+
+        <p class="contador">
+          Ejercicios generados en este navegador: <b id="contador">0</b>
+        </p>
+      </div>
+
+      <p class="nota-practica">
+        Los ejercicios cambian al pedir uno nuevo. El navegador recuerda
+        el número de reto para continuar la secuencia en la próxima visita.
+      </p>
+    </section>
+
+    <section class="consejo">
+      <div class="nota-visual">
+        <div class="papel">
+          <span>RECUERDA</span>
+          <i></i><i></i><i></i>
+          <b>Compara los términos</b>
+        </div>
+        <span class="lapiz">✎</span>
+      </div>
+
+      <div class="consejo-texto">
+        <p class="eyebrow">UNA ESTRATEGIA ÚTIL</p>
+        <h2>Encuentra la regla<br>y luego <em>compruébala.</em></h2>
+        <blockquote>
+          No te fijes solo en el último número: compara varios términos
+          para descubrir una regla que funcione en toda la secuencia.
+        </blockquote>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div>
+      <a class="marca" href="#inicio">
+        <span class="sello">M1</span>
+        <span>MATEMÁTICAS <strong>I</strong>
+          <small>SECUENCIAS · PATRONES · RELACIONES</small>
+        </span>
+      </a>
+      <p>Primer año de preparatoria<br>Primer parcial</p>
+    </div>
+
+    <div class="footer-enlaces">
+      <b>EN ESTA PÁGINA</b>
+      <a href="#conceptos">Conceptos</a>
+      <a href="#ejemplo">Ejemplo explicado</a>
+      <a href="#practica">Práctica interactiva</a>
+    </div>
+
+    <div class="footer-nota">
+      <b>PARA RECORDAR</b>
+      <p>Observa con atención.<br>Comprueba tu regla.</p>
+    </div>
+
+    <small class="copyright">MATEMÁTICAS I · PATRONES Y RELACIONES</small>
+  </footer>
+</body>
+</html>

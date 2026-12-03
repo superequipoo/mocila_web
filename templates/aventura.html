@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Aventura | Mundo del Saber</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/aventura.css') }}">
+
+</head>
+
+<body>
+
+    <!-- ENCABEZADO -->
+    <header class="navbar">
+
+        <a href="{{ url_for('tiposlectura') }}" class="marca">
+            <span class="marca-icono">✦</span>
+
+            <div>
+                <strong>MUNDO DEL SABER</strong>
+                <small>COLECCIÓN DE LECTURAS</small>
+            </div>
+        </a>
+
+        <a href="{{ url_for('tiposlectura') }}" class="btn-libro">
+            ← Volver a lecturas
+        </a>
+
+    </header>
+
+
+    <!-- PORTADA -->
+    <section class="hero">
+
+        <div class="hero-text">
+
+            <span class="etiqueta">01 — GÉNERO LITERARIO</span>
+
+            <h1>
+                El secreto de la
+                <em>isla perdida</em>
+            </h1>
+
+            <p>
+                Una aventura comienza cuando un joven encuentra un antiguo
+                mapa que revela la ubicación de una isla desconocida.
+                Acompáñalo en un viaje lleno de desafíos, descubrimientos
+                y secretos que cambiarán su vida.
+            </p>
+
+            <div class="datos-libro">
+
+                <span>✦ Aventura</span>
+                <span>◷ 12 minutos</span>
+                <span>✧ Lectura original</span>
+
+            </div>
+
+        </div>
+
+
+        <div class="hero-imagen">
+
+            <div class="reloj">
+                <strong>12</strong>
+                <span>MIN</span>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- INFORMACIÓN -->
+    <section class="informacion">
+
+        <div class="titulo-seccion">
+
+            <span class="etiqueta">01 — SOBRE LA HISTORIA</span>
+
+            <h2>Un viaje hacia lo desconocido</h2>
+
+        </div>
+
+
+        <div class="informacion-grid">
+
+            <div class="informacion-texto">
+
+                <p>
+                    Las historias de aventura nos transportan a lugares
+                    sorprendentes donde los personajes deben superar
+                    obstáculos, tomar decisiones y descubrir cosas nuevas.
+                </p>
+
+                <p>
+                    En esta historia conoceremos a Daniel, un joven que
+                    encuentra un mapa antiguo perteneciente a su abuelo.
+                    Lo que parecía un simple recuerdo familiar se convierte
+                    en el comienzo de una expedición hacia una isla que
+                    no aparece en ningún mapa moderno.
+                </p>
+
+                <p>
+                    Durante su recorrido tendrá que demostrar valentía,
+                    inteligencia y perseverancia para descubrir el secreto
+                    que se esconde en aquel lugar.
+                </p>
+
+            </div>
+
+
+            <div class="ficha">
+
+                <span>FICHA DE LECTURA</span>
+
+                <div>
+                    <small>Género</small>
+                    <strong>Aventura</strong>
+                </div>
+
+                <div>
+                    <small>Personaje principal</small>
+                    <strong>Daniel</strong>
+                </div>
+
+                <div>
+                    <small>Escenario</small>
+                    <strong>Una isla misteriosa</strong>
+                </div>
+
+                <div>
+                    <small>Temas</small>
+                    <strong>Valentía y exploración</strong>
+                </div>
+
+                <div>
+                    <small>Duración</small>
+                    <strong>12 minutos</strong>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- LECTURA -->
+    <section class="lectura">
+
+        <div class="titulo-seccion">
+
+            <span class="etiqueta">02 — COMIENZA LA AVENTURA</span>
+
+            <h2>El secreto de la isla perdida</h2>
+
+            <p>
+                Lee con atención y descubre qué sucede durante esta
+                increíble expedición.
+            </p>
+
+        </div>
+
+
+        <div class="libro-contenedor">
+
+            <div class="libro-encabezado">
+
+                <span>COLECCIÓN DE AVENTURAS</span>
+
+                <span>LECTURA N.º 03</span>
+
+            </div>
+
+
+            <div class="texto-lectura">
+
+                <h3 class="capitulo">CAPÍTULO I</h3>
+
+                <h2>El mapa olvidado</h2>
+
+                <p>
+                    Daniel siempre había sentido curiosidad por las historias
+                    que su abuelo contaba sobre viajes y lugares desconocidos.
+                    Entre todas ellas, había una que mencionaba constantemente:
+                    la leyenda de una isla escondida en medio del océano.
+                </p>
+
+                <p>
+                    Una tarde, mientras limpiaba el viejo estudio de su abuelo,
+                    encontró una caja de madera debajo de un escritorio.
+                    Dentro había una brújula oxidada, algunas fotografías
+                    antiguas y un mapa amarillento.
+                </p>
+
+                <p>
+                    En una esquina del mapa aparecía una pequeña inscripción:
+                    «Quien encuentre esta isla descubrirá algo que el tiempo
+                    ha intentado ocultar».
+                </p>
+
+                <p>
+                    Daniel comprendió que aquel mapa podía conducirlo al lugar
+                    del que tanto había escuchado hablar.
+                </p>
+
+
+                <h3 class="capitulo">CAPÍTULO II</h3>
+
+                <h2>Rumbo al océano</h2>
+
+                <p>
+                    Después de preparar algunas provisiones, Daniel se embarcó
+                    junto con su amiga Lucía. Ambos estaban emocionados,
+                    aunque también sabían que el viaje no sería sencillo.
+                </p>
+
+                <p>
+                    Durante varios días navegaron siguiendo las indicaciones
+                    del mapa. El océano parecía interminable y las estrellas
+                    se convirtieron en su principal guía durante las noches.
+                </p>
+
+                <p>
+                    Una mañana, una fuerte tormenta los sorprendió.
+                    Las olas golpeaban la embarcación y el cielo se cubrió
+                    de nubes oscuras. A pesar del miedo, consiguieron
+                    mantener el rumbo.
+                </p>
+
+                <p>
+                    Cuando la tormenta terminó, una enorme silueta apareció
+                    a lo lejos. ¡Finalmente habían encontrado la isla!
+                </p>
+
+
+                <h3 class="capitulo">CAPÍTULO III</h3>
+
+                <h2>La selva escondida</h2>
+
+                <p>
+                    La isla estaba cubierta por una vegetación abundante.
+                    Árboles gigantescos, flores desconocidas y pequeños
+                    arroyos formaban un paisaje impresionante.
+                </p>
+
+                <p>
+                    Daniel y Lucía comenzaron a explorar siguiendo las
+                    marcas del mapa. En el camino encontraron huellas
+                    extrañas y antiguas construcciones de piedra.
+                </p>
+
+                <p>
+                    Después de caminar durante horas, llegaron a un puente
+                    natural formado por enormes raíces. Debajo se encontraba
+                    un río profundo que atravesaba toda la selva.
+                </p>
+
+                <p>
+                    Lucía descubrió una inscripción en una roca:
+                    «La verdadera recompensa pertenece a quienes
+                    no abandonan el camino».
+                </p>
+
+
+                <h3 class="capitulo">CAPÍTULO IV</h3>
+
+                <h2>El templo de piedra</h2>
+
+                <p>
+                    Al seguir las indicaciones, encontraron un antiguo templo
+                    cubierto de enredaderas. Su entrada estaba decorada con
+                    figuras de animales y símbolos que Daniel reconoció
+                    del mapa.
+                </p>
+
+                <p>
+                    En el interior había una gran sala con tres caminos
+                    diferentes. Cada uno tenía un símbolo: una estrella,
+                    una montaña y una ola.
+                </p>
+
+                <p>
+                    Daniel observó cuidadosamente el mapa y descubrió
+                    que la estrella señalaba el camino correcto.
+                    Al avanzar, encontraron una puerta de piedra.
+                </p>
+
+                <p>
+                    Entre los dos lograron abrirla y descubrieron una
+                    habitación llena de objetos antiguos, libros y
+                    herramientas de navegación.
+                </p>
+
+
+                <h3 class="capitulo">CAPÍTULO V</h3>
+
+                <h2>El verdadero tesoro</h2>
+
+                <p>
+                    En el centro de la habitación había un cofre de madera.
+                    Daniel lo abrió con cuidado, esperando encontrar monedas
+                    de oro y piedras preciosas.
+                </p>
+
+                <p>
+                    Sin embargo, dentro solamente había un diario antiguo
+                    y una carta escrita por su abuelo.
+                </p>
+
+                <p>
+                    La carta explicaba que el tesoro de aquella isla no era
+                    el oro ni las riquezas, sino el conocimiento de quienes
+                    habían explorado aquel lugar antes que ellos.
+                </p>
+
+                <p>
+                    Daniel comprendió entonces por qué su abuelo siempre
+                    hablaba de la importancia de descubrir el mundo.
+                    La aventura no se trataba únicamente de encontrar
+                    un lugar escondido, sino de aprender durante el camino.
+                </p>
+
+                <p>
+                    Finalmente, ambos regresaron a casa con el diario,
+                    la brújula y muchas historias que contar.
+                    Aunque la expedición había terminado, Daniel sabía
+                    que aquella sería solamente la primera de muchas aventuras.
+                </p>
+
+
+                <div class="fin-lectura">
+
+                    <span>✦ FIN DE LA LECTURA ✦</span>
+
+                    <h2>«El mundo está lleno de lugares por descubrir»</h2>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- REFLEXIÓN FINAL -->
+    <section class="final">
+
+        <span class="etiqueta">03 — REFLEXIÓN</span>
+
+        <h2>¿Qué nos enseña esta aventura?</h2>
+
+        <p>
+            Esta historia nos recuerda que la curiosidad, la valentía
+            y el trabajo en equipo nos ayudan a superar dificultades.
+            También nos enseña que el verdadero aprendizaje se encuentra
+            en las experiencias que vivimos y en todo lo que descubrimos
+            durante el camino.
+        </p>
+
+        <div class="autor-final">
+
+            <span>✦</span>
+
+            <div>
+                <strong>Mundo del Saber</strong>
+                <small>Aprender también es una aventura.</small>
+            </div>
+
+        </div>
+
+       <a href="{{ url_for('aventura') }}"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn-libro">
+
+            VOLVER ARRIBA: clic aqui →
+
+        </a></a>
+
+
+        <small class="mensaje-final">
+            Continúa descubriendo nuevas historias.
+        </small>
+
+    </section>
+
+
+    <!-- PIE DE PÁGINA -->
+    <footer>
+
+        <h3>MUNDO DEL SABER</h3>
+
+        <p>
+            Un espacio para imaginar, aprender y descubrir
+            a través de la lectura.
+        </p>
+
+        <div class="linea-footer"></div>
+
+        <small>
+            © 2026 Mundo del Saber. Todos los derechos reservados.
+        </small>
+
+    </footer>
+
+
+</body>
+</html>

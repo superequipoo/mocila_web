@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lengua y Comunicación III | Cuaderno Abierto</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/lengua_3parcial.css') }}">
+</head>
+<body>
+  <header class="encabezado">
+    <a class="marca" href="#inicio">
+      <span class="sello">CA</span>
+      <span>CUADERNO <strong>ABIERTO</strong>
+        <small>PALABRAS · IDEAS · HISTORIAS</small>
+      </span>
+    </a>
+
+    <nav>
+      <a href="#temas">Temas</a>
+      <a href="#recursos">Recursos</a>
+      <a href="#ruta">Ruta de aprendizaje</a>
+    </nav>
+
+    <a class="boton-nav" href="#temas">Comenzar ↗</a>
+  </header>
+
+  <main>
+    <section class="portada" id="inicio">
+      <div class="texto-portada">
+        <p class="etiqueta">TERCER AÑO DE PREPARATORIA · LENGUA Y COMUNICACIÓN III</p>
+        <h1>Tu voz.<br>Tus ideas.<br><em>Tu historia.</em></h1>
+        <p class="descripcion">
+          Investiga, crea y comunica proyectos que conectan tus ideas
+          con el mundo que te rodea.
+        </p>
+        <a class="boton rojo" href="#temas">Explorar el curso <span>→</span></a>
+         <a class="boton rojo" href="{{ url_for('lengua')}}">Volver a secciones <span>→</span></a>
+      </div>
+
+      <div class="ilustracion" aria-label="Ilustración decorativa de un libro abierto">
+        <span class="estrella">✦</span>
+        <div class="libro-abierto">
+          <div class="pagina"><i></i><i></i><i></i><i></i></div>
+          <div class="pagina"><i></i><i></i><i></i><i></i></div>
+        </div>
+        <div class="pluma">✎</div>
+        <p>INVESTIGACIÓN · CREACIÓN · COMUNICACIÓN</p>
+      </div>
+
+      <div class="pie-portada">
+        <span>03 / 04</span><span class="linea"></span>
+        <span>IDEAS QUE SALEN AL MUNDO</span>
+      </div>
+    </section>
+
+    <section class="temas" id="temas">
+      <div class="introduccion">
+        <p class="subtitulo">UN CURSO PARA CREAR</p>
+        <h2>Investiga, construye<br>y <em>comparte.</em></h2>
+        <p>
+          Profundiza en tus temas de interés, comunica lo que descubres
+          y transforma tus ideas en proyectos.
+        </p>
+        <a class="enlace" href="#ruta">VER LA RUTA COMPLETA →</a>
+      </div>
+
+      <div class="tarjetas">
+        <article class="tarjeta">
+          <div class="imagen-tarjeta lectura"><span>01</span>▤</div>
+          <div class="contenido-tarjeta">
+            <p class="categoria">INVESTIGACIÓN</p>
+            <h3>Buscar respuestas</h3>
+            <p>Formula preguntas y consulta fuentes confiables para explorar un tema.</p>
+            <a href="#recursos">Explorar tema <span>↗</span></a>
+          </div>
+        </article>
+
+        <article class="tarjeta">
+          <div class="imagen-tarjeta escritura"><span>02</span>✎</div>
+          <div class="contenido-tarjeta">
+            <p class="categoria">PRODUCCIÓN DE TEXTOS</p>
+            <h3>Dar forma al proyecto</h3>
+            <p>Organiza tus hallazgos y conviértelos en un texto claro y propio.</p>
+            <a href="#recursos">Explorar tema <span>↗</span></a>
+          </div>
+        </article>
+
+        <article class="tarjeta">
+          <div class="imagen-tarjeta comunicacion"><span>03</span>“</div>
+          <div class="contenido-tarjeta">
+            <p class="categoria">PRESENTACIÓN</p>
+            <h3>Compartir lo aprendido</h3>
+            <p>Presenta tus ideas y adapta tu mensaje a quienes te escuchan.</p>
+            <a href="#recursos">Explorar tema <span>↗</span></a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="destacado" id="recursos">
+      <div class="imagen-destacada">
+        <p class="subtitulo">PROYECTO DESTACADO</p>
+        <blockquote>“Cada pregunta<br>es el comienzo<br>de un descubrimiento.”</blockquote>
+        <small>— CUADERNO ABIERTO</small>
+      </div>
+
+      <div class="info-destacada">
+        <p class="subtitulo">EN ESTA UNIDAD</p>
+        <h2>Investigar para<br><em>comunicar</em></h2>
+        <p>
+          Elige un tema, plantea una pregunta y explora distintas fuentes.
+          Después, organiza tus hallazgos en un proyecto que puedas compartir.
+        </p>
+        <a class="boton oscuro" href="#ruta">Ver la unidad →</a>
+        <div class="datos">
+          <span>UNIDAD 01</span>
+          <span>INVESTIGACIÓN · PROYECTO</span>
+          <span>4 ACTIVIDADES</span>
+        </div>
+      </div>
+
+      <div class="pasos">
+        <div><b>◉</b><strong>Pregunta</strong><small>Elige qué investigar</small></div>
+        <div><b>⌁</b><strong>Descubre</strong><small>Busca y compara fuentes</small></div>
+        <div><b>✎</b><strong>Comparte</strong><small>Presenta tus hallazgos</small></div>
+      </div>
+    </section>
+
+    <section class="ruta" id="ruta">
+      <div>
+        <p class="subtitulo">TU RECORRIDO</p>
+        <h2>De la curiosidad<br>a <em>un proyecto.</em></h2>
+      </div>
+
+      <div class="pasos-ruta">
+        <article>
+          <span>01</span>
+          <h3>Explorar</h3>
+          <p>Elegir un tema que te interese.</p>
+        </article>
+        <article>
+          <span>02</span>
+          <h3>Investigar</h3>
+          <p>Consultar fuentes y reunir ideas.</p>
+        </article>
+        <article>
+          <span>03</span>
+          <h3>Crear</h3>
+          <p>Organizar tus hallazgos en un proyecto.</p>
+        </article>
+        <article>
+          <span>04</span>
+          <h3>Presentar</h3>
+          <p>Compartir tu trabajo con claridad.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="nota">
+      <div class="hoja">
+        <span>✳</span><i></i><i></i><i></i><i></i>
+      </div>
+      <div class="texto-nota">
+        <p class="subtitulo">UNA NOTA PARA TI</p>
+        <h2>Lo que descubres<br>puede <em>inspirar a otros.</em></h2>
+        <blockquote>
+          “Investigar también es aprender a mirar una pregunta desde nuevas perspectivas.”
+        </blockquote>
+        <p class="firma">✦ CUADERNO ABIERTO</p>
+      </div>
+    </section>
+
+    <section class="invitacion">
+      <div>
+        <p class="subtitulo">¿LISTO PARA EMPEZAR?</p>
+        <h2>Sigue tu curiosidad.<br><em>Comparte lo que descubras.</em></h2>
+      </div>
+      <a class="boton rojo" href="#temas">Explorar temas →</a>
+    </section>
+  </main>
+
+  <footer>
+    <div>
+      <a class="marca" href="#inicio">
+        <span class="sello">CA</span>
+        <span>CUADERNO <strong>ABIERTO</strong>
+          <small>PALABRAS · IDEAS · HISTORIAS</small>
+        </span>
+      </a>
+      <p>Lengua y Comunicación III<br>Tercer año de preparatoria</p>
+    </div>
+
+    <div>
+      <strong>EXPLORA</strong>
+      <a href="#temas">Temas del curso</a>
+      <a href="#ruta">Ruta de aprendizaje</a>
+      <a href="#recursos">Lecturas y recursos</a>
+    </div>
+
+    <div>
+      <strong>RECUERDA</strong>
+      <p>Investigar con curiosidad.<br>Comunicar con intención.</p>
+    </div>
+
+    <small class="copyright">
+      © 2026 CUADERNO ABIERTO · APRENDER TAMBIÉN ES CONTAR.
+    </small>
+  </footer>
+</body>
+</html>
