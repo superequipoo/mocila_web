@@ -1,0 +1,609 @@
+/* =====================================
+   CONFIGURACIÓN GENERAL
+===================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    min-height: 100vh;
+    background: #101c2b;
+    color: #f0e9dc;
+    font-family: Georgia, serif;
+    overflow-x: hidden;
+    position: relative;
+}
+
+/* FONDO DECORATIVO */
+
+.fondo-decorativo {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: -1;
+
+    background:
+        radial-gradient(
+            circle at 50% 35%,
+            rgba(43, 76, 105, 0.35),
+            transparent 55%
+        ),
+        linear-gradient(
+            135deg,
+            #101c2b,
+            #142438,
+            #0b1522
+        );
+}
+
+/* =====================================
+   BARRA DE NAVEGACIÓN
+===================================== */
+
+.barra {
+    width: 100%;
+    min-height: 85px;
+    padding: 15px 8%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    background: rgba(8, 18, 30, 0.95);
+    border-bottom: 2px solid #b08a45;
+
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.3);
+}
+
+.marca {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+
+    text-decoration: none;
+    color: #e2bd70;
+}
+
+.logo {
+    font-size: 37px;
+    color: #d6b56e;
+}
+
+.marca strong {
+    display: block;
+    font-size: 19px;
+    letter-spacing: 2px;
+}
+
+.marca small {
+    display: block;
+    margin-top: 5px;
+    font-size: 9px;
+    letter-spacing: 2px;
+    color: #c7b58e;
+}
+
+.enlace-inicio {
+    text-decoration: none;
+    color: #e2bd70;
+
+    padding: 12px 22px;
+    border: 1px solid #b08a45;
+    border-radius: 4px;
+
+    transition: 0.3s;
+}
+
+.enlace-inicio:hover {
+    background: #b08a45;
+    color: #101c2b;
+}
+
+/* =====================================
+   CONTENIDO
+===================================== */
+
+.contenido {
+    width: 90%;
+    max-width: 1250px;
+    margin: auto;
+    padding: 75px 0 30px;
+}
+
+/* =====================================
+   ENCABEZADO
+===================================== */
+
+.encabezado {
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto 55px;
+}
+
+.subtitulo {
+    color: #d6b56e;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 4px;
+}
+
+.encabezado h1 {
+    margin-top: 20px;
+
+    color: #e2bd70;
+    font-size: clamp(32px, 5vw, 48px);
+
+    text-shadow: 0 3px 15px rgba(176, 138, 69, 0.2);
+}
+
+.separador {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+
+    margin: 22px auto;
+    color: #d6b56e;
+}
+
+.separador::before,
+.separador::after {
+    content: "";
+    width: 85px;
+    height: 1px;
+    background: #b08a45;
+}
+
+.separador span {
+    font-size: 20px;
+}
+
+.encabezado p {
+    color: #d1d3d7;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+/* =====================================
+   CARRUSEL
+===================================== */
+
+.carrusel-contenedor {
+    position: relative;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.carrusel {
+    width: 100%;
+    overflow: hidden;
+    border-radius: 12px;
+}
+
+.carrusel-pista {
+    display: flex;
+    transition: transform 0.65s cubic-bezier(.22,.61,.36,1);
+    will-change: transform;
+}
+
+.diapositiva {
+    position: relative;
+    flex: 0 0 100%;
+    height: 510px;
+    overflow: hidden;
+
+    border: 3px double #d6b56e;
+    border-radius: 9px;
+
+    box-shadow:
+        0 0 0 5px rgba(176, 138, 69, 0.12),
+        0 15px 35px rgba(0, 0, 0, 0.4);
+}
+
+/* =====================================
+   IMÁGENES
+===================================== */
+
+.diapositiva img {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    object-position: center;
+
+    transition: transform 1s ease;
+}
+
+.diapositiva:hover img {
+    transform: scale(1.06);
+}
+
+/* =====================================
+   CAPA OSCURA
+===================================== */
+
+.capa {
+    position: absolute;
+    inset: 0;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(8, 17, 29, 0.95) 0%,
+            rgba(8, 17, 29, 0.82) 42%,
+            rgba(8, 17, 29, 0.25) 100%
+        );
+}
+
+/* =====================================
+   MARCO INTERIOR MEDIEVAL
+===================================== */
+
+.marco {
+    position: absolute;
+    inset: 14px;
+
+    border: 1px solid rgba(226, 189, 112, 0.85);
+
+    pointer-events: none;
+}
+
+.marco::before,
+.marco::after {
+    content: "❖";
+    position: absolute;
+
+    color: #e2bd70;
+    font-size: 25px;
+}
+
+.marco::before {
+    top: -14px;
+    left: -10px;
+}
+
+.marco::after {
+    bottom: -14px;
+    right: -10px;
+}
+
+/* =====================================
+   INFORMACIÓN DE CADA GÉNERO
+===================================== */
+
+.informacion {
+    position: absolute;
+    z-index: 2;
+
+    top: 50%;
+    left: 9%;
+
+    transform: translateY(-50%);
+    max-width: 520px;
+}
+
+.numero {
+    display: inline-block;
+
+    color: #e2bd70;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 3px;
+
+    margin-bottom: 22px;
+}
+
+.informacion h2 {
+    color: #f2d99d;
+    font-size: clamp(38px, 5vw, 55px);
+
+    margin-bottom: 15px;
+
+    text-shadow: 0 3px 15px rgba(0, 0, 0, 0.5);
+}
+
+.linea {
+    width: 90px;
+    height: 3px;
+
+    background: #b08a45;
+    margin-bottom: 23px;
+}
+
+.informacion p {
+    max-width: 440px;
+
+    color: #f0e9dc;
+    font-size: 17px;
+    line-height: 1.9;
+
+    margin-bottom: 30px;
+}
+
+/* =====================================
+   BOTÓN EXPLORAR
+===================================== */
+
+.btn-aventura {
+    display: inline-flex;
+    align-items: center;
+    gap: 20px;
+
+    padding: 14px 25px;
+
+    text-decoration: none;
+    color: #fff;
+
+    background: #812c38;
+    border: 1px solid #d6b56e;
+    border-radius: 4px;
+
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+
+    transition: 0.3s;
+}
+
+.btn-aventura span {
+    font-size: 19px;
+}
+
+.btn-aventura:hover {
+    background: #a33c49;
+    transform: translateY(-4px);
+
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+/* =====================================
+   FLECHAS
+===================================== */
+
+.flecha {
+    flex-shrink: 0;
+
+    width: 48px;
+    height: 48px;
+
+    color: #e2bd70;
+    font-size: 20px;
+
+    background: #172b40;
+    border: 1px solid #b08a45;
+    border-radius: 50%;
+
+    cursor: pointer;
+    z-index: 3;
+
+    transition: 0.3s;
+}
+
+.flecha:hover {
+    color: #101c2b;
+    background: #e2bd70;
+
+    transform: scale(1.1);
+}
+
+.flecha:disabled {
+    opacity: 0.4;
+    cursor: default;
+    transform: none;
+}
+
+/* =====================================
+   INDICADORES
+===================================== */
+
+.controles {
+    text-align: center;
+    margin-top: 32px;
+}
+
+.puntos {
+    display: flex;
+    justify-content: center;
+    gap: 13px;
+    margin-bottom: 18px;
+}
+
+.punto {
+    width: 10px;
+    height: 10px;
+
+    border: 1px solid #d6b56e;
+    border-radius: 50%;
+
+    background: transparent;
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.punto.activo {
+    width: 32px;
+    border-radius: 10px;
+    background: #d6b56e;
+}
+
+.indicacion {
+    color: #b7b4ad;
+    font-size: 10px;
+    letter-spacing: 3px;
+}
+
+/* =====================================
+   FRASE FINAL
+===================================== */
+
+.frase-final {
+    margin: 65px auto 20px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+
+    color: #d6b56e;
+    text-align: center;
+}
+
+.frase-final span {
+    font-size: 25px;
+}
+
+.frase-final p {
+    color: #d7c8a7;
+    font-style: italic;
+    font-size: 17px;
+}
+
+/* =====================================
+   PIE DE PÁGINA
+===================================== */
+
+.pie {
+    margin-top: 55px;
+    padding: 25px 15px;
+
+    text-align: center;
+
+    background: #0b1522;
+    border-top: 1px solid #b08a45;
+
+    color: #bfc2c8;
+    font-size: 13px;
+}
+
+/* =====================================
+   RESPONSIVE
+===================================== */
+
+@media (max-width: 750px) {
+
+    .barra {
+        padding: 15px 5%;
+    }
+
+    .marca strong {
+        font-size: 15px;
+    }
+
+    .contenido {
+        padding-top: 55px;
+    }
+
+    .encabezado {
+        margin-bottom: 40px;
+    }
+
+    .carrusel-contenedor {
+        gap: 8px;
+    }
+
+    .diapositiva {
+        height: 440px;
+    }
+
+    .informacion {
+        left: 8%;
+        right: 8%;
+        max-width: 450px;
+    }
+
+    .informacion p {
+        font-size: 15px;
+    }
+
+    .flecha {
+        width: 38px;
+        height: 38px;
+        font-size: 15px;
+    }
+}
+
+@media (max-width: 500px) {
+
+    .barra {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .enlace-inicio {
+        padding: 9px 14px;
+        font-size: 13px;
+    }
+
+    .subtitulo {
+        font-size: 10px;
+        letter-spacing: 2px;
+    }
+
+    .encabezado p {
+        font-size: 14px;
+    }
+
+    .diapositiva {
+        height: 470px;
+    }
+
+    .capa {
+        background: rgba(8, 17, 29, 0.75);
+    }
+
+    .informacion {
+        left: 8%;
+        right: 8%;
+    }
+
+    .informacion h2 {
+        font-size: 38px;
+    }
+
+    .informacion p {
+        font-size: 14px;
+        line-height: 1.8;
+    }
+
+    .numero {
+        font-size: 10px;
+    }
+
+    .flecha {
+        position: absolute;
+        top: 50%;
+        transform: translateY(-50%);
+        background: rgba(16, 28, 43, 0.9);
+    }
+
+    .flecha:hover {
+        transform: translateY(-50%) scale(1.08);
+    }
+
+    .flecha-izq {
+        left: 8px;
+    }
+
+    .flecha-der {
+        right: 8px;
+    }
+
+    .frase-final {
+        gap: 10px;
+    }
+
+    .frase-final p {
+        font-size: 14px;
+    }
+}

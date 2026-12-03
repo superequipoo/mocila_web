@@ -1,0 +1,434 @@
+/* ==========================================
+   MUNDO DEL SABER - REGISTRO
+   DISEÑO AZUL MARINO Y DORADO
+========================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap');
+
+
+/* CONFIGURACIÓN GENERAL */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    font-family: 'Montserrat', sans-serif;
+    color: #F5F0E6;
+
+    background:
+        radial-gradient(circle at 15% 20%,
+        rgba(198,164,93,0.13), transparent 30%),
+
+        radial-gradient(circle at 85% 80%,
+        rgba(198,164,93,0.10), transparent 30%),
+
+        linear-gradient(135deg, #071725, #102638, #061522);
+}
+
+
+/* ==========================================
+   CONTENEDOR PRINCIPAL
+========================================== */
+
+.contenedor {
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 45px 20px;
+
+    position: relative;
+    overflow: hidden;
+}
+
+
+/* DETALLES DECORATIVOS */
+
+.contenedor::before {
+    content: "✧";
+
+    position: absolute;
+    top: 5%;
+    left: 8%;
+
+    font-size: 130px;
+    color: rgba(198,164,93,0.08);
+}
+
+.contenedor::after {
+    content: "✦";
+
+    position: absolute;
+    bottom: 5%;
+    right: 8%;
+
+    font-size: 110px;
+    color: rgba(198,164,93,0.08);
+}
+
+
+/* ==========================================
+   TARJETA DEL FORMULARIO
+========================================== */
+
+.formulario {
+    width: 100%;
+    max-width: 490px;
+
+    padding: 45px 45px;
+
+    background: linear-gradient(
+        145deg,
+        #10283A,
+        #091B2A
+    );
+
+    border: 1px solid rgba(198,164,93,0.6);
+
+    box-shadow:
+        0 20px 60px rgba(0,0,0,0.45),
+        inset 0 0 35px rgba(198,164,93,0.035);
+
+    position: relative;
+    z-index: 2;
+
+    animation: aparecer 0.8s ease;
+}
+
+
+/* BORDE INTERIOR */
+
+.formulario::before {
+    content: "";
+
+    position: absolute;
+
+    top: 9px;
+    left: 9px;
+    right: 9px;
+    bottom: 9px;
+
+    border: 1px solid rgba(198,164,93,0.15);
+
+    pointer-events: none;
+}
+
+
+/* ==========================================
+   TÍTULOS
+========================================== */
+
+.formulario h1 {
+    font-family: 'Cormorant Garamond', serif;
+
+    text-align: center;
+
+    color: #D2B36D;
+
+    font-size: 35px;
+    font-weight: 600;
+
+    letter-spacing: 2px;
+
+    margin-bottom: 8px;
+}
+
+.formulario h2 {
+    font-family: 'Cormorant Garamond', serif;
+
+    text-align: center;
+
+    color: #F1E8D7;
+
+    font-size: 38px;
+    font-weight: 500;
+
+    margin-bottom: 10px;
+}
+
+.descripcion {
+    text-align: center;
+
+    color: #B7B8B3;
+
+    font-size: 12px;
+    line-height: 1.8;
+
+    margin-bottom: 30px;
+}
+
+
+/* ==========================================
+   MENSAJES DE FLASK
+========================================== */
+
+.mensajes {
+    margin-bottom: 22px;
+    padding: 13px 15px;
+
+    background: rgba(143,37,42,0.18);
+
+    border: 1px solid rgba(182,75,67,0.6);
+    border-left: 3px solid #B64B43;
+}
+
+.mensajes p {
+    color: #F0C5B9;
+
+    font-size: 11px;
+    line-height: 1.7;
+
+    text-align: center;
+}
+
+
+/* ==========================================
+   FORMULARIO
+========================================== */
+
+.formulario form {
+    display: flex;
+    flex-direction: column;
+}
+
+
+/* ETIQUETAS */
+
+.formulario label {
+    color: #E4CC91;
+
+    font-size: 11px;
+    font-weight: 500;
+
+    margin-bottom: 9px;
+    margin-top: 15px;
+}
+
+
+/* CAMPOS */
+
+.formulario input {
+    width: 100%;
+    height: 47px;
+
+    padding: 0 15px;
+
+    background: #071725;
+
+    border: 1px solid rgba(198,164,93,0.35);
+
+    color: #F5F0E6;
+
+    font-family: 'Montserrat', sans-serif;
+    font-size: 11px;
+
+    outline: none;
+
+    transition: 0.3s;
+}
+
+
+/* PLACEHOLDER */
+
+.formulario input::placeholder {
+    color: #77818A;
+    font-size: 10px;
+}
+
+
+/* EFECTO DE SELECCIÓN */
+
+.formulario input:focus {
+    border-color: #D2B36D;
+
+    box-shadow:
+        0 0 0 3px rgba(198,164,93,0.10);
+}
+
+
+/* ==========================================
+   BOTÓN REGISTRARME
+========================================== */
+
+.formulario button {
+    width: 100%;
+    height: 52px;
+
+    margin-top: 30px;
+
+    background: #8F252A;
+
+    border: 1px solid #B64B43;
+
+    color: #FFFFFF;
+
+    font-family: 'Montserrat', sans-serif;
+
+    font-size: 12px;
+    font-weight: 600;
+
+    letter-spacing: 1px;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.formulario button:hover {
+    background: #B33B3C;
+
+    box-shadow:
+        0 8px 25px rgba(143,37,42,0.3);
+
+    transform: translateY(-3px);
+}
+
+.formulario button:active {
+    transform: scale(0.98);
+}
+
+
+/* ==========================================
+   INICIAR SESIÓN
+========================================== */
+
+.login {
+    text-align: center;
+
+    margin-top: 28px;
+
+    padding-top: 22px;
+
+    border-top: 1px solid rgba(198,164,93,0.2);
+
+    color: #AAAFAF;
+
+    font-size: 11px;
+    line-height: 2;
+}
+
+.login a {
+    display: inline-block;
+
+    color: #D2B36D;
+
+    font-weight: 600;
+
+    text-decoration: none;
+
+    transition: 0.3s;
+}
+
+.login a:hover {
+    color: #F1D99E;
+    text-decoration: underline;
+}
+
+
+/* ==========================================
+   VOLVER AL INICIO
+========================================== */
+
+.volver {
+    display: block;
+
+    text-align: center;
+
+    margin-top: 22px;
+
+    color: #B9B6AC;
+
+    font-size: 11px;
+
+    text-decoration: none;
+
+    transition: 0.3s;
+}
+
+.volver:hover {
+    color: #D2B36D;
+}
+
+
+/* ==========================================
+   ANIMACIÓN
+========================================== */
+
+@keyframes aparecer {
+
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+
+/* ==========================================
+   RESPONSIVE - TABLETS
+========================================== */
+
+@media (max-width: 700px) {
+
+    .formulario {
+        max-width: 460px;
+        padding: 40px 35px;
+    }
+
+}
+
+
+/* ==========================================
+   RESPONSIVE - CELULARES
+========================================== */
+
+@media (max-width: 480px) {
+
+    .contenedor {
+        padding: 30px 16px;
+    }
+
+    .formulario {
+        padding: 38px 24px;
+    }
+
+    .formulario h1 {
+        font-size: 30px;
+    }
+
+    .formulario h2 {
+        font-size: 34px;
+    }
+
+    .descripcion {
+        font-size: 11px;
+    }
+
+    .formulario input {
+        height: 46px;
+    }
+
+    .formulario label {
+        font-size: 10px;
+    }
+
+    .contenedor::before {
+        font-size: 75px;
+    }
+
+    .contenedor::after {
+        font-size: 65px;
+    }
+
+}

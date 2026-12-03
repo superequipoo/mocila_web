@@ -1,0 +1,742 @@
+/* ========================================
+   VARIABLES
+======================================== */
+
+:root {
+    --azul: #071622;
+    --azul-claro: #102532;
+    --azul-medio: #183746;
+
+    --dorado: #bd9a58;
+    --dorado-claro: #dfc48b;
+
+    --crema: #f1eadc;
+    --blanco: #fffaf0;
+    --gris: #77766f;
+
+    --rojo: #9e282a;
+    --rojo-hover: #c15d4f;
+
+    --verde: #347653;
+}
+
+
+/* ========================================
+   GENERAL
+======================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--crema);
+    color: var(--azul);
+    font-family: Georgia, serif;
+}
+
+
+/* ========================================
+   ENCABEZADO
+======================================== */
+
+.encabezado {
+    background: var(--azul);
+    padding: 20px 8%;
+    min-height: 85px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: var(--blanco);
+}
+
+.logo span {
+    color: var(--dorado);
+    font-size: 30px;
+}
+
+.logo h2 {
+    font-size: 22px;
+    font-weight: normal;
+}
+
+.encabezado nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.encabezado nav a {
+    color: var(--crema);
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.encabezado nav a:hover {
+    color: var(--dorado-claro);
+}
+
+
+/* ========================================
+   PORTADA
+======================================== */
+
+.portada {
+    background: linear-gradient(
+        120deg,
+        var(--azul),
+        var(--azul-claro),
+        #1b3542
+    );
+
+    min-height: 350px;
+    padding: 70px 10%;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    overflow: hidden;
+}
+
+.portada-contenido {
+    max-width: 650px;
+}
+
+.etiqueta {
+    color: var(--dorado-claro);
+    font-size: 11px;
+    letter-spacing: 4px;
+}
+
+.portada h1 {
+    color: var(--blanco);
+    font-size: clamp(40px, 5vw, 60px);
+    font-weight: normal;
+    margin: 20px 0;
+}
+
+.portada h1 span {
+    color: var(--dorado-claro);
+}
+
+.portada p {
+    color: #d0d5d4;
+    font-family: Arial, sans-serif;
+    line-height: 1.8;
+    max-width: 570px;
+    margin-bottom: 28px;
+}
+
+.boton-principal {
+    display: inline-block;
+    background: var(--rojo);
+    color: white;
+    border: none;
+    border-radius: 4px;
+    padding: 14px 25px;
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    text-decoration: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.boton-principal:hover {
+    background: var(--rojo-hover);
+    transform: translateY(-3px);
+}
+
+.decoracion {
+    width: 230px;
+    height: 200px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--dorado);
+    font-size: 100px;
+    opacity: 0.6;
+}
+
+.decoracion span:nth-child(2) {
+    position: absolute;
+    top: 0;
+    right: 0;
+    font-size: 60px;
+}
+
+.decoracion span:nth-child(3) {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    font-size: 50px;
+}
+
+
+/* ========================================
+   ESTADÍSTICAS
+======================================== */
+
+.estadisticas {
+    max-width: 1150px;
+    margin: -35px auto 0;
+    padding: 0 20px;
+    position: relative;
+    z-index: 2;
+
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+.estadistica {
+    background: var(--blanco);
+    border: 1px solid #e2d8c6;
+    border-radius: 7px;
+    padding: 20px 15px;
+
+    display: flex;
+    align-items: center;
+    gap: 13px;
+
+    box-shadow: 0 6px 20px rgba(7, 22, 34, 0.06);
+}
+
+.estadistica > span {
+    font-size: 28px;
+}
+
+.estadistica small {
+    color: var(--gris);
+    font-family: Arial, sans-serif;
+    font-size: 9px;
+    letter-spacing: 1px;
+}
+
+.estadistica h2 {
+    font-size: 25px;
+    margin-top: 5px;
+}
+
+
+/* ========================================
+   INTRODUCCIÓN
+======================================== */
+
+.introduccion {
+    max-width: 850px;
+    margin: auto;
+    text-align: center;
+    padding: 75px 20px 45px;
+}
+
+.sobrelinea {
+    display: block;
+    color: var(--rojo);
+    font-size: 11px;
+    letter-spacing: 3px;
+    margin-bottom: 14px;
+}
+
+.introduccion h2 {
+    font-size: 34px;
+    font-weight: normal;
+    margin-bottom: 18px;
+}
+
+.introduccion > p {
+    color: var(--gris);
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.reglas {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.regla {
+    background: var(--blanco);
+    border: 1px solid #e2d8c6;
+    padding: 20px 12px;
+    border-radius: 5px;
+}
+
+.regla strong {
+    display: block;
+    color: var(--rojo);
+    font-size: 19px;
+    margin-bottom: 8px;
+}
+
+.regla span {
+    color: var(--gris);
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+}
+
+
+/* ========================================
+   CONTENEDOR DEL JUEGO
+======================================== */
+
+.contenedor-juego {
+    max-width: 1100px;
+    margin: 25px auto 90px;
+    padding: 35px;
+
+    background: var(--blanco);
+    border: 1px solid #e2d8c6;
+    border-radius: 8px;
+
+    box-shadow: 0 8px 25px rgba(7, 22, 34, 0.06);
+}
+
+.juego-encabezado {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+    padding-bottom: 25px;
+    border-bottom: 1px solid #e5dccd;
+}
+
+.juego-encabezado h2 {
+    font-size: 27px;
+    font-weight: normal;
+}
+
+.nivel {
+    background: var(--azul);
+    color: var(--dorado-claro);
+    padding: 10px 15px;
+    border-radius: 3px;
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+.juego-contenido {
+    display: grid;
+    grid-template-columns: 310px 1fr;
+    gap: 35px;
+    padding-top: 30px;
+}
+
+
+/* ========================================
+   DIBUJO
+======================================== */
+
+.panel-dibujo {
+    background: #f4efe5;
+    padding: 25px;
+    border-radius: 7px;
+    text-align: center;
+}
+
+.panel-dibujo h3 {
+    font-size: 19px;
+    font-weight: normal;
+}
+
+.dibujo-contenedor {
+    display: flex;
+    justify-content: center;
+    padding: 20px 0;
+}
+
+.dibujo-svg {
+    width: 230px;
+    max-width: 100%;
+    height: 240px;
+
+    fill: none;
+    stroke: var(--azul);
+    stroke-width: 5;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.parte {
+    opacity: 0;
+    stroke: var(--rojo);
+    transition: opacity 0.3s;
+}
+
+.parte.visible {
+    opacity: 1;
+}
+
+.intentos {
+    color: var(--gris);
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+}
+
+.intentos strong {
+    color: var(--rojo);
+}
+
+.vidas {
+    display: flex;
+    justify-content: center;
+    gap: 9px;
+    margin-top: 15px;
+    color: var(--rojo);
+    font-size: 20px;
+}
+
+.vidas span.perdida {
+    opacity: 0.2;
+}
+
+
+/* ========================================
+   PANEL DE JUEGO
+======================================== */
+
+.panel-juego {
+    padding: 5px 0;
+}
+
+.pista {
+    background: #f4efe5;
+    border-left: 4px solid var(--dorado);
+    padding: 20px;
+    margin-bottom: 30px;
+}
+
+.pista-etiqueta {
+    color: var(--rojo);
+    letter-spacing: 3px;
+    font-size: 10px;
+}
+
+.pista h3 {
+    font-size: 18px;
+    font-weight: normal;
+    margin: 10px 0;
+}
+
+.pista p {
+    color: var(--gris);
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+.palabra-contenedor {
+    text-align: center;
+    margin: 25px 0 35px;
+}
+
+.palabra {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 9px;
+    margin-top: 20px;
+}
+
+.letra {
+    width: 37px;
+    height: 45px;
+    border-bottom: 3px solid var(--dorado);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-size: 23px;
+    font-weight: bold;
+    color: var(--azul);
+}
+
+
+/* ========================================
+   TECLADO
+======================================== */
+
+.teclado-contenedor h3 {
+    font-size: 17px;
+    font-weight: normal;
+    margin-bottom: 15px;
+}
+
+.teclado {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 8px;
+}
+
+.tecla {
+    background: #f4efe5;
+    border: 1px solid #d9cdb9;
+    border-radius: 4px;
+    color: var(--azul);
+
+    padding: 12px 4px;
+
+    font-family: Georgia, serif;
+    font-size: 14px;
+
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.tecla:hover:not(:disabled) {
+    background: var(--dorado);
+    border-color: var(--dorado);
+    color: white;
+}
+
+.tecla:disabled {
+    cursor: not-allowed;
+    opacity: 0.45;
+}
+
+.tecla.correcta {
+    background: var(--verde);
+    border-color: var(--verde);
+    color: white;
+    opacity: 1;
+}
+
+.tecla.incorrecta {
+    background: var(--rojo);
+    border-color: var(--rojo);
+    color: white;
+    opacity: 1;
+}
+
+.mensaje {
+    text-align: center;
+    min-height: 25px;
+    margin-top: 20px;
+    font-family: Arial, sans-serif;
+    color: var(--gris);
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.boton-nueva {
+    margin-top: 15px;
+}
+
+
+/* ========================================
+   RESULTADO
+======================================== */
+
+.resultado {
+    max-width: 600px;
+    margin: 0 auto 80px;
+    padding: 45px 25px;
+
+    background: var(--azul);
+    border: 1px solid var(--dorado);
+    border-radius: 8px;
+
+    color: var(--blanco);
+    text-align: center;
+}
+
+.resultado[hidden] {
+    display: none;
+}
+
+.resultado-icono {
+    font-size: 45px;
+}
+
+.resultado h2 {
+    font-size: 30px;
+    font-weight: normal;
+    margin: 18px 0 10px;
+}
+
+.resultado > p {
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    line-height: 1.7;
+    color: #d0d5d4;
+}
+
+.resultado-puntos {
+    background: var(--azul-claro);
+    border: 1px solid var(--dorado);
+    padding: 22px;
+    margin: 25px auto;
+    border-radius: 5px;
+}
+
+.resultado-puntos small {
+    display: block;
+    color: var(--dorado-claro);
+    letter-spacing: 2px;
+    font-size: 10px;
+}
+
+.resultado-puntos strong {
+    display: block;
+    color: var(--dorado-claro);
+    font-size: 45px;
+    margin-top: 10px;
+}
+
+
+/* ========================================
+   PIE DE PÁGINA
+======================================== */
+
+.pie-pagina {
+    background: #04101a;
+    text-align: center;
+    padding: 40px 20px;
+    color: var(--crema);
+}
+
+.pie-pagina .logo {
+    justify-content: center;
+    margin-bottom: 15px;
+}
+
+.pie-pagina p {
+    color: #b8b8b0;
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    margin-bottom: 20px;
+}
+
+.pie-pagina a {
+    display: block;
+    color: var(--dorado-claro);
+    text-decoration: none;
+    margin-bottom: 25px;
+    font-size: 13px;
+}
+
+.pie-pagina a:hover {
+    color: white;
+}
+
+.pie-pagina small {
+    color: var(--gris);
+    font-family: Arial, sans-serif;
+    font-size: 11px;
+}
+
+
+/* ========================================
+   RESPONSIVE
+======================================== */
+
+@media (max-width: 850px) {
+
+    .estadisticas {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .juego-contenido {
+        grid-template-columns: 1fr;
+    }
+
+    .panel-dibujo {
+        max-width: 450px;
+        width: 100%;
+        margin: auto;
+    }
+
+}
+
+@media (max-width: 550px) {
+
+    .encabezado {
+        justify-content: center;
+        text-align: center;
+    }
+
+    .encabezado nav {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .portada {
+        padding: 55px 7%;
+    }
+
+    .decoracion {
+        display: none;
+    }
+
+    .estadisticas {
+        gap: 9px;
+    }
+
+    .estadistica {
+        padding: 14px 9px;
+        gap: 8px;
+    }
+
+    .estadistica > span {
+        font-size: 20px;
+    }
+
+    .estadistica small {
+        font-size: 8px;
+    }
+
+    .estadistica h2 {
+        font-size: 21px;
+    }
+
+    .reglas {
+        grid-template-columns: 1fr;
+    }
+
+    .contenedor-juego {
+        margin: 20px 12px 60px;
+        padding: 20px 13px;
+    }
+
+    .teclado {
+        gap: 5px;
+    }
+
+    .tecla {
+        padding: 11px 2px;
+        font-size: 12px;
+    }
+
+    .letra {
+        width: 28px;
+        height: 38px;
+        font-size: 19px;
+    }
+
+    .resultado {
+        margin-left: 12px;
+        margin-right: 12px;
+    }
+
+}
